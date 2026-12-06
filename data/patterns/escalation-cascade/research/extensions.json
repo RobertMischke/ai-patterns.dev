@@ -20,6 +20,11 @@
       "text": "Budget for the draft, judge and stronger fallback separately. Set a terminal outcome for timeouts or failed acceptance at the attempt limit.",
       "ref_type": "pattern",
       "ref_id": "workforce"
+    },
+    {
+      "text": "Draft, Critique, Revise sends combined reviewer feedback to the original drafter for one revision. Choose it when improving the draft is the goal and escalation is unnecessary.",
+      "ref_type": "pattern",
+      "ref_id": "draft-critique-revision"
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "id": "s95",
+  "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+  "author": "Yilun Du et al.",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2305.14325",
+  "patterns": [
+    "draft-critique-revision"
+  ]
+}

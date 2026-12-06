@@ -1,0 +1,18 @@
+{
+  "id": "draft-critique-revision",
+  "num": "P-59",
+  "category": "routing",
+  "layer": "operating",
+  "classify": "new",
+  "title": "Draft, Critique, Revise",
+  "one_liner": "One model drafts, independent critics inspect the draft, and the original model revises once before delivery.",
+  "problem": "A single draft can carry blind spots that the author misses. Extra review rounds can repeat those blind spots, extend the request, or expose unfinished work.",
+  "solution": "Within one request, give independent, read-only critics from other model families the task, the same draft and explicit review criteria. Give each critic an isolated context and run multiple critics in parallel when the task warrants it. Combine their findings, deduplicate overlaps and resolve disagreements against requirements or executable checks when available. Give the combined feedback to the drafting model for one revision. Keep drafts and candidate changes private until the final result is ready. Set a deadline for review. If the revision fails validation, return an earlier version only if it passed the same checks. Otherwise report the failure.",
+  "keywords": [
+    "routing",
+    "model diversity",
+    "parallel review",
+    "feedback aggregation",
+    "bounded revision"
+  ]
+}

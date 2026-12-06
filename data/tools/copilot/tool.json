@@ -9,6 +9,7 @@
   "patterns": [
     "spec-driven",
     "structure-context",
-    "escalation-cascade"
+    "escalation-cascade",
+    "draft-critique-revision"
   ]
 }

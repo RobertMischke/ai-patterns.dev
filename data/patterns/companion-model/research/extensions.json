@@ -5,6 +5,11 @@
       "text": "Orchestrator / Subagent provides the delegation structure for role-separated agents.",
       "ref_type": "pattern",
       "ref_id": "orchestrator-subagent"
+    },
+    {
+      "text": "Draft, Critique, Revise uses independent read-only critics and returns the combined feedback to the original drafter for one revision inside the request.",
+      "ref_type": "pattern",
+      "ref_id": "draft-critique-revision"
     }
   ]
 }

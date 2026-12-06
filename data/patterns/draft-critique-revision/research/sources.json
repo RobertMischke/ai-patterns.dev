@@ -1,0 +1,45 @@
+{
+  "summary": "GitHub describes a bounded draft and revision workflow. The papers test related feedback, debate, aggregation and judging mechanisms in their own settings.",
+  "items": [
+    {
+      "text": "The undated Copilot Fusion docs describe several independent critics in parallel, aggregated feedback and revision by the original model. The docs describe general availability and use the Copilot Fusion name.",
+      "ref_type": "source",
+      "ref_id": "s91"
+    },
+    {
+      "text": "GitHub’s 4 September 2026 HydraFusion research preview uses one independent, read-only critic from a different model family in an isolated, tool-less context. The drafter revises once and the intermediate draft is held back.",
+      "ref_type": "source",
+      "ref_id": "s92"
+    },
+    {
+      "text": "GitHub’s 30 September 2026 changelog still calls HydraFusion a research preview and describes one read-only critic from a different model family.",
+      "ref_type": "source",
+      "ref_id": "s93"
+    },
+    {
+      "text": "Madaan et al. (2023) report improvements from iterative same-model feedback and revision across seven tasks. This supplies evidence for the draft–feedback–revision loop in the paper’s settings.",
+      "ref_type": "source",
+      "ref_id": "s94"
+    },
+    {
+      "text": "Du et al. (2023) report improved factuality and reasoning when multiple model instances exchange proposals over several debate rounds. The interaction and round count differ from a single parallel review pass.",
+      "ref_type": "source",
+      "ref_id": "s95"
+    },
+    {
+      "text": "Wang et al. (2024) report gains on instruction-following benchmarks from layered aggregation of model outputs. In Draft, Critique, Revise, the inputs to aggregation are findings about a shared draft.",
+      "ref_type": "source",
+      "ref_id": "s96"
+    },
+    {
+      "text": "Zheng et al. (2023) compare LLM judges with human preferences and document position, verbosity and self-enhancement biases. This informs how to evaluate critic signals.",
+      "ref_type": "source",
+      "ref_id": "s97"
+    },
+    {
+      "text": "Huang et al. (2023) show that intrinsic self-correction can degrade reasoning without external feedback. Independent critics provide feedback from outside the drafter, and executable tests can corroborate it.",
+      "ref_type": "source",
+      "ref_id": "s98"
+    }
+  ]
+}

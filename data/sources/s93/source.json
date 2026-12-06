@@ -5,6 +5,7 @@
   "kind": "post",
   "url": "https://blog.github.com/changelog/2026-09-30-hydrafusion-in-vs-code-and-the-github-copilot-app/",
   "patterns": [
-    "escalation-cascade"
+    "escalation-cascade",
+    "draft-critique-revision"
   ]
 }

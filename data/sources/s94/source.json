@@ -1,0 +1,10 @@
+{
+  "id": "s94",
+  "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+  "author": "Aman Madaan et al.",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2303.17651",
+  "patterns": [
+    "draft-critique-revision"
+  ]
+}

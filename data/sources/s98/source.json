@@ -1,0 +1,10 @@
+{
+  "id": "s98",
+  "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+  "author": "Jie Huang et al.",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2310.01798",
+  "patterns": [
+    "draft-critique-revision"
+  ]
+}
