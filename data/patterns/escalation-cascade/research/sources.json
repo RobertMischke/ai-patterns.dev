@@ -1,10 +1,25 @@
 {
-  "summary": "FrugalGPT provides the direct evidence base for cascading lower-cost and higher-capability models.",
+  "summary": "FrugalGPT motivates quality-triggered escalation. GitHub documents a production instance in Copilot Fusion and reports offline evidence for the earlier HydraFusion preview’s combined selector.",
   "items": [
     {
-      "text": "FrugalGPT evaluates cascades that route requests to more capable models when needed.",
+      "text": "Chen, Zaharia and Zou (2023) learn an acceptance policy for a cascade of language model APIs to trade off performance and cost.",
       "ref_type": "source",
       "ref_id": "s15"
+    },
+    {
+      "text": "The undated Copilot Fusion docs describe a draft judged for acceptance or escalation within one prompt, with only the final response shown. They list Fusion as generally available and use the name Copilot Fusion throughout.",
+      "ref_type": "source",
+      "ref_id": "s91"
+    },
+    {
+      "text": "GitHub’s 4 September 2026 HydraFusion blog describes a CLI research preview, a quality gate for Cascade and benchmark results for the tuned three-workflow selector.",
+      "ref_type": "source",
+      "ref_id": "s92"
+    },
+    {
+      "text": "The 30 September 2026 changelog extends the HydraFusion preview to VS Code 1.140+ and the GitHub Copilot app for Pro, Pro+, Business and Enterprise, and still calls it a research preview.",
+      "ref_type": "source",
+      "ref_id": "s93"
     }
   ]
 }

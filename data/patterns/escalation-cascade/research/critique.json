@@ -1,11 +1,26 @@
 {
   "stance": "mixed",
-  "summary": "A cascade only saves money when escalation signals are reliable and inexpensive.",
+  "summary": "A cascade needs a cheap, reliable acceptance signal. GitHub’s vendor-reported offline results evaluate the tuned HydraFusion selector across Single, Cascade and Critique together.",
   "points": [
     {
-      "text": "Measure failure-detection quality and the escalation rate before treating a cascade as a cost saving.",
-      "severity": "warning",
+      "text": "Calibrate acceptance by task class. Track false accepts, unnecessary escalations and the share of requests that actually finish on the cheap path.",
+      "severity": "note",
       "source_id": "s15"
+    },
+    {
+      "text": "In GitHub’s vendor-reported offline comparison with Claude Opus 5 at medium reasoning for all models, TerminalBench 2.1 scored 84.7% vs 79.8% (+4.9 percentage points) at 67% lower estimated workflow cost. DeepSWE scored 62.6% vs 64.1% (−1.5 points) at 36% lower cost. Internal CheckpointBench scored 77.5% vs 77.6% (−0.1 points) at 65% lower cost. Estimates include all legs, retries and fallbacks.",
+      "severity": "info",
+      "source_id": "s92"
+    },
+    {
+      "text": "GitHub used beam search to develop routing policies and tuned across the evaluation sets it reports. TerminalBench 2.1 was relatively saturated. Test on held-out tasks and compare per-workflow outcomes before attributing the result to Cascade.",
+      "severity": "warning",
+      "source_id": "s92"
+    },
+    {
+      "text": "The docs describe the acceptance decision but do not disclose the judge’s criteria or whether the stronger model starts fresh or repairs the draft. Treat gate calibration and workspace handoff as local design decisions.",
+      "severity": "warning",
+      "source_id": "s91"
     }
   ]
 }

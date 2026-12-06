@@ -1,6 +1,11 @@
 {
-  "summary": "Model routers and AI gateways can select a low-cost model first, estimate quality or confidence, and apply bounded fallbacks. Quality-based escalation must be distinguished from availability retries, which only prove that another endpoint answered.",
+  "summary": "Copilot Fusion demonstrates escalation after inspecting a draft. Gateway routing and availability fallback supply other building blocks. A quality-triggered cascade needs an acceptance decision on the output.",
   "items": [
+    {
+      "text": "Copilot Fusion can select Cascade per prompt. An efficient model drafts, a judge accepts or escalates to a stronger model, and the user sees progress, model names and one final response.",
+      "ref_type": "tool",
+      "ref_id": "copilot"
+    },
     {
       "text": "Amazon Bedrock intelligent prompt routing predicts response-quality differences among configured models, balances quality against cost, and uses a specified fallback model when routing criteria are not met.",
       "ref_type": "external",
