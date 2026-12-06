@@ -25,6 +25,11 @@
       "text": "Vats and Golev, 2026 preliminary preprint: two models across three harnesses on 50 Terminal-Bench Pro tasks produced up to 40-fold differences in tokens per solved task; most paired success-rate differences were statistically inconclusive. It reinforces measuring cost and success separately.",
       "ref_type": "source",
       "ref_id": "s90"
+    },
+    {
+      "text": "GitHub’s vendor-reported offline HydraFusion comparison with Claude Opus 5 reports a quality gain on TerminalBench 2.1 (+4.9 points), a loss on DeepSWE (−1.5) and a near tie on internal CheckpointBench (−0.1), at 67%, 36% and 65% lower estimated workflow cost respectively. This is evidence for task-conditioned workflow choices in the evaluated setting.",
+      "ref_type": "source",
+      "ref_id": "s92"
     }
   ]
 }

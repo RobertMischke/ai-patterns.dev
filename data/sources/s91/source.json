@@ -6,6 +6,8 @@
   "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
   "patterns": [
     "escalation-cascade",
-    "draft-critique-revision"
+    "draft-critique-revision",
+    "companion-model",
+    "model-task-capability"
   ]
 }

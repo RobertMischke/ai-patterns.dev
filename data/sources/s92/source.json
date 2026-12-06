@@ -6,6 +6,7 @@
   "url": "https://blog.github.com/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/",
   "patterns": [
     "escalation-cascade",
-    "draft-critique-revision"
+    "draft-critique-revision",
+    "capability-conditioned-agent-strategy"
   ]
 }

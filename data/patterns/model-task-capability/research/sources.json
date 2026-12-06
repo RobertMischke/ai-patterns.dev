@@ -20,6 +20,11 @@
       "text": "Bommasani and colleagues, in 'Holistic Evaluation of Language Models' (Annals of the New York Academy of Sciences, 2023), evaluate 30 prominent models across 16 core scenarios and seven metric families. The work exposes substantial scenario and metric tradeoffs, supporting a multidimensional capability map rather than a leaderboard rank; it evaluates benchmark behavior, not deployment authority.",
       "ref_type": "external",
       "url": "https://doi.org/10.1111/nyas.15007"
+    },
+    {
+      "text": "Copilot Fusion Standard chooses one model per task. The docs describe capability signals for reasoning, code generation, debugging and tool use, an example of task-fit routing. They do not expose an approved capability map a team could inspect or adopt.",
+      "ref_type": "source",
+      "ref_id": "s91"
     }
   ]
 }
