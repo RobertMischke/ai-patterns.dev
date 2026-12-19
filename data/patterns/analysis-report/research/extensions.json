@@ -20,6 +20,11 @@
       "text": "See Fire, Track, Review for the related use case or counterpoint: Review the artifact, not the agent. Dispatch the task, track the output, inspect the result.",
       "ref_type": "pattern",
       "ref_id": "fire-track-review"
+    },
+    {
+      "text": "Deliver a report as one self-contained HTML file when it needs figures and a structured answer; publish it by link while the file stays the source.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
     }
   ]
 }

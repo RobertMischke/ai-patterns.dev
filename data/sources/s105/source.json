@@ -1,0 +1,10 @@
+{
+  "id": "s105",
+  "title": "Local-first software: you own your data, in spite of the cloud",
+  "author": "Martin Kleppmann, Adam Wiggins, Peter van Hardenberg, Mark McGranaghan",
+  "kind": "paper",
+  "url": "https://www.inkandswitch.com/essay/local-first/",
+  "patterns": [
+    "single-file-html-exchange"
+  ]
+}

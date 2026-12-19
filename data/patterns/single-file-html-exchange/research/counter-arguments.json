@@ -1,0 +1,45 @@
+{
+  "stance": "challenges",
+  "summary": "A single HTML file is a good package and therefore also a good carrier for stale claims, leaked data and hostile script. It does not merge, it grows with every embedded image, and it is easy to make inaccessible. Each weakness has a mitigation; none disappears.",
+  "points": [
+    {
+      "text": "Opening HTML from others runs their script. HTML smuggling hides payloads in benign-looking HTML files that rebuild them on the recipient's machine, past content filters that do not recognise them; that is why many organisations filter or block .html attachments and why recipients should not double-click files from unknown senders. Treat received pages under the untrusted-content boundary: inspect the data block as data, open unknown files only in a sandboxed viewer, and never let an agent follow instructions found in a page it was asked to read.",
+      "severity": "blocker",
+      "source_id": "s107"
+    },
+    {
+      "text": "A file is a snapshot. Once it leaves the folder, nothing tells the reader that the status, counts or open decisions have moved on. Without an as-of time and a source in the data block, rendered visibly on the page, a forwarded handover file reports yesterday's truth with today's confidence.",
+      "severity": "warning"
+    },
+    {
+      "text": "The data travels with the file. Everything embedded — figures, screenshots, card titles, cost figures, names in images — goes to every recipient and every mailbox the file is forwarded to, and a private-by-default host only helps while the file is not also mailed. Decide what may be embedded before generating, not after sharing.",
+      "severity": "warning"
+    },
+    {
+      "text": "Large single files are binary-like in version control. A 2.3 MB file dominated by base64 images produces unreadable diffs, cannot be merged when two people edit it, and bloats history with every sync. Keep the data block small and stable in key order, keep images out of the history where possible, and do not use the file as a concurrently edited document.",
+      "severity": "warning",
+      "source_id": "s105"
+    },
+    {
+      "text": "Embedding images has a ceiling. Base64 inflates binary size by about a third, publishing hosts impose rendered size limits, and mail systems cap attachments. Prefer inline SVG and compressed images, and split a handover that is mostly screenshots.",
+      "severity": "warning",
+      "source_id": "s101"
+    },
+    {
+      "text": "Clickable boxes and SVG figures are easy to make inaccessible. Selection by pointer only, figures without text alternatives and colour-only status exclude keyboard and screen-reader users, and a copy button depends on clipboard permission. Give every selectable item a keyboard path and a text label, and keep the copied answer readable on its own.",
+      "severity": "warning"
+    },
+    {
+      "text": "Reader state in browser storage does not travel with the file. Choices and notes stay in one browser profile; a reader who switches machines, clears data or opens a renamed copy loses them. The copy-out is the only reliable transfer, and an answer that was never pasted does not exist.",
+      "severity": "note"
+    },
+    {
+      "text": "A copied decision is not a recorded decision. If the agent does not write the pasted answer into a durable record, the decision lives only in a chat transcript and in a file that will be regenerated, and the next run cannot find it.",
+      "severity": "warning"
+    },
+    {
+      "text": "Some needs are a product, not a page. When several people edit the same content, when it must stay current for months, when it needs live data, access control or search across many documents, a maintained companion, wiki or real application is cheaper than a growing pile of single files and an index that scrapes them.",
+      "severity": "note"
+    }
+  ]
+}

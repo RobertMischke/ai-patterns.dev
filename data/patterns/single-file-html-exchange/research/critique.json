@@ -1,0 +1,40 @@
+{
+  "stance": "mixed",
+  "summary": "The shape is old and well attested — a single self-contained file, copy and paste as input and output, embedded data — and agents make it cheap enough to produce per question. The evidence is first-hand and practitioner-level; nobody has measured whether decisions get better or faster, and the format's strengths are its risks seen from the recipient's side.",
+  "points": [
+    {
+      "text": "First-hand case study, Agent Studio, December 2026: in two weeks agents wrote 15 explainer pages and kept a folder of work apps current, including a 2.3 MB release-handover app that answers what goes live with the next deploy, what is missing and which decisions are open. Open decisions were answered by number in the agent chat. Qualitative single-operator evidence; no time-to-decision or error rate is claimed.",
+      "severity": "note"
+    },
+    {
+      "text": "An independent practitioner reports more than 150 such single-file tools, almost all written by language models, and names copy and paste as one of the most useful input and output mechanisms. The same post loads libraries from a CDN, which this pattern deliberately forbids for offline use and safety; the trade-off is a larger file.",
+      "severity": "info",
+      "source_id": "s99"
+    },
+    {
+      "text": "The vendor documentation for agent-published artifacts describes the same mechanism: one self-contained page with no backend, inline code, images as data URIs, and an export control that produces text to paste back into the session. It also states a rendered size limit and names large embedded images as the usual cause of failures.",
+      "severity": "info",
+      "source_id": "s101"
+    },
+    {
+      "text": "TiddlyWiki has shipped a wiki as one self-saving HTML file since 2004. The precedent shows durability of the format; it also shows that once a single file must save itself and be edited repeatedly, it has become an application with its own persistence problem.",
+      "severity": "info",
+      "source_id": "s103"
+    },
+    {
+      "text": "The data block rests on the HTML standard: a script element with a non-JavaScript type is not processed by the browser. That makes the embedded JSON a stable, tool-readable surface rather than a convention scraped out of the visible page.",
+      "severity": "info",
+      "source_id": "s104"
+    },
+    {
+      "text": "Explorable explanations argued in 2011 that readers understand better when they can manipulate the author's model. Agent-written explainer pages bring that within reach for one-off questions; whether a clickable page improves understanding over a well-written text has not been measured here.",
+      "severity": "note",
+      "source_id": "s106"
+    },
+    {
+      "text": "Local-first software values ownership, offline use and access that outlives the vendor, which a file in a folder provides. The same essay is the counterpoint: emailed and synced files are poor at concurrent editing, so the format is an exchange medium, not a collaboration medium.",
+      "severity": "warning",
+      "source_id": "s105"
+    }
+  ]
+}

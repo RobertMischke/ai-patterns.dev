@@ -35,6 +35,11 @@
       "text": "Reuse the layered wiki maintenance and learnings stages when the companion takes wiki form.",
       "ref_type": "pattern",
       "ref_id": "wiki-as-cognitive-interface"
+    },
+    {
+      "text": "At the scale of one question, a single-file HTML page carries both directions: the agent syncs its data block, the person copies the answer back as text.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
     }
   ]
 }

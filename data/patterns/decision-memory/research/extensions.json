@@ -35,6 +35,11 @@
       "text": "See Topic Switching in One Long Operator Context for the related use case or counterpoint: Keep a session warm while shared context saves orientation time; reset it when repair density shows that old topics have become interference.",
       "ref_type": "pattern",
       "ref_id": "topic-switching"
+    },
+    {
+      "text": "Decisions answered by copy and paste from a single-file HTML page are input, not records; the agent must write them into the decision record before the page counts as answered.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
     }
   ]
 }

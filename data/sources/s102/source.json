@@ -1,0 +1,10 @@
+{
+  "id": "s102",
+  "title": "Share artifacts",
+  "author": "Anthropic (Claude Help Center)",
+  "kind": "doc",
+  "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+  "patterns": [
+    "single-file-html-exchange"
+  ]
+}

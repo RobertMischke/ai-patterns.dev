@@ -38,6 +38,11 @@
       "text": "Keep the companion synchronized in both directions instead of assuming generation alone prevents drift.",
       "ref_type": "pattern",
       "ref_id": "continuous-two-way-alignment"
+    },
+    {
+      "text": "For a single question, decision or handover, a self-contained HTML file is the portable, per-question form of the same idea; graduate it into the companion when it must stay current or serve many readers.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
     }
   ]
 }

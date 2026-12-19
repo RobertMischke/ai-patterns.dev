@@ -20,6 +20,11 @@
       "text": "Use Agent Fencing so no content block can expand the task's platform-owned authority grant.",
       "ref_type": "pattern",
       "ref_id": "agent-fencing"
+    },
+    {
+      "text": "HTML files received from others run script on open and may smuggle payloads; read their embedded data as data and open them only in a sandbox.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
     }
   ]
 }

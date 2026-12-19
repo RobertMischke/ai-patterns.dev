@@ -1,0 +1,10 @@
+{
+  "id": "s106",
+  "title": "Explorable Explanations",
+  "author": "Bret Victor",
+  "kind": "post",
+  "url": "https://worrydream.com/ExplorableExplanations/",
+  "patterns": [
+    "single-file-html-exchange"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "summary": "The single file is the small, per-question end of the comprehension surfaces in this catalogue. It depends on durable records for the decisions it collects, on provenance for its claims, and on an untrusted-content boundary for the files it receives.",
+  "items": [
+    {
+      "text": "Graduate to a companion app when the same files are kept current for months or read by many people; a single file is the per-question exchange, the companion is the maintained product.",
+      "ref_type": "pattern",
+      "ref_id": "companion-app"
+    },
+    {
+      "text": "Link explainer pages from the wiki, or fold a page into it once it explains something lasting; the wiki is the navigable layer, the single file is the portable one.",
+      "ref_type": "pattern",
+      "ref_id": "wiki-as-cognitive-interface"
+    },
+    {
+      "text": "Treat each page as a generated interface over its data block: regenerate it from the inputs instead of hand-editing the rendered markup.",
+      "ref_type": "pattern",
+      "ref_id": "on-the-fly-generated-uis"
+    },
+    {
+      "text": "Decisions answered by copy and paste must land in durable decision records; the page collects the answer, the record keeps it.",
+      "ref_type": "pattern",
+      "ref_id": "decision-memory"
+    },
+    {
+      "text": "The copy-out channel is the human-to-agent half of two-way alignment at the scale of one question; the agent's sync of the data block is the other half.",
+      "ref_type": "pattern",
+      "ref_id": "continuous-two-way-alignment"
+    },
+    {
+      "text": "Carry as-of time, source and status in the embedded data block, the in-file counterpart of a sidecar, so a forwarded copy states how old it is.",
+      "ref_type": "pattern",
+      "ref_id": "sidecar-metadata"
+    },
+    {
+      "text": "Deliver analysis reports in the same format when they need figures and a structured answer; the file can be published by link and remain the source.",
+      "ref_type": "pattern",
+      "ref_id": "analysis-report"
+    },
+    {
+      "text": "Treat HTML received from others, and anything an agent reads out of it, as provenance-carrying data rather than instructions or a page to run.",
+      "ref_type": "pattern",
+      "ref_id": "untrusted-content-boundary"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "s101",
+  "title": "Share session output as artifacts",
+  "author": "Anthropic (Claude Code Docs)",
+  "kind": "doc",
+  "url": "https://code.claude.com/docs/en/artifacts",
+  "patterns": [
+    "single-file-html-exchange"
+  ]
+}

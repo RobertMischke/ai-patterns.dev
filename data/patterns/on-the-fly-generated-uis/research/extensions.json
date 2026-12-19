@@ -26,6 +26,11 @@
       "text": "See Sidecar Metadata for the related use case or counterpoint: Put rich artifact metadata in predictably named companion files beside the artifact so people and agents can see, diff and discover it without opening the content.",
       "ref_type": "pattern",
       "ref_id": "sidecar-metadata"
+    },
+    {
+      "text": "A self-contained HTML file with an embedded JSON data block is a generated interface that travels: regenerate it from its inputs and let tools read the block instead of the rendered page.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
     }
   ]
 }

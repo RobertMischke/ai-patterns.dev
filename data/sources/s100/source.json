@@ -1,0 +1,10 @@
+{
+  "id": "s100",
+  "title": "Using Claude Code: The Unreasonable Effectiveness of HTML (link post)",
+  "author": "Simon Willison",
+  "kind": "post",
+  "url": "https://simonwillison.net/2026/May/8/unreasonable-effectiveness-of-html/",
+  "patterns": [
+    "single-file-html-exchange"
+  ]
+}

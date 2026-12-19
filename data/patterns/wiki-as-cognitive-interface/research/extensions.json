@@ -30,6 +30,11 @@
       "text": "See Memory Management Is the New Code for the layer beneath the wiki: storage is solved by files in the repository; the maintained work is keeping pages visible, organised and current, with lifecycle states, sidecars, drift bands and pipeline-enforced updates.",
       "ref_type": "pattern",
       "ref_id": "memory-management"
+    },
+    {
+      "text": "Agent-written single-file explainer pages are the portable counterpart of wiki pages: link them from the wiki, and fold one in once what it explains is lasting.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
     }
   ]
 }

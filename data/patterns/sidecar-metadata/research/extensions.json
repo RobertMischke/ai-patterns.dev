@@ -45,6 +45,11 @@
       "text": "Page sidecars that record related tasks, grades and classification are the survey layer of a maintained memory; see Memory Management Is the New Code.",
       "ref_type": "pattern",
       "ref_id": "memory-management"
+    },
+    {
+      "text": "When the artifact must travel as one file, carry the sidecar's as-of time, source and status inside it, in an embedded JSON data block.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
     }
   ]
 }

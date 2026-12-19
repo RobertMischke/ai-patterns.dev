@@ -1,0 +1,10 @@
+{
+  "id": "s104",
+  "title": "HTML Living Standard — The script element: data blocks",
+  "author": "WHATWG",
+  "kind": "doc",
+  "url": "https://html.spec.whatwg.org/multipage/scripting.html#data-block",
+  "patterns": [
+    "single-file-html-exchange"
+  ]
+}

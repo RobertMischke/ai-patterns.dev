@@ -1,0 +1,10 @@
+{
+  "id": "s103",
+  "title": "TiddlyWiki",
+  "author": "Wikipedia contributors",
+  "kind": "doc",
+  "url": "https://en.wikipedia.org/wiki/TiddlyWiki",
+  "patterns": [
+    "single-file-html-exchange"
+  ]
+}

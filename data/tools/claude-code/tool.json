@@ -11,6 +11,7 @@
     "orchestrator-subagent",
     "verbose-intent",
     "context-compaction",
-    "workflow-sized-tasks"
+    "workflow-sized-tasks",
+    "single-file-html-exchange"
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "id": "single-file-html-exchange",
+  "num": "P-60",
+  "category": "sud",
+  "layer": "operating",
+  "classify": "intensified",
+  "title": "Single-File HTML as Exchange Format",
+  "one_liner": "For one question, one decision or one handover, let the agent write a single self-contained HTML file that carries its own figures, data and answer channel: people open it without tooling, click through it and answer by copy and paste.",
+  "problem": "Agents produce far more explanation, analysis and status than a person can absorb from terminal text or Markdown, and the answers people give back are scattered across chat messages that the next run cannot find. The established answers are either too small or too large. A Markdown report cannot show a diagram the reader can click, cannot hold a selection, and leaves the reader to retype a decision in their own words. A maintained companion site, a wiki or a purpose-built app can do all of that, but each is a product with a build, a host, accounts and an owner, which is far too much for a question that lives a week. Between the two sits a recurring need: explain one concept, lay out one set of open decisions, hand over one release, report one study, and get a structured answer back. That artifact has to travel between people and agents through whatever channel is at hand, open on any machine, and still be legible when the chat that produced it is gone. The forces pull against each other. Portability and zero install favour one file, but a file is a snapshot that goes stale silently. A file that carries its own data is a good package, and for the same reason it leaks that data to whoever receives it. A file with interaction must run script on open, which is exactly what a careful recipient should not allow from an unknown sender. And a file that embeds its images and state grows large, opaque to diff and impossible to merge when two people edit it.",
+  "solution": "Make one self-contained HTML file the working format for small, per-question exchange between agents and people. Inline every stylesheet, script and figure; draw diagrams as inline SVG and embed raster images as data in the file, so the page needs no build step, no server and no network and opens with a double-click. Put the machine-readable state in a data block, a script element with a JSON type that the browser does not execute: the question the page answers, status, as-of time, source, next step and the key figures. The agent rewrites that block when it synchronises, and other tools read it without parsing the visible page; an index page can show many files at once by reading their blocks. Make the answer channel explicit: boxes, table rows and decision options are selectable, decisions are numbered so they can be answered by number, and one control copies the selection as finished text for the agent chat. Keep the reader's choices and notes in browser storage until they are copied out, and never treat that storage as the record. Generate the pages from a reusable skill or template in a fixed house style, and run a checker that validates the data block, element IDs and embedded images and rejects any external script, stylesheet or image source. Keep the file in a folder or repository as the source; when a link is needed, publish the same file to a private-by-default host and share from there. Close the loop on the agent side: a pasted decision is input, and the agent writes it into a durable record — a decision record, the card, the companion — before the page is considered answered. Treat HTML received from others as untrusted content, not as a page to run. When the same file is edited by several people, outlives its question or needs live data, move it into a maintained companion, wiki or app.",
+  "keywords": [
+    "single-file HTML",
+    "self-contained HTML",
+    "exchange format",
+    "data block",
+    "copy and paste",
+    "explainer page",
+    "release handover",
+    "decision capture",
+    "local-first",
+    "HTML tools",
+    "artifacts"
+  ]
+}

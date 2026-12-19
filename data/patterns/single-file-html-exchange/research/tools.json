@@ -1,0 +1,25 @@
+{
+  "summary": "The format needs no product, only a browser. The tools below either produce self-contained HTML, publish it, or show how long the one-file approach has worked; none supplies the data-block contract, the checker or the copy-back channel by itself.",
+  "items": [
+    {
+      "text": "Claude Code artifacts publish a single self-contained HTML page from an agent session to a private link that can be shared, inline CSS and JavaScript and embed images as data URIs, and document a copy-as-prompt export as the way to return a decision to the session. The local file can remain the source.",
+      "ref_type": "tool",
+      "ref_id": "claude-code"
+    },
+    {
+      "text": "TiddlyWiki is a non-linear personal notebook that lives in one HTML file and saves itself; it shows the format surviving two decades and also where a single file turns into an application that needs its own saving and sync story.",
+      "ref_type": "external",
+      "url": "https://tiddlywiki.com/"
+    },
+    {
+      "text": "Quarto's embed-resources option renders a document as one HTML file with its images, CSS and JavaScript packed in, which suits reports that start as notebooks or Markdown; large math libraries need an extra option.",
+      "ref_type": "external",
+      "url": "https://quarto.org/docs/output-formats/html-publishing.html"
+    },
+    {
+      "text": "SingleFile is a browser extension and command-line tool (AGPL) that saves a complete web page as one HTML file; useful to freeze a page that was not built self-contained, at the cost of large inlined resources.",
+      "ref_type": "external",
+      "url": "https://github.com/gildas-lormeau/SingleFile"
+    }
+  ]
+}

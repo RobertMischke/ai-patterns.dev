@@ -1,0 +1,10 @@
+{
+  "id": "s107",
+  "title": "Obfuscated Files or Information: HTML Smuggling (T1027.006)",
+  "author": "MITRE ATT&CK",
+  "kind": "doc",
+  "url": "https://attack.mitre.org/techniques/T1027/006/",
+  "patterns": [
+    "single-file-html-exchange"
+  ]
+}
