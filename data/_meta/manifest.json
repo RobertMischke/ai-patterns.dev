@@ -2,10 +2,10 @@
   "generatedAt": "2026-10-11T00:00:00.000Z",
   "locale": "en",
   "counts": {
-    "patterns": 61,
+    "patterns": 62,
     "categories": 8,
     "concepts": 28,
     "tools": 17,
-    "sources": 112
+    "sources": 126
   }
 }

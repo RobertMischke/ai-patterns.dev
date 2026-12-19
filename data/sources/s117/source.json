@@ -1,0 +1,10 @@
+{
+  "id": "s117",
+  "title": "How we built Intelligent UI",
+  "author": "Andrew Chen and Ethan Kay (OpenAI)",
+  "kind": "post",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

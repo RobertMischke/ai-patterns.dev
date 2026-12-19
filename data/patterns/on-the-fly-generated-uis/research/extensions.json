@@ -31,6 +31,11 @@
       "text": "A self-contained HTML file with an embedded JSON data block is a generated interface that travels: regenerate it from its inputs and let tools read the block instead of the rendered page.",
       "ref_type": "pattern",
       "ref_id": "single-file-html-exchange"
+    },
+    {
+      "text": "Generated Interfaces is the hub for this pattern: it sets the axes (scope, vocabulary owner, lifetime, generation time) and the baseline safety rules; this pattern is its cached-lifetime member.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
     }
   ]
 }

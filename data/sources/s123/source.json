@@ -1,0 +1,10 @@
+{
+  "id": "s123",
+  "title": "MCP Apps extension specification (SEP-1865), 2026-01-26",
+  "author": "Model Context Protocol",
+  "kind": "doc",
+  "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/specification/2026-01-26/apps.mdx",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

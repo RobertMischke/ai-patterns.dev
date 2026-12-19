@@ -1,0 +1,10 @@
+{
+  "id": "s125",
+  "title": "Generative UI: LLMs are Effective UI Generators",
+  "author": "Yaniv Leviathan, Dani Valevski, Matan Kalman et al.",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2604.09577",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

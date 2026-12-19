@@ -20,6 +20,11 @@
       "text": "See Agent Fencing for the related use case or counterpoint: The platform owns the durable history; agents receive bounded authority and oversight proportional to trust and risk.",
       "ref_type": "pattern",
       "ref_id": "agent-fencing"
+    },
+    {
+      "text": "Generated Interfaces requires a sandbox on a separate origin for any surface whose vocabulary is owned by nobody, that is free HTML or code.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "summary": "Two first-party engineering accounts and one vendor framework anchor the mechanism axis; two user studies and one benchmark anchor the evidence; vendor announcements anchor the lifetime axis; one security paper, one protocol specification and two essays supply the boundaries and the counter-view. Every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "Andrew Chen and Ethan Kay, OpenAI — How we built Intelligent UI (18 December 2026): from prebuilt cards and rejected inline HTML to model-written code against host primitives, server-side compilation, a native sandboxed runtime and an HTML escape hatch.",
+      "ref_type": "source",
+      "ref_id": "s117"
+    },
+    {
+      "text": "CopilotKit — The Generative UI Spectrum: controlled, declarative and open-ended bands, and the warning against one band for the whole product.",
+      "ref_type": "source",
+      "ref_id": "s118"
+    },
+    {
+      "text": "Chen, Zhang, Zhang, Shao and Yang — Generative Interfaces for Language Models (arXiv 2508.19227v2, October 2025): 50.8 % against 41.1 % preference with 76 real users and 380 queries.",
+      "ref_type": "source",
+      "ref_id": "s119"
+    },
+    {
+      "text": "Anthropic — Claude builds visuals (12 March 2026): inline charts and diagrams in beta, described as temporary and distinguished from permanent artifacts.",
+      "ref_type": "source",
+      "ref_id": "s120"
+    },
+    {
+      "text": "Google — Search at I/O 2026 (19 May 2026): per-question custom layouts in Search, and announced dashboards and trackers users can return to.",
+      "ref_type": "source",
+      "ref_id": "s121"
+    },
+    {
+      "text": "MCP Core Maintainers — MCP Apps (26 January 2026): tools return UI resources rendered in sandboxed iframes, with loggable JSON-RPC and optional user approval for UI-initiated tool calls.",
+      "ref_type": "source",
+      "ref_id": "s122"
+    },
+    {
+      "text": "MCP Apps specification 2026-01-26: separate host and sandbox origins, CSP built from declared domains, and tool visibility for model and app.",
+      "ref_type": "source",
+      "ref_id": "s123"
+    },
+    {
+      "text": "Vishal Motwani and the Google A2UI Team — A2UI 1.0 (11 November 2026): agents describe what to show, apps render registered native components, sensitive values bound on the server never reach the model.",
+      "ref_type": "source",
+      "ref_id": "s124"
+    },
+    {
+      "text": "Leviathan et al. — Generative UI: LLMs are Effective UI Generators (arXiv 2604.09577): strong preference over markdown when speed is ignored, the PAGEN dataset of expert-crafted pages.",
+      "ref_type": "source",
+      "ref_id": "s125"
+    },
+    {
+      "text": "Michael S. Bernstein — The Interface of Theseus (arXiv 2609.06770, UIST Visions 2026): just-in-time, disposable interfaces as a research agenda.",
+      "ref_type": "source",
+      "ref_id": "s126"
+    },
+    {
+      "text": "Wang, Jha and Lin — Confused ChatGPT: Cross-App Context Poisoning via First-Party APIs (arXiv 2606.00485, May 2026).",
+      "ref_type": "source",
+      "ref_id": "s127"
+    },
+    {
+      "text": "Litt, Horowitz, van Hardenberg and Matthews, Ink & Switch — Malleable Software (June 2025): AI code generation alone does not address the barriers to malleability.",
+      "ref_type": "source",
+      "ref_id": "s128"
+    },
+    {
+      "text": "Lu et al. — WebGen-Bench (arXiv 2505.03733): 27.8 % functional for the best agent system, 38.2 % for a fine-tuned model.",
+      "ref_type": "source",
+      "ref_id": "s129"
+    },
+    {
+      "text": "Kenzie Shimrock, Very Good Ventures — Composing an Interface Around a Moving Target (December 2026): the model emits a layout specification naming catalogue components and the app builds the Flutter widgets.",
+      "ref_type": "source",
+      "ref_id": "s130"
+    }
+  ]
+}

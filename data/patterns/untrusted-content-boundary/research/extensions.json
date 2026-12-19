@@ -25,6 +25,11 @@
       "text": "HTML files received from others run script on open and may smuggle payloads; read their embedded data as data and open them only in a sandbox.",
       "ref_type": "pattern",
       "ref_id": "single-file-html-exchange"
+    },
+    {
+      "text": "Generated Interfaces treats everything a generated or embedded surface sends back to the model as untrusted input that crosses this boundary.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
     }
   ]
 }

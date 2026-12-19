@@ -1,0 +1,10 @@
+{
+  "id": "s120",
+  "title": "Claude now creates interactive charts, diagrams and visualizations",
+  "author": "Anthropic",
+  "kind": "post",
+  "url": "https://claude.com/blog/claude-builds-visuals",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

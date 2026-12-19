@@ -1,0 +1,10 @@
+{
+  "id": "s128",
+  "title": "Malleable Software: Restoring User Agency in a World of Locked-Down Apps",
+  "author": "Geoffrey Litt, Josh Horowitz, Peter van Hardenberg and Todd Matthews (Ink & Switch)",
+  "kind": "post",
+  "url": "https://www.inkandswitch.com/essay/malleable-software/",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

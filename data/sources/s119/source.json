@@ -1,0 +1,10 @@
+{
+  "id": "s119",
+  "title": "Generative Interfaces for Language Models",
+  "author": "Jiaqi Chen, Yanzhe Zhang, Yutong Zhang, Yijia Shao and Diyi Yang",
+  "kind": "paper",
+  "url": "https://arxiv.org/html/2508.19227v2",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

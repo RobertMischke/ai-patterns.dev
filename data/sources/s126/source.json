@@ -1,0 +1,10 @@
+{
+  "id": "s126",
+  "title": "The Interface of Theseus: The Rise of Just-In-Time Interfaces",
+  "author": "Michael S. Bernstein",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2609.06770",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

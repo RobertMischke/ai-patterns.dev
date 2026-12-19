@@ -1,0 +1,10 @@
+{
+  "id": "s129",
+  "title": "WebGen-Bench: Evaluating LLMs on Generating Interactive and Functional Websites from Scratch",
+  "author": "Zimu Lu, Yunqiao Yang, Houxing Ren et al.",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2505.03733",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

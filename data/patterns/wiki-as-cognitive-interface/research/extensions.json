@@ -35,6 +35,11 @@
       "text": "Agent-written single-file explainer pages are the portable counterpart of wiki pages: link them from the wiki, and fold one in once what it explains is lasting.",
       "ref_type": "pattern",
       "ref_id": "single-file-html-exchange"
+    },
+    {
+      "text": "Generated Interfaces covers how persistent generated surfaces are produced; the wiki is where lasting ones are published with provenance.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
     }
   ]
 }

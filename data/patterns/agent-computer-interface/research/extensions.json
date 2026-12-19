@@ -40,6 +40,11 @@
       "text": "Tool Use Inspection finds recurring failed calls, wrong flags and oversized outputs in recorded traces; this tool contract is where those findings are fixed.",
       "ref_type": "pattern",
       "ref_id": "tool-use-inspection"
+    },
+    {
+      "text": "Generated Interfaces treats component catalogues, prop schemas and the model-versus-app tool visibility of embedded UIs as a tool contract.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
     }
   ]
 }

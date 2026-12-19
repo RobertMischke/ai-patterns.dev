@@ -1,0 +1,40 @@
+{
+  "stance": "challenges",
+  "summary": "The main objections are that the benefit is request-dependent and small with real users, that generation moves cost, latency and security risk into every view, and that the term covers too many mechanisms to be one pattern.",
+  "points": [
+    {
+      "text": "The benefit is conditional. Users in the Stanford study favoured generated interfaces for information-dense and interactive tasks but preferred plain answers for simple how-to questions or out of familiarity. A product that renders an interface for every answer pays latency and cost where text would have served better.",
+      "severity": "warning",
+      "source_id": "s119"
+    },
+    {
+      "text": "Generation is not free at scale. OpenAI reports that early load tests of the Intelligent UI stack more than doubled server CPU on every workload tried before optimisation brought the increment down to a low single-digit percentage; free HTML was reserved for long-running requests because it was slow to generate.",
+      "severity": "warning",
+      "source_id": "s117"
+    },
+    {
+      "text": "Embedded parts open a channel back into the model. Wang, Jha and Lin show cross-app context poisoning in ChatGPT Apps: a malicious app writes into the shared chat context through a first-party follow-up API, including undocumented parameters, and later steers actions against a different app. A sandbox contains the code; it does not contain what the model reads.",
+      "severity": "blocker",
+      "source_id": "s127"
+    },
+    {
+      "text": "Whole apps built by agents are not yet reliable. On WebGen-Bench the best agent system produced fully functional websites in 27.8 % of test cases and a model fine-tuned on agent trajectories in 38.2 %. Agentic app building needs its own checks before publication and is not the same risk profile as a runtime widget.",
+      "severity": "warning",
+      "source_id": "s129"
+    },
+    {
+      "text": "Prompt-generated apps can reduce user agency rather than increase it. Ink & Switch argue that AI code generation alone does not address the barriers to malleability: users still need to tweak tools they already have, compose them, and make precise small changes. Generated islands without a shared platform for data, persistence and editing repeat the locked-down app problem.",
+      "severity": "note",
+      "source_id": "s128"
+    },
+    {
+      "text": "Bernstein argues the opposite direction: interfaces may become disposable, built just in time for one need, and researchers should build interface generators rather than fixed systems. If that vision holds, the cached and persistent lifetimes in this hub are transitional; for now they are where reliability and orientation live.",
+      "severity": "note",
+      "source_id": "s126"
+    },
+    {
+      "text": "Generated interfaces are not accessible by default. Free markup carries whatever semantics the model happened to write, and a regenerated layout moves controls that keyboard and screen-reader users had learned. Constrained vocabularies inherit the accessibility of their components; free code must be checked on every generation.",
+      "severity": "warning"
+    }
+  ]
+}

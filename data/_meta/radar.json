@@ -96,6 +96,7 @@
     "capability-conditioned-agent-strategy": "assess",
     "draft-critique-revision": "assess",
     "single-file-html-exchange": "trial",
-    "tool-use-inspection": "trial"
+    "tool-use-inspection": "trial",
+    "generated-interfaces": "trial"
   }
 }

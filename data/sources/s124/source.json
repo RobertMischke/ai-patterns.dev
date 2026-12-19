@@ -1,0 +1,10 @@
+{
+  "id": "s124",
+  "title": "A2UI 1.0: build delightful, fast, reliable agentic experiences",
+  "author": "Vishal Motwani and the Google A2UI Team",
+  "kind": "post",
+  "url": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

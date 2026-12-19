@@ -1,0 +1,35 @@
+{
+  "stance": "mixed",
+  "summary": "The direction is well attested: several large vendors ship generated interfaces in production and at least two have published why they moved between mechanisms. The evidence for user benefit is thinner than the marketing, and no independent study compares the mechanisms against each other.",
+  "points": [
+    {
+      "text": "OpenAI documents the path behind ChatGPT's Intelligent UI (December 2026): prebuilt answer cards looked polished and were fast but could not cover the range of requests, model-written HTML was slow to generate and caused WebView performance problems on mobile, and the shipped design lets the model write code against host-owned JSX-like primitives that a server-side compiler turns into a program rendered natively in a sandbox, with inline HTML kept as an escape hatch. This is the strongest first-party account of why the vocabulary owner, not the size of the output, decides the forces.",
+      "severity": "info",
+      "source_id": "s117"
+    },
+    {
+      "text": "CopilotKit describes the same choice as three bands (controlled, declarative, open-ended) and calls picking one band for the whole product the most common architectural mistake; it recommends mapping each surface to its band. That is the per-surface decision this hub makes central. It is vendor guidance, not a measured result.",
+      "severity": "info",
+      "source_id": "s118"
+    },
+    {
+      "text": "With real users the advantage is modest. In the Stanford study, 76 participants brought their own queries and preferred the generated interface in 50.8 % of 380 comparisons and the conversational answer in 41.1 %, with 8.2 % ties, although benchmark judgements had shown much larger margins. The authors also note that their system generates an interface even when none is needed and that refinement can take minutes.",
+      "severity": "warning",
+      "source_id": "s119"
+    },
+    {
+      "text": "Google's research reports that people overwhelmingly preferred generated pages over markdown when generation speed is ignored, and that the results were at least comparable to expert-crafted pages in about half the cases. Ignoring speed is exactly the condition a product cannot meet, so this supports the Dynamic App segment as a research direction, not as a default.",
+      "severity": "note",
+      "source_id": "s125"
+    },
+    {
+      "text": "Vendors draw the lifetime line themselves: Anthropic calls its inline chat visuals temporary aids that change or disappear as the conversation evolves and separates them from permanent artifacts; Google separates per-question layouts in Search from dashboards and trackers users come back to. Lifetime is therefore a product decision with different obligations, not an implementation detail.",
+      "severity": "info",
+      "source_id": "s120"
+    },
+    {
+      "text": "No independent study compares catalogue selection, host-rendered specifications, sandboxed embedded apps and free code on the same tasks for safety, latency, accessibility and user outcome. The axes in this hub are an analytic cut from vendor documentation and a handful of studies; treat ring trial as a statement about the framing, not about any single mechanism.",
+      "severity": "warning"
+    }
+  ]
+}

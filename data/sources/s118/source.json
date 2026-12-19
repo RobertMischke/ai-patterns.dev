@@ -1,0 +1,10 @@
+{
+  "id": "s118",
+  "title": "The Generative UI Spectrum",
+  "author": "CopilotKit",
+  "kind": "doc",
+  "url": "https://www.copilotkit.ai/generative-ui-spectrum",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

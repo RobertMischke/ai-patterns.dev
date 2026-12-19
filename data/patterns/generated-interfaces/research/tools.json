@@ -1,0 +1,30 @@
+{
+  "summary": "Tools sort by who owns the vocabulary. Protocol and framework status as of December 2026; each tool covers one or two mechanisms, none covers the per-surface decision.",
+  "items": [
+    {
+      "text": "MCP Apps (stable since 26 January 2026): a tool declares a ui:// resource that the host renders in a sandboxed iframe behind a proxy on a different origin, with a CSP built from declared domains. Vocabulary owned by the third party; the host lends styles.",
+      "ref_type": "external",
+      "url": "https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/"
+    },
+    {
+      "text": "A2UI 1.0 (Google, 11 November 2026): the agent describes the screen, the app renders it with its own registered components; renderers for React, Angular, Lit, Flutter and SwiftUI, with Jetpack Compose still on 0.9.1. Vocabulary owned by the developer.",
+      "ref_type": "external",
+      "url": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/"
+    },
+    {
+      "text": "Adaptive Card response templates in Microsoft 365 Copilot API plugins: the developer defines static or dynamic templates and the API data fills them; the model does not write the card. Image and link domains must be declared.",
+      "ref_type": "external",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/api-plugin-adaptive-cards"
+    },
+    {
+      "text": "Vercel AI SDK: the React Server Components path for streaming generated components is documented as experimental, and the SDK recommends AI SDK UI with typed tool parts for production.",
+      "ref_type": "external",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/overview"
+    },
+    {
+      "text": "CopilotKit supports controlled, declarative and open-ended generative UI in one framework, which makes the per-surface choice explicit in code.",
+      "ref_type": "external",
+      "url": "https://www.copilotkit.ai/generative-ui-spectrum"
+    }
+  ]
+}

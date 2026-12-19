@@ -20,6 +20,11 @@
       "text": "Tool Use Inspection reads recorded runs for the share of tokens spent on rework, polling and cache writes, so a budget can be held by fixing causes instead of raised to fit them.",
       "ref_type": "pattern",
       "ref_id": "tool-use-inspection"
+    },
+    {
+      "text": "Generated Interfaces budgets latency, cost and output tokens per surface; free markup costs far more output than the text it decorates.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
     }
   ]
 }

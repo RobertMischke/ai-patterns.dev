@@ -1,0 +1,10 @@
+{
+  "id": "s127",
+  "title": "Confused ChatGPT: Cross-App Context Poisoning via First-Party APIs",
+  "author": "Chao Wang, Somesh Jha and Zhiqiang Lin",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2606.00485",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

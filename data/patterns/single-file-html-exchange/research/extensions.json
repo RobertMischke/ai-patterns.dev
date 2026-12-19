@@ -45,6 +45,11 @@
       "text": "Tool Use Inspection studies can be delivered as single-file HTML reports with figures and numbered findings, so the owner answers which fixes to make by number.",
       "ref_type": "pattern",
       "ref_id": "tool-use-inspection"
+    },
+    {
+      "text": "Generated Interfaces is the neighbouring hub for model-generated surfaces. The single file shares the forces of free code but answers by copy and paste, so it has no live channel back into the model.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "id": "s130",
+  "title": "Composing an Interface Around a Moving Target",
+  "author": "Kenzie Shimrock (Very Good Ventures)",
+  "kind": "post",
+  "url": "https://verygood.ventures/blog/composing-an-interface-around-a-moving-target/",
+  "patterns": [
+    "generated-interfaces"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "summary": "The hub sets the axes and the baseline rules; neighbouring entries supply the isolation, the trust boundary, the tool contract and the surfaces that consume generated views. Variants by mechanism are not yet catalogued; the existing generated-view pattern is the first member.",
+  "items": [
+    {
+      "text": "On-the-Fly Generated UIs is the existing member of this family: cached views generated from declared inputs and regenerated when those inputs change. It covers the cached lifetime on the developer-catalogue and free-markup ends of the vocabulary axis.",
+      "ref_type": "pattern",
+      "ref_id": "on-the-fly-generated-uis"
+    },
+    {
+      "text": "A Companion App consumes generated views to help people understand a system; it describes the goal, this hub describes the generation mechanisms it may use.",
+      "ref_type": "pattern",
+      "ref_id": "companion-app"
+    },
+    {
+      "text": "Single-File HTML as Exchange Format is a sibling outside the hub. It shares the forces of free code (accessibility, design binding, no network), but it serves a handover between agent and person, and its answer returns by copy and paste, so it lacks the live channel back into the model that burdens embedded parts.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
+    },
+    {
+      "text": "Anything a generated or embedded surface sends back to the model, such as follow-up messages, context updates or UI-initiated tool calls, crosses the untrusted-content boundary and must be treated as data, not instruction.",
+      "ref_type": "pattern",
+      "ref_id": "untrusted-content-boundary"
+    },
+    {
+      "text": "A sandbox is the isolation prerequisite for any surface whose vocabulary is owned by nobody: free code runs in a separate origin with declared domains only.",
+      "ref_type": "pattern",
+      "ref_id": "sandbox"
+    },
+    {
+      "text": "Component descriptions, prop schemas and the tool visibility split between model and app in MCP Apps are a tool contract; design them with the same care as any agent-computer interface.",
+      "ref_type": "pattern",
+      "ref_id": "agent-computer-interface"
+    },
+    {
+      "text": "Budget the tokens of a generated surface per answer: layout, styling and behaviour cost far more output than the text they decorate, and free markup costs most.",
+      "ref_type": "pattern",
+      "ref_id": "token-budget"
+    },
+    {
+      "text": "Publish persistent generated surfaces into the wiki with provenance and version history when they explain something lasting.",
+      "ref_type": "pattern",
+      "ref_id": "wiki-as-cognitive-interface"
+    },
+    {
+      "text": "Open extension point, Model Decides, Code Lays Out: the model returns which catalogue components to show and their values, and deterministic application code builds and arranges the widgets. One practitioner source describes this split; it stays an extension point until a second independent source supports it.",
+      "ref_type": "source",
+      "ref_id": "s130"
+    }
+  ]
+}
