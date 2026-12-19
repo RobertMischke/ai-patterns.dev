@@ -1,0 +1,20 @@
+{
+  "stance": "challenges",
+  "summary": "No vendor discloses its trigger rules and no study measures a router's effect, so the recipe rests on one study's proposal and product observation.",
+  "points": [
+    {
+      "text": "Google has not said what types of queries will trigger generative UI as it expands from AI Mode into AI Overviews; the routing logic of the largest deployment is opaque.",
+      "severity": "warning",
+      "source_id": "s156"
+    },
+    {
+      "text": "OpenAI's engineering account of Intelligent UI does not describe when the interface is shown, how requests are routed to it or whether users can turn it off.",
+      "severity": "warning",
+      "source_id": "s117"
+    },
+    {
+      "text": "A misrouted request costs twice: a needed interface withheld forces a follow-up turn, and an unneeded one costs latency and attention. The effect of a router on satisfaction or cost has not been measured in any published study.",
+      "severity": "note"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ephemeral-free-form-visual",
+  "num": "P-66",
+  "category": "sud",
+  "layer": "infra",
+  "classify": "new",
+  "abstraction": "variant",
+  "title": "Ephemeral Free-Form Visual",
+  "one_liner": "For a one-off explanatory visual, the model writes HTML, SVG or script that runs in an isolated frame under a strict content security policy without open network access; design guidance is loaded when needed, and the visual is gone when the conversation moves on.",
+  "problem": "Some answers are best explained by a picture no catalogue anticipated: a diagram of this particular mechanism, a small simulation with one slider, a chart whose shape only this question calls for. A registered component or a host specification cannot express it, and writing a fixed component for a question asked once is not worth it. Letting the model write free markup or script is the only mechanism with that range, and it brings every cost of free code at once. Generation is slow because layout, styling and behaviour all cost output tokens; a page can take a minute or two. The output must be checked and sometimes repaired, and weaker models fail often. Without guidance the result drifts into generic decoration that does not match the product and adds noise instead of meaning. Generated markup is not accessible by default. On mobile the visual runs in a WebView, and several of them can destabilise the app. And the code is written by nobody the host trusts, so it must not reach the host's origin, cookies or the open network.",
+  "solution": "Use free code only for short-lived explanatory visuals that the more constrained variants cannot express, and only behind a router that decided an interface helps at all. Render the output in a sandboxed iframe on an origin separate from the host, with scripts allowed but never together with same-origin access, and with a content security policy that blocks network requests except to an explicit allowlist, empty by default; libraries the visual may use are bundled or served from that list, never fetched at will. Do not render model-written markup into the host page and do not let it trigger automatic outbound requests such as images, previews or nested frames. Load design guidance on demand: pass the host's shared styles and a short house brief into the generation context when a visual is requested rather than in every turn, so the output matches the product without paying the tokens on every answer. Validate and repair before showing: parse the output, run post-processors for common faults, and gate it through the accessibility checks that free code needs per generation; if repair fails, fall back to the text answer instead of showing a broken visual. Stream or show a placeholder so the text answer is not held back. Cap the number of live frames per conversation and unload old ones, because each costs memory and, on mobile, a WebView. Keep the visual ephemeral by contract: tell the user it may change or disappear, do not persist it as a record, and do not give it a channel to post messages or call tools; if it needs either, it is an embedded app part, and if someone needs to keep or hand it over, export it as a single self-contained file. Unlike a host-rendered specification, this variant gives up native look and guaranteed semantics in exchange for range, so keep it the exception and measure how often it is chosen.",
+  "keywords": [
+    "free-form HTML",
+    "inline visuals",
+    "SVG",
+    "generated diagram",
+    "explanatory visual",
+    "Dynamic Widget",
+    "ephemeral UI",
+    "sandboxed iframe",
+    "content security policy",
+    "no network",
+    "design guidelines on demand",
+    "post-processing",
+    "WebView",
+    "AI slop",
+    "accessibility",
+    "Generated Interfaces"
+  ]
+}

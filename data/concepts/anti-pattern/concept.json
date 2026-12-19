@@ -3,6 +3,7 @@
   "term": "Anti-pattern",
   "short": "A recurring solution that looks reasonable but consistently produces worse outcomes.",
   "patterns": [
-    "no-pro-framing"
+    "no-pro-framing",
+    "generated-ui-by-default"
   ]
 }

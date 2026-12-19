@@ -6,6 +6,7 @@
   "url": "https://genai.owasp.org/llm2026/llm102026-improper-output-handling/",
   "patterns": [
     "untrusted-content-boundary",
-    "sandboxed-embedded-app-part"
+    "sandboxed-embedded-app-part",
+    "ephemeral-free-form-visual"
   ]
 }

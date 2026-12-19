@@ -1,0 +1,40 @@
+{
+  "summary": "A variant of the Generated Interfaces hub at the free-code, ephemeral end of both axes. It depends on a sandbox and on the untrusted-content boundary, needs the accessibility gate per generation, and hands persistent or handed-over results to the single-file exchange format.",
+  "items": [
+    {
+      "text": "Parent hub: Generated Interfaces. This variant is the vocabulary-owned-by-nobody, ephemeral-lifetime mechanism, usually a Dynamic Widget inside a chat answer.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Sandbox is the isolation prerequisite: a separate origin, scripts without same-origin access and no network beyond an explicit allowlist.",
+      "ref_type": "pattern",
+      "ref_id": "sandbox"
+    },
+    {
+      "text": "The visual is untrusted output. It gets no channel back into the model; if a product adds one, that channel falls under the boundary's rules for UI-to-model channels.",
+      "ref_type": "pattern",
+      "ref_id": "untrusted-content-boundary"
+    },
+    {
+      "text": "Free code must pass the accessibility gate on every generation, because no component library vouches for its semantics.",
+      "ref_type": "pattern",
+      "ref_id": "accessibility-gate-generated-ui"
+    },
+    {
+      "text": "Single-File HTML as Exchange Format is the persistent, handed-over form of the same technique: when a visual must be kept or shared, export it as one self-contained file instead of persisting the ephemeral frame.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
+    },
+    {
+      "text": "When a visual needs to call tools or post messages, it is no longer ephemeral free code but an embedded app part with a declared view, logged JSON-RPC and host-rendered confirmation.",
+      "ref_type": "pattern",
+      "ref_id": "sandboxed-embedded-app-part"
+    },
+    {
+      "text": "Route Before You Render decides whether a request gets text, a control or an interface before any free code is generated; this variant is the most expensive branch of that router.",
+      "ref_type": "pattern",
+      "ref_id": "route-before-you-render"
+    }
+  ]
+}

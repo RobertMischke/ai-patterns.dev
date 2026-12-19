@@ -1,0 +1,10 @@
+{
+  "id": "s155",
+  "title": "Generative UI and Outcome-Oriented Design",
+  "author": "Kate Moran and Sarah Gibbons (Nielsen Norman Group)",
+  "kind": "post",
+  "url": "https://www.nngroup.com/articles/generative-ui/",
+  "patterns": [
+    "generated-ui-by-default"
+  ]
+}

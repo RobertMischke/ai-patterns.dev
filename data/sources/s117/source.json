@@ -7,6 +7,9 @@
   "patterns": [
     "generated-interfaces",
     "catalog-bound-component-selection",
-    "host-rendered-declarative-ui-spec"
+    "host-rendered-declarative-ui-spec",
+    "ephemeral-free-form-visual",
+    "route-before-you-render",
+    "generated-ui-by-default"
   ]
 }

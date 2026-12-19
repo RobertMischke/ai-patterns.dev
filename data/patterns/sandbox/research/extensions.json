@@ -30,6 +30,11 @@
       "text": "Sandboxed Embedded App Part runs third-party views in an iframe on a separate origin with declared domains only; the sandbox contains the code, and the untrusted-content boundary handles what the view sends to the model.",
       "ref_type": "pattern",
       "ref_id": "sandboxed-embedded-app-part"
+    },
+    {
+      "text": "Ephemeral Free-Form Visual runs model-written script in a sandboxed frame on a separate origin, without same-origin access and without network beyond an allowlist.",
+      "ref_type": "pattern",
+      "ref_id": "ephemeral-free-form-visual"
     }
   ]
 }

@@ -35,6 +35,11 @@
       "text": "See Spec-Driven Development for the related use case or counterpoint: The spec is the source of truth, not the code.",
       "ref_type": "pattern",
       "ref_id": "spec-driven"
+    },
+    {
+      "text": "Accessibility Gate for Generated UI applies the safety net to generated interfaces: axe scans, lint and role-based checks as postconditions before display or publication.",
+      "ref_type": "pattern",
+      "ref_id": "accessibility-gate-generated-ui"
     }
   ]
 }

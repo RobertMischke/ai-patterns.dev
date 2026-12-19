@@ -35,6 +35,11 @@
       "text": "Draft, Critique, Revise uses pre-delivery feedback to guide one rewrite. A fixed pipeline gate can check that revised artifact against its explicit release standard.",
       "ref_type": "pattern",
       "ref_id": "draft-critique-revision"
+    },
+    {
+      "text": "Accessibility Gate for Generated UI uses a judge with a rubric for the semantic accessibility faults that rule engines cannot see.",
+      "ref_type": "pattern",
+      "ref_id": "accessibility-gate-generated-ui"
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "summary": "The remedy is the routing recipe; the hub explains why the cost of each mechanism should only be paid where it helps.",
+  "items": [
+    {
+      "text": "Route Before You Render is the remedy: decide text, control or interface per request, with caps and a user setting that includes off.",
+      "ref_type": "pattern",
+      "ref_id": "route-before-you-render"
+    },
+    {
+      "text": "Generated Interfaces lists the request-dependent benefit among its forces and makes routing a baseline rule for every mechanism.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Classified under the Anti-pattern concept so this failure mode stays discoverable as advice to avoid.",
+      "ref_type": "concept",
+      "ref_id": "anti-pattern"
+    }
+  ]
+}

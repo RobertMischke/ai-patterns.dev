@@ -1,0 +1,19 @@
+{
+  "stance": "challenges",
+  "summary": "Steelman: the largest search product applies generated layouts broadly without asking, which suggests that a default can work, though most likely because a router decides per query.",
+  "points": [
+    {
+      "text": "Steelman: Google announced that Search can build \"the ideal response, in the right format for your question — completely on the fly\" and made generative UI available to everyone in Search, free of charge, without describing an opt-in. If the world's largest answer surface treats generated layouts as normal output, a default may be what users come to expect.",
+      "severity": "warning",
+      "source_id": "s121"
+    },
+    {
+      "text": "The same rollout is not literally every answer: interactive tools appear only when Google's model decides they would help, and Google has not said which queries trigger generative UI as it expands into AI Overviews. The steelman therefore argues for a default backed by an undisclosed router, which is the remedy of this entry, not the anti-pattern.",
+      "severity": "note",
+      "source_id": "s156"
+    },
+    {
+      "text": "Generated output may raise engagement and discovery for users who did not know a visual would help, and an opt-out setting is used by few people. No source quantifies this effect, and none reports the engagement or retention effect of an always-on default."
+    }
+  ]
+}

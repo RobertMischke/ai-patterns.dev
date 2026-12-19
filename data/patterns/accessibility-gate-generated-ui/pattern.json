@@ -1,0 +1,29 @@
+{
+  "id": "accessibility-gate-generated-ui",
+  "num": "P-67",
+  "category": "trust",
+  "layer": "infra",
+  "classify": "new",
+  "abstraction": "recipe",
+  "title": "Accessibility Gate for Generated UI",
+  "one_liner": "Every generated interface passes axe, lint and role-based checks before it is shown or published: once per component for a catalogue, on every generation for free code.",
+  "problem": "Generated interfaces are not accessible by default. Models write whatever markup their training suggests: low-contrast colours, unlabelled inputs, headings as styled text, controls that cannot be reached by keyboard, charts without a text alternative. Asking for accessibility in the prompt helps but does not remove violations, and it can make the interface work worse. The cost of a check depends on the mechanism. A catalogue component is written once and can be audited once; free code is new on every turn and must be checked on every turn, inside the latency budget of an answer. Automated checkers are fast and precise but find only part of the problems, and some problems, such as a label that exists but says nothing useful, are semantic and invisible to rule engines. The forces are the price of checking every output against the follow-on cost of showing an interface that some users cannot use, and of publishing it where it is hard to recall.",
+  "solution": "Put a gate between generation and display, and between generation and publication, and make the depth depend on the mechanism. For a component catalogue or a host-rendered specification, audit each registered component and each renderer once, in the component library's test suite, with automated checks plus a manual keyboard and screen-reader pass; at run time, validate only that the generated props or specification use those components as declared, for example that required labels and text alternatives are filled. For free code, run the gate on every generation: render the output headless, run an axe-based scan and an HTML and ARIA lint, and add role-based checks that every interactive element can be found by role and accessible name and reached by keyboard, that every chart or diagram has a text alternative, and that contrast meets the host's tokens. Feed violations back to the generator for one bounded repair attempt, then show the text answer instead if the repair fails; never ship a known violation silently. For persistent or published interfaces, add a semantic check, an LLM judge or a human review for labels and alternatives that exist but mean nothing, because rule engines cannot see those. Do not rely on accessibility instructions in the prompt as the control: measure functional correctness alongside accessibility, because such instructions have been shown to trade one for the other. Log every gate result with the generator and model version, and report the share of outputs that needed repair or fell back. Treat the automated gate as a floor, not a certificate.",
+  "keywords": [
+    "accessibility",
+    "WCAG",
+    "axe-core",
+    "accessibility lint",
+    "role-based checks",
+    "accessible name",
+    "keyboard navigation",
+    "colour contrast",
+    "text alternative",
+    "LLM judge",
+    "repair loop",
+    "fallback to text",
+    "generated UI",
+    "quality gate",
+    "Generated Interfaces"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "s151",
+  "title": "Measuring the Semantic Accessibility Gap in LLM-Generated Web UIs",
+  "author": "Tommaso Calò, Alexandra-Elena Guriţă and Luigi De Russis",
+  "kind": "paper",
+  "url": "https://tommasocalo.github.io/papers/semacces",
+  "patterns": [
+    "accessibility-gate-generated-ui"
+  ]
+}

@@ -25,6 +25,11 @@
       "text": "Draft, Critique, Revise sends combined reviewer feedback to the original drafter for one revision. Choose it when improving the draft is the goal and escalation is unnecessary.",
       "ref_type": "pattern",
       "ref_id": "draft-critique-revision"
+    },
+    {
+      "text": "Route Before You Render applies the same cheapest-first logic to output form: text first, a control or a generated interface only when signals say it will help.",
+      "ref_type": "pattern",
+      "ref_id": "route-before-you-render"
     }
   ]
 }

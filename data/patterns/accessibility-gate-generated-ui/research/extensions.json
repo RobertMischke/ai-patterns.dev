@@ -1,0 +1,30 @@
+{
+  "summary": "A recipe that applies the deterministic safety net and the quality-gate idea to generated interfaces; it is cheap for catalogue variants and mandatory per generation for free code.",
+  "items": [
+    {
+      "text": "Parent hub: Generated Interfaces lists accessibility among the forces of every mechanism; this recipe is how to enforce it.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Executable Safety Net supplies the principle: deterministic checks such as axe scans and lint run as hard postconditions before output is shown or published.",
+      "ref_type": "pattern",
+      "ref_id": "executable-safety-net"
+    },
+    {
+      "text": "Quality Gate Agents supply the semantic layer: a judge with a rubric for labels and text alternatives that rule engines cannot evaluate.",
+      "ref_type": "pattern",
+      "ref_id": "quality-gate-agents"
+    },
+    {
+      "text": "Catalog-Bound Component Selection pays the accessibility check once per component; at run time only declared props such as labels need validating.",
+      "ref_type": "pattern",
+      "ref_id": "catalog-bound-component-selection"
+    },
+    {
+      "text": "Ephemeral Free-Form Visual must pass this gate on every generation, with a bounded repair and a text fallback.",
+      "ref_type": "pattern",
+      "ref_id": "ephemeral-free-form-visual"
+    }
+  ]
+}

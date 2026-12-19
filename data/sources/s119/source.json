@@ -5,6 +5,8 @@
   "kind": "paper",
   "url": "https://arxiv.org/html/2508.19227v2",
   "patterns": [
-    "generated-interfaces"
+    "generated-interfaces",
+    "route-before-you-render",
+    "generated-ui-by-default"
   ]
 }

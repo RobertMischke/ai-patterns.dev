@@ -1,0 +1,27 @@
+{
+  "id": "route-before-you-render",
+  "num": "P-68",
+  "category": "routing",
+  "layer": "infra",
+  "classify": "new",
+  "abstraction": "recipe",
+  "title": "Route Before You Render",
+  "one_liner": "Before generating anything, a router decides whether the answer gets text, a control or an interface, with caps on size and frequency and a user setting that includes off.",
+  "problem": "A generated interface helps some requests and burdens others. For data analysis or a comparison with many options, an interactive view beats a paragraph by a wide margin; for a simple how-to question, extra controls add cognitive load and latency, and users prefer the text. Products that generate an interface for every request pay the generation cost everywhere and annoy the users the interface does not serve. Between text and a full interface there is a cheap middle: a small control, such as a few options to tick, that speeds up a clarifying question without redrawing the answer. Vendors make this choice in their products but do not publish the rules, so teams have no reference for when to render what. The forces are benefit on information-dense tasks against noise, latency and cost on simple ones, and the visual load that accumulates when every answer arrives with something to look at.",
+  "solution": "Make the decision explicit and early. Before any interface is generated, classify the request into one of three outputs: text, a control from the catalogue (for example a short multiple-choice question when the model needs details), or a generated interface, and within the last choose the most constrained mechanism that covers it. Use cheap signals first: the domain or intent of the request, whether it involves data to explore, several options to compare or a parameter to vary, whether the user asked for a visual, and the device; a semantic router or a small classifier is enough and should take milliseconds, not a generation call. Default to text when unsure. Put caps in the router, not in hope: a maximum number of controls per turn and questions per control, a maximum number of generated views per conversation, and a latency and token budget beyond which the router chooses a lighter output. Give the user a setting with at least automatic, only when asked, and off, and honour an explicit request in either direction in the turn itself. When a generated interface is chosen, start the text answer anyway so the user is never waiting on the visual alone. Log the routing decision, its inputs and whether the user engaged with the output, ignored it or asked for text, and use those numbers to tune the thresholds; nobody publishes reference values, so each product has to measure its own.",
+  "keywords": [
+    "routing",
+    "generative UI",
+    "when to render",
+    "text versus interface",
+    "classifier",
+    "semantic router",
+    "AskUserQuestion",
+    "clarifying controls",
+    "caps",
+    "user setting",
+    "opt-out",
+    "visual load",
+    "Generated Interfaces"
+  ]
+}

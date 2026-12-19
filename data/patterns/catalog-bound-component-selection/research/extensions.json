@@ -30,6 +30,16 @@
       "text": "When the coverage log shows a long tail of requests no registered component fits, add a host-rendered declarative specification built from the same catalogue rather than free markup.",
       "ref_type": "pattern",
       "ref_id": "host-rendered-declarative-ui-spec"
+    },
+    {
+      "text": "Accessibility Gate for Generated UI: audit each registered component once; at run time validate only that declared labels and text alternatives are filled.",
+      "ref_type": "pattern",
+      "ref_id": "accessibility-gate-generated-ui"
+    },
+    {
+      "text": "Route Before You Render uses a capped catalogue control, such as a short multiple-choice question, as the middle branch between text and a generated interface.",
+      "ref_type": "pattern",
+      "ref_id": "route-before-you-render"
     }
   ]
 }

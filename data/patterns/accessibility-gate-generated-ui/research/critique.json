@@ -1,0 +1,26 @@
+{
+  "stance": "mixed",
+  "summary": "Two recent studies show that generated interfaces carry many accessibility faults, both syntactic and semantic, which supports a gate; there is no documented production example of such a gate at run time, so the ring is trial.",
+  "points": [
+    {
+      "text": "Huq et al. generated 90 websites with coding agents; none was fully accessible, with an average of 80.43 violated interface elements and 13 WCAG success criteria violated at least once, colour contrast most often, followed by labelling, semantic structure, keyboard and visualisation failures.",
+      "severity": "warning",
+      "source_id": "s150"
+    },
+    {
+      "text": "Calò, Guriţă and De Russis analysed 300 interfaces from three commercial models and found 541 semantic violations across six fault types, about 1.8 per interface, which syntax checkers cannot judge. An LLM judge recalled 80–92 % of injected faults, which supports a semantic layer on top of rule engines.",
+      "severity": "info",
+      "source_id": "s151"
+    },
+    {
+      "text": "Accessibility instructions alone are not a control: in the same study by Huq et al., accessibility skills significantly improved scores but eliminated no site's violations, and functional correctness decreased.",
+      "severity": "warning",
+      "source_id": "s150"
+    },
+    {
+      "text": "Pawar describes the layered set-up this recipe adapts: accessibility lint, component tests with axe, browser audits with @axe-core/playwright, and queries by role and accessible name that fail when a screen reader would. In that article the layers gate commits and merges in CI, not views at run time, and accessible component primitives carry the semantics so the model mainly styles.",
+      "severity": "info",
+      "source_id": "s152"
+    }
+  ]
+}

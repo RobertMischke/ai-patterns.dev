@@ -5,6 +5,7 @@
   "kind": "post",
   "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
   "patterns": [
-    "generated-interfaces"
+    "generated-interfaces",
+    "generated-ui-by-default"
   ]
 }

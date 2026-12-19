@@ -55,6 +55,11 @@
       "text": "Sandboxed Embedded App Part uses the same technique inside a host conversation with a live channel into the model; this pattern answers by copy and paste and lacks that channel and its injection risk.",
       "ref_type": "pattern",
       "ref_id": "sandboxed-embedded-app-part"
+    },
+    {
+      "text": "Ephemeral Free-Form Visual uses the same technique inside a conversation and lets it vanish; when such a visual must be kept or handed over, this format is its persistent form.",
+      "ref_type": "pattern",
+      "ref_id": "ephemeral-free-form-visual"
     }
   ]
 }

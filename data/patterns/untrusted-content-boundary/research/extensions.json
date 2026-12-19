@@ -35,6 +35,11 @@
       "text": "Sandboxed Embedded App Part is the main writer on the UI-to-model channels: its messages, context updates and widget state are tagged with the app's provenance and kept separate per app, and its UI-initiated tool calls pass a host-rendered confirmation.",
       "ref_type": "pattern",
       "ref_id": "sandboxed-embedded-app-part"
+    },
+    {
+      "text": "Ephemeral Free-Form Visual is untrusted model output rendered in front of the user; it gets no channel back into the model, and any channel added later falls under this boundary.",
+      "ref_type": "pattern",
+      "ref_id": "ephemeral-free-form-visual"
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "summary": "Two 2026 studies measure syntactic and semantic accessibility faults in generated interfaces; one practitioner article describes the layered pipeline and its limits. Every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "Huq, Haider, Saifullah, Zimmermann and Malek — Can Vibe Coding Produce Accessible Websites? (arXiv 2611.29822, 22 November 2026): 90 sites, none fully accessible, 80.43 violated elements on average.",
+      "ref_type": "source",
+      "ref_id": "s150"
+    },
+    {
+      "text": "Calò, Guriţă and De Russis — Measuring the Semantic Accessibility Gap in LLM-Generated Web UIs (CHI EA '26): 541 semantic violations in 300 interfaces.",
+      "ref_type": "source",
+      "ref_id": "s151"
+    },
+    {
+      "text": "Durgesh Rajubhai Pawar — AI-Generated UI Is Inaccessible by Default (13 April 2026): lint, axe and role-based checks gating CI, estimated automated coverage of 70–85 %.",
+      "ref_type": "source",
+      "ref_id": "s152"
+    }
+  ]
+}

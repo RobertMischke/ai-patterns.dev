@@ -1,0 +1,30 @@
+{
+  "summary": "A recipe for the routing decision in front of every Generated Interfaces variant. It is the remedy for anti-pattern A-02 and borrows its structure from the escalation cascade.",
+  "items": [
+    {
+      "text": "Parent hub: Generated Interfaces states route before you render as a baseline rule; this recipe spells it out.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Generated UI by Default for Every Answer is the anti-pattern this recipe replaces.",
+      "ref_type": "pattern",
+      "ref_id": "generated-ui-by-default"
+    },
+    {
+      "text": "Escalation Cascade is related routing logic: start with the cheapest output that may serve, text, and escalate to a control or an interface only when signals say it will help.",
+      "ref_type": "pattern",
+      "ref_id": "escalation-cascade"
+    },
+    {
+      "text": "The middle branch, a small control such as a multiple-choice question, is a catalogue component with a capped prop schema.",
+      "ref_type": "pattern",
+      "ref_id": "catalog-bound-component-selection"
+    },
+    {
+      "text": "Ephemeral Free-Form Visual is the most expensive branch and should be chosen last, only when no constrained mechanism can express the answer.",
+      "ref_type": "pattern",
+      "ref_id": "ephemeral-free-form-visual"
+    }
+  ]
+}

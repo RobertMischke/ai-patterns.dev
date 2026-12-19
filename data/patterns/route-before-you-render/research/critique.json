@@ -1,0 +1,26 @@
+{
+  "stance": "mixed",
+  "summary": "A controlled study shows that the benefit of generated interfaces varies strongly by domain and that the authors themselves propose a classifier; shipping products route by model decision and cap their controls, but no router's effect has been measured. Ring trial.",
+  "points": [
+    {
+      "text": "Chen et al. found that preference for the generated interface depended on the domain: 93.8 % in data analysis and visualisation, 87.5 % in business strategy, 50 % in advanced AI and machine-learning topics; conversational answers did better for easy, basic how-to queries where additional tools impose unnecessary cognitive load. The authors propose a classifier that decides whether an input requires interaction.",
+      "severity": "info",
+      "source_id": "s119"
+    },
+    {
+      "text": "The same study names the missing router as a limitation: their system generated interfaces for all queries, even when interaction was unnecessary.",
+      "severity": "warning",
+      "source_id": "s119"
+    },
+    {
+      "text": "Kate Moran (NN/g) describes Claude's AskUserQuestion as a predesigned module that the model loads and fills when it needs details, apparently limited to four questions, and argues that selecting an option is much simpler than typing for questions with a limited set of answers. That is the middle branch of the router, with a cap.",
+      "severity": "info",
+      "source_id": "s133"
+    },
+    {
+      "text": "Anthropic lets Claude decide when to build an inline visual and lets users ask for one directly (\"draw this as a diagram\"), an automatic route with an explicit override.",
+      "severity": "info",
+      "source_id": "s120"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "stance": "supports",
+  "summary": "Evidence from a controlled study, user feedback and design research supports calling a blanket default an anti-pattern: the benefit is domain-dependent, users ask for an off switch and changing layouts force relearning.",
+  "points": [
+    {
+      "text": "Chen et al. report that conversational answers did better for easy how-to queries, where additional tools impose unnecessary cognitive load, and name generating an interface for every query as a limitation of their own system.",
+      "severity": "warning",
+      "source_id": "s119"
+    },
+    {
+      "text": "In the OpenAI Developer Community thread \"Give users control over intelligent UI features\" (14 October 2026), the opening post asks to turn the feature off without losing the ability to request visuals, and a reply argues that the text answer should be the default.",
+      "severity": "warning",
+      "source_id": "s153"
+    },
+    {
+      "text": "In the Hacker News discussion of Intelligent UI, commenters called the output \"chartjunk filler\" and \"Too much visual noise\", and several asked simply for text to read.",
+      "severity": "note",
+      "source_id": "s154"
+    },
+    {
+      "text": "Moran and Gibbons (NN/g, 22 March 2024) warn that constantly changing interfaces cause usability problems: people could see a different UI on every visit, and the relearning may cause frustration; designers must balance customisation against consistency and predictability.",
+      "severity": "warning",
+      "source_id": "s155"
+    },
+    {
+      "text": "OpenAI reports that early load tests of the Intelligent UI stack more than doubled server CPU before optimisation; a default for every answer pays that cost on every answer.",
+      "severity": "note",
+      "source_id": "s117"
+    }
+  ]
+}

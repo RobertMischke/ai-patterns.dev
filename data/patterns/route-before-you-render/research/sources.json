@@ -1,0 +1,30 @@
+{
+  "summary": "One controlled user study, one design analysis and three vendor or press accounts; every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "Chen, Zhang, Zhang, Shao and Yang — Generative Interfaces for Language Models (arXiv 2508.19227v2): win rates by domain and the proposal of a classifier.",
+      "ref_type": "source",
+      "ref_id": "s119"
+    },
+    {
+      "text": "Kate Moran (NN/g) — The Most Exciting Development in GenUI: Buttons and Checkboxes (6 March 2026): AskUserQuestion and its cap of four questions.",
+      "ref_type": "source",
+      "ref_id": "s133"
+    },
+    {
+      "text": "Anthropic — Claude builds visuals (12 March 2026): the model decides when to build a visual, users can ask directly.",
+      "ref_type": "source",
+      "ref_id": "s120"
+    },
+    {
+      "text": "Andrew Chen and Ethan Kay, OpenAI — How we built Intelligent UI (18 December 2026): no published trigger rules or opt-out.",
+      "ref_type": "source",
+      "ref_id": "s117"
+    },
+    {
+      "text": "Matt G. Southern, Search Engine Journal — Google Expands Generative UI Beyond AI Mode Into AI Overviews (19 August 2026): trigger rules not disclosed.",
+      "ref_type": "source",
+      "ref_id": "s156"
+    }
+  ]
+}

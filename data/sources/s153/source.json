@@ -1,0 +1,10 @@
+{
+  "id": "s153",
+  "title": "Give users control over intelligent UI features",
+  "author": "OpenAI Developer Community",
+  "kind": "post",
+  "url": "https://community.openai.com/t/intelligent-ui-not-a-fan/1406196",
+  "patterns": [
+    "generated-ui-by-default"
+  ]
+}

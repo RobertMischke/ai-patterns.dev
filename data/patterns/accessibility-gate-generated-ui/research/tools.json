@@ -1,0 +1,15 @@
+{
+  "summary": "Status as of December 2026: mature open-source checkers exist for build pipelines; none is packaged as a run-time gate for generated views.",
+  "items": [
+    {
+      "text": "axe-core: rule engine for WCAG checks, finds on average 57 % of WCAG issues automatically by its own account and reports uncertain results as incomplete for manual review.",
+      "ref_type": "external",
+      "url": "https://github.com/dequelabs/axe-core"
+    },
+    {
+      "text": "Playwright accessibility testing with @axe-core/playwright: headless scans and role-based locators; the documentation recommends combining them with manual assessment.",
+      "ref_type": "external",
+      "url": "https://playwright.dev/docs/accessibility-testing"
+    }
+  ]
+}

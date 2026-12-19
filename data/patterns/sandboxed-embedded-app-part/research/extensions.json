@@ -35,6 +35,11 @@
       "text": "When the host should render natively instead of framing foreign HTML, a host-rendered declarative specification is the alternative.",
       "ref_type": "pattern",
       "ref_id": "host-rendered-declarative-ui-spec"
+    },
+    {
+      "text": "Ephemeral Free-Form Visual is model-written rather than predeclared and has no channel to tools or messages; once a visual needs either, it belongs in this variant.",
+      "ref_type": "pattern",
+      "ref_id": "ephemeral-free-form-visual"
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "id": "s156",
+  "title": "Google Expands Generative UI Beyond AI Mode Into AI Overviews",
+  "author": "Matt G. Southern (Search Engine Journal)",
+  "kind": "post",
+  "url": "https://www.searchenginejournal.com/google-expands-generative-ui-beyond-ai-mode-into-ai-overviews/586452/",
+  "patterns": [
+    "route-before-you-render",
+    "generated-ui-by-default"
+  ]
+}

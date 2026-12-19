@@ -1,0 +1,31 @@
+{
+  "stance": "mixed",
+  "summary": "Free-form generation produces visuals that people prefer to markdown and that approach expert pages, but only with capable models, long instructions and post-processing, and with latency a product rarely tolerates; ring assess.",
+  "points": [
+    {
+      "text": "Leviathan et al. report LMArena ELO scores of 1736.2 for generated pages against 1800.3 for human-expert websites and 1437.7 for generated markdown; generated pages were preferred over markdown 82.8 % of the time and were at least comparable to expert pages in 50 % of cases.",
+      "severity": "info",
+      "source_id": "s125"
+    },
+    {
+      "text": "The same paper shows that quality depends on the model: the error rate on LMArena prompts was 0 % for Gemini 3, 2.5 Pro and 2.5 Flash, 29 % for Gemini 2.0 Flash and 60 % for Gemini 2.0 Flash-Lite. The results rely on carefully crafted system instructions of around 3,000 words and on post-processors that fix common issues.",
+      "severity": "warning",
+      "source_id": "s125"
+    },
+    {
+      "text": "Generation speed is the paper's own primary limitation: a page can take a minute or two, streaming roughly halves that, and the evaluation ignored generation time by showing pre-cached results.",
+      "severity": "warning",
+      "source_id": "s125"
+    },
+    {
+      "text": "Anthropic ships inline charts, diagrams and visualisations in Claude, decides itself when to build one, and calls them temporary: they change or disappear as the conversation evolves, unlike permanent artifacts. That is the ephemeral lifetime contract of this variant in production.",
+      "severity": "info",
+      "source_id": "s120"
+    },
+    {
+      "text": "OWASP LLM10:2026 recommends strict content security policies for model-generated content and an explicit allowlist of origins for any fetch the renderer performs, with automatic rendering of images, previews and iframes disabled by default.",
+      "severity": "info",
+      "source_id": "s148"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
   "kind": "paper",
   "url": "https://arxiv.org/abs/2604.09577",
   "patterns": [
-    "generated-interfaces"
+    "generated-interfaces",
+    "ephemeral-free-form-visual"
   ]
 }

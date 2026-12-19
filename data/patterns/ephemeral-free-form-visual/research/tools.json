@@ -1,0 +1,20 @@
+{
+  "summary": "Status as of December 2026: the isolation primitives are standard browser features; shipping products use free code for inline visuals or keep it as an escape hatch.",
+  "items": [
+    {
+      "text": "iframe sandbox attribute (MDN): allow-scripts without allow-same-origin keeps model-written script out of the host origin; combining both lets the frame remove its own sandbox.",
+      "ref_type": "external",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe"
+    },
+    {
+      "text": "Claude inline visuals: charts, diagrams and visualisations that the model decides to build and that change or disappear with the conversation.",
+      "ref_type": "external",
+      "url": "https://claude.com/blog/claude-builds-visuals"
+    },
+    {
+      "text": "ChatGPT Intelligent UI: inline HTML with ChatGPT's shared styles as an escape hatch beside host primitives.",
+      "ref_type": "external",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "summary": "The hub sets the axes and the baseline rules; neighbouring entries supply the isolation, the trust boundary, the tool contract and the surfaces that consume generated views. Variants by mechanism are catalogued as they are written: the catalogue, host-specification, cached and embedded-app variants exist.",
+  "summary": "The hub sets the axes and the baseline rules; neighbouring entries supply the isolation, the trust boundary, the tool contract and the surfaces that consume generated views. Variants by mechanism are catalogued as they are written: the catalogue, host-specification, cached, embedded-app and free-form visual variants exist, with recipes for accessibility and routing and one anti-pattern.",
   "items": [
     {
       "text": "Cached Generated Views over Declared Inputs is the cached-lifetime variant: a view generated once from declared inputs, keyed by input hash and generator version, served with live-bound data and regenerated only when a relevant input changes.",
@@ -60,6 +60,26 @@
       "text": "Sandboxed Embedded App Part is the embedded third-party variant: a predeclared HTML view in an iframe on a separate origin, logged JSON-RPC, declared domains and a host-rendered confirmation for UI-initiated calls.",
       "ref_type": "pattern",
       "ref_id": "sandboxed-embedded-app-part"
+    },
+    {
+      "text": "Ephemeral Free-Form Visual is the free-code, ephemeral variant: model-written HTML, SVG or script for one-off explanatory visuals in an isolated frame without open network access, gone with the conversation.",
+      "ref_type": "pattern",
+      "ref_id": "ephemeral-free-form-visual"
+    },
+    {
+      "text": "Accessibility Gate for Generated UI is the recipe that enforces accessibility across all variants: once per component for catalogues, on every generation for free code.",
+      "ref_type": "pattern",
+      "ref_id": "accessibility-gate-generated-ui"
+    },
+    {
+      "text": "Route Before You Render is the recipe behind this hub's routing rule: text, a control or an interface decided before generation, with caps and a user setting that includes off.",
+      "ref_type": "pattern",
+      "ref_id": "route-before-you-render"
+    },
+    {
+      "text": "Generated UI by Default for Every Answer (A-02) is the anti-pattern of skipping that routing decision.",
+      "ref_type": "pattern",
+      "ref_id": "generated-ui-by-default"
     }
   ]
 }

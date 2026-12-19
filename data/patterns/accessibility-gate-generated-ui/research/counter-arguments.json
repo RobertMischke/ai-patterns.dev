@@ -1,0 +1,20 @@
+{
+  "stance": "challenges",
+  "summary": "Automated checks cover only part of real problems, per-generation checks add latency, and no product documents a run-time accessibility gate.",
+  "points": [
+    {
+      "text": "Automated layers find only part of the issues: Pawar estimates combined automated coverage at \"probably 70-85%\" of real-world issues and notes that axe cannot judge label quality, focus order or live-region timing. That is a practitioner estimate, not a measurement.",
+      "severity": "warning",
+      "source_id": "s152"
+    },
+    {
+      "text": "No documented product runs an accessibility gate on every generated view at run time; the practitioner set-up gates commits and merges in CI, and this recipe moves it in front of display. Its latency and fallback rate in production are unmeasured.",
+      "severity": "warning"
+    },
+    {
+      "text": "Semantic checks by an LLM judge miss some faults (recall 80–92 % on injected faults in a controlled set-up) and add another model call per output.",
+      "severity": "note",
+      "source_id": "s151"
+    }
+  ]
+}

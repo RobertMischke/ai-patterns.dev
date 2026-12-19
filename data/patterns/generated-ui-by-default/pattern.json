@@ -1,0 +1,24 @@
+{
+  "id": "generated-ui-by-default",
+  "num": "A-02",
+  "category": "routing",
+  "layer": "infra",
+  "classify": "anti-pattern",
+  "title": "Generated UI by Default for Every Answer",
+  "one_liner": "Every answer gets a generated interface, whether the question needs one or not.",
+  "problem": "Once a product can generate interfaces, it is tempting to use them everywhere: every answer arrives with cards, images, tables, checklists or a small app, because rich output looks impressive and may raise engagement. The cost lands on the requests that did not need it. A simple question waits for layout to be generated, the reader has to scan decoration to find the sentence that answers it, and the screen looks different every time, so people keep relearning where things are. Users who prefer text cannot make it stop, or have to discover that they can ask for text in every turn. The product pays generation cost and latency on every answer, including those where text would have been better.",
+  "solution": "Do not make a generated interface the default output. Route before you render: decide per request whether text, a small control or an interface serves best, default to text when unsure, cap how much generated UI a conversation may carry, and give users a visible setting that includes off as well as a way to ask for a visual when they want one. Measure engagement and satisfaction per route, not in aggregate, so that a lift on data-heavy questions does not hide the cost on simple ones.",
+  "keywords": [
+    "anti-pattern",
+    "generative UI",
+    "Intelligent UI",
+    "default output",
+    "visual noise",
+    "chartjunk",
+    "opt-out",
+    "text-only",
+    "relearning",
+    "routing",
+    "Generated Interfaces"
+  ]
+}

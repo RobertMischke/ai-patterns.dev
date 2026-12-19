@@ -1,0 +1,15 @@
+{
+  "summary": "Status as of December 2026: products differ in how much control they give users over generated output; none publishes its trigger rules.",
+  "items": [
+    {
+      "text": "Claude inline visuals: on by default, the model decides when to build one and users can request a visual directly; no documented off switch.",
+      "ref_type": "external",
+      "url": "https://claude.com/blog/claude-builds-visuals"
+    },
+    {
+      "text": "Google AI Mode and AI Overviews: generative layouts decided by the model per query, trigger rules not disclosed.",
+      "ref_type": "external",
+      "url": "https://www.searchenginejournal.com/google-expands-generative-ui-beyond-ai-mode-into-ai-overviews/586452/"
+    }
+  ]
+}

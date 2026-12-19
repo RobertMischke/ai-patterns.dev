@@ -100,6 +100,10 @@
     "generated-interfaces": "trial",
     "catalog-bound-component-selection": "adopt",
     "host-rendered-declarative-ui-spec": "trial",
-    "sandboxed-embedded-app-part": "trial"
+    "sandboxed-embedded-app-part": "trial",
+    "ephemeral-free-form-visual": "assess",
+    "accessibility-gate-generated-ui": "trial",
+    "route-before-you-render": "trial",
+    "generated-ui-by-default": "hold"
   }
 }

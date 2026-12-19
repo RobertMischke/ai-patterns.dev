@@ -1,0 +1,40 @@
+{
+  "summary": "User feedback from a vendor forum and a public discussion, one design article, one controlled study, one engineering account and two accounts of Google's rollout for the steelman; every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "OpenAI Developer Community — Give users control over intelligent UI features (14 October 2026).",
+      "ref_type": "source",
+      "ref_id": "s153"
+    },
+    {
+      "text": "Hacker News — discussion of GPT-6 and Intelligent UI: \"Too much visual noise\", \"chartjunk filler\".",
+      "ref_type": "source",
+      "ref_id": "s154"
+    },
+    {
+      "text": "Kate Moran and Sarah Gibbons, NN/g — Generative UI and Outcome-Oriented Design (22 March 2024): constantly changing UIs and relearning.",
+      "ref_type": "source",
+      "ref_id": "s155"
+    },
+    {
+      "text": "Chen et al. — Generative Interfaces for Language Models (arXiv 2508.19227v2): text wins for easy how-to queries.",
+      "ref_type": "source",
+      "ref_id": "s119"
+    },
+    {
+      "text": "Andrew Chen and Ethan Kay, OpenAI — How we built Intelligent UI (18 December 2026): server cost of the stack.",
+      "ref_type": "source",
+      "ref_id": "s117"
+    },
+    {
+      "text": "Google — Search at I/O 2026 (19 May 2026): generative UI for everyone in Search.",
+      "ref_type": "source",
+      "ref_id": "s121"
+    },
+    {
+      "text": "Matt G. Southern, Search Engine Journal — Google Expands Generative UI Beyond AI Mode Into AI Overviews (19 August 2026).",
+      "ref_type": "source",
+      "ref_id": "s156"
+    }
+  ]
+}

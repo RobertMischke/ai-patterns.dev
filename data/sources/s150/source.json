@@ -1,0 +1,11 @@
+{
+  "id": "s150",
+  "title": "Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
+  "author": "Syed Fatiul Huq, Md. Asif Haider, Abu Jafar Saifullah, Thomas Zimmermann and Sam Malek",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2611.29822",
+  "patterns": [
+    "ephemeral-free-form-visual",
+    "accessibility-gate-generated-ui"
+  ]
+}

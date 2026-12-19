@@ -1,0 +1,15 @@
+{
+  "summary": "Status as of December 2026: routing libraries exist for intent classification; no framework ships a text, control or interface router for generated UI.",
+  "items": [
+    {
+      "text": "Semantic Router: compares the meaning of a request against declared routes in vector space and decides in milliseconds without an LLM generation, suitable for the first routing step.",
+      "ref_type": "external",
+      "url": "https://github.com/aurelio-labs/semantic-router"
+    },
+    {
+      "text": "Claude inline visuals: model-decided rendering with a direct user request as override, an observable example of routing without published rules.",
+      "ref_type": "external",
+      "url": "https://claude.com/blog/claude-builds-visuals"
+    }
+  ]
+}

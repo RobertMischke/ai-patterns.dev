@@ -1,0 +1,10 @@
+{
+  "id": "s152",
+  "title": "AI-Generated UI Is Inaccessible by Default",
+  "author": "Durgesh Rajubhai Pawar",
+  "kind": "post",
+  "url": "https://blog.master.dev/?p=9221",
+  "patterns": [
+    "accessibility-gate-generated-ui"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "summary": "One large evaluation of generated pages, one first-party engineering account, one vendor launch, one accessibility study and the OWASP entry on output handling; every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "Leviathan et al. — Generative UI: LLMs are Effective UI Generators (arXiv 2604.09577): ELO, win rates over markdown, error rates per model, long system instructions and post-processors.",
+      "ref_type": "source",
+      "ref_id": "s125"
+    },
+    {
+      "text": "Andrew Chen and Ethan Kay, OpenAI — How we built Intelligent UI (18 December 2026): why inline HTML was not the default and where it remains.",
+      "ref_type": "source",
+      "ref_id": "s117"
+    },
+    {
+      "text": "Anthropic — Claude builds visuals (12 March 2026): inline visuals that are temporary and distinct from permanent artifacts.",
+      "ref_type": "source",
+      "ref_id": "s120"
+    },
+    {
+      "text": "Huq, Haider, Saifullah, Zimmermann and Malek — Can Vibe Coding Produce Accessible Websites? (arXiv 2611.29822, 22 November 2026).",
+      "ref_type": "source",
+      "ref_id": "s150"
+    },
+    {
+      "text": "OWASP Gen AI Security Project — LLM10:2026 Improper Output Handling: strict CSP and an origin allowlist for generated content.",
+      "ref_type": "source",
+      "ref_id": "s148"
+    }
+  ]
+}

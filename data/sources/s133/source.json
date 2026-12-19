@@ -5,6 +5,7 @@
   "kind": "post",
   "url": "https://nngroup.com/articles/genui-buttons-and-checkboxes",
   "patterns": [
-    "catalog-bound-component-selection"
+    "catalog-bound-component-selection",
+    "route-before-you-render"
   ]
 }
