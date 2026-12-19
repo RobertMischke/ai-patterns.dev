@@ -1,0 +1,10 @@
+{
+  "id": "s136",
+  "title": "Hashbrown",
+  "author": "Hashbrown",
+  "kind": "doc",
+  "url": "https://hashbrown.dev/",
+  "patterns": [
+    "catalog-bound-component-selection"
+  ]
+}

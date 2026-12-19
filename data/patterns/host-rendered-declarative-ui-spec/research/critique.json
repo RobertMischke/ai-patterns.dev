@@ -1,0 +1,36 @@
+{
+  "stance": "mixed",
+  "summary": "A2UI 1.0, json-render and host formats such as Block Kit show real adoption and a converging design: typed catalogue, flat ID-linked tree, native renderers, server-side data. Conformance, format churn and token cost are measured or documented problems, so the ring is trial, not adopt.",
+  "points": [
+    {
+      "text": "A2UI 1.0 (Google, 11 November 2026) lets agents place only registered components, streams the UI while the agent works, binds data and child components on the server so sensitive values never reach the model, and ships renderers for React, Angular, Lit, Flutter and SwiftUI, with Jetpack Compose still at 0.9.1. Atlassian, Alation, Bloomberg and ByteDance are named as building with it.",
+      "severity": "info",
+      "source_id": "s124"
+    },
+    {
+      "text": "The A2UI catalogue is defined as a contract between agent and renderer: a basic catalogue of 18 components and 14 functions or a custom one; the generator builds the system prompt from the catalogue and validates the messages the model produces; component instances live in a flat list in which parents reference child IDs.",
+      "severity": "info",
+      "source_id": "s137"
+    },
+    {
+      "text": "json-render (Vercel Labs, 20.2k GitHub stars on 19 December 2026) renders JSON specifications constrained to a Zod catalogue of components and actions, as a root ID plus a map of elements, streams them progressively and runs no arbitrary code; renderers exist beyond React.",
+      "severity": "info",
+      "source_id": "s138"
+    },
+    {
+      "text": "CopilotKit places the long tail of internal tools, reports and contextual views in the declarative band: composable building blocks assembled into a tree per request, trading some pixel-perfection and determinism for breadth.",
+      "severity": "info",
+      "source_id": "s118"
+    },
+    {
+      "text": "Host-owned formats are in production: Slack began the general-availability rollout of new Block Kit components for agents (cards, alerts, carousels, work objects, code and data tables) on 15 April 2026, and Microsoft 365 Copilot renders Adaptive Cards with declared domains.",
+      "severity": "info",
+      "source_id": "s141"
+    },
+    {
+      "text": "OpenAI's Intelligent UI is the vendor-owned form: the model writes JSX-like code against low-level primitives the team created, a server-side compiler turns it into a program that streams with auto-closed tags, and because the runtime executes model-authored code it runs in an isolated sandbox. It sits at the edge between this variant and free code.",
+      "severity": "note",
+      "source_id": "s117"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "s132",
+  "title": "Adaptive Card response templates for API plugins for Microsoft 365 Copilot",
+  "author": "Microsoft",
+  "kind": "doc",
+  "url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/api-plugin-adaptive-cards",
+  "patterns": [
+    "catalog-bound-component-selection",
+    "host-rendered-declarative-ui-spec"
+  ]
+}

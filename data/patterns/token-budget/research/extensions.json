@@ -25,6 +25,16 @@
       "text": "Generated Interfaces budgets latency, cost and output tokens per surface; free markup costs far more output than the text it decorates.",
       "ref_type": "pattern",
       "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Catalog-Bound Component Selection sends every component description and prop schema with each turn; the catalogue size is standing context.",
+      "ref_type": "pattern",
+      "ref_id": "catalog-bound-component-selection"
+    },
+    {
+      "text": "Host-Rendered Declarative UI Spec measures output tokens per turn; the verbosity of the UI format is a direct cost.",
+      "ref_type": "pattern",
+      "ref_id": "host-rendered-declarative-ui-spec"
     }
   ]
 }

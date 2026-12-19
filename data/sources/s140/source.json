@@ -1,0 +1,10 @@
+{
+  "id": "s140",
+  "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+  "author": "Daniel Curtis (InfoQ)",
+  "kind": "post",
+  "url": "https://infoq.com/news/2026/12/google-a2ui-1/",
+  "patterns": [
+    "host-rendered-declarative-ui-spec"
+  ]
+}

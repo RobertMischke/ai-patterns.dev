@@ -97,6 +97,8 @@
     "draft-critique-revision": "assess",
     "single-file-html-exchange": "trial",
     "tool-use-inspection": "trial",
-    "generated-interfaces": "trial"
+    "generated-interfaces": "trial",
+    "catalog-bound-component-selection": "adopt",
+    "host-rendered-declarative-ui-spec": "trial"
   }
 }

@@ -1,0 +1,60 @@
+{
+  "summary": "Platform documentation, framework documentation and two practitioner analyses; every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "Andrew Chen and Ethan Kay, OpenAI — How we built Intelligent UI (18 December 2026): why prebuilt answer cards were not enough.",
+      "ref_type": "source",
+      "ref_id": "s117"
+    },
+    {
+      "text": "CopilotKit — The Generative UI Spectrum: the controlled band as the workhorse, and mapping surfaces to bands.",
+      "ref_type": "source",
+      "ref_id": "s118"
+    },
+    {
+      "text": "Microsoft Learn — Adaptive Card response templates for API plugins for Microsoft 365 Copilot.",
+      "ref_type": "source",
+      "ref_id": "s132"
+    },
+    {
+      "text": "Vercel — AI SDK UI: Generative User Interfaces.",
+      "ref_type": "source",
+      "ref_id": "s75"
+    },
+    {
+      "text": "LangChain — Generative UI in React: push_ui_message, IDs, merge and delete.",
+      "ref_type": "source",
+      "ref_id": "s135"
+    },
+    {
+      "text": "Databricks — AI/BI release notes 2026: Genie Code for dashboard authoring GA on 23 July 2026, undo and semantic validation on 30 July 2026.",
+      "ref_type": "source",
+      "ref_id": "s131"
+    },
+    {
+      "text": "Hashbrown — registered components and Skillet prop schemas.",
+      "ref_type": "source",
+      "ref_id": "s136"
+    },
+    {
+      "text": "Kate Moran, NN/g — The Most Exciting Development in GenUI: Buttons and Checkboxes (6 March 2026).",
+      "ref_type": "source",
+      "ref_id": "s133"
+    },
+    {
+      "text": "Michael Milstead — Introducing Tambo 1.0 (10 February 2026), with the Tambo Cloud shutdown banner.",
+      "ref_type": "source",
+      "ref_id": "s134"
+    },
+    {
+      "text": "EclipseSource — JSON Forms documentation.",
+      "ref_type": "source",
+      "ref_id": "s76"
+    },
+    {
+      "text": "rjsf team — react-jsonschema-form: Introduction.",
+      "ref_type": "source",
+      "ref_id": "s22"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
   "kind": "doc",
   "url": "https://jsonforms.io/docs/",
   "patterns": [
-    "on-the-fly-generated-uis"
+    "on-the-fly-generated-uis",
+    "catalog-bound-component-selection"
   ]
 }

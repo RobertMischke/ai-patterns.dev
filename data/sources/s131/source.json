@@ -1,0 +1,10 @@
+{
+  "id": "s131",
+  "title": "AI/BI release notes 2026",
+  "author": "Databricks",
+  "kind": "doc",
+  "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026",
+  "patterns": [
+    "catalog-bound-component-selection"
+  ]
+}

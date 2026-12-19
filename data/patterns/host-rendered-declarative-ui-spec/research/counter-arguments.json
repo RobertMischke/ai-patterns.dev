@@ -1,0 +1,30 @@
+{
+  "stance": "challenges",
+  "summary": "Schema-bound output still fails often enough to measure, the formats change incompatibly, compact formats are vendor claims, and healing can hide failures from the team as well as from users.",
+  "points": [
+    {
+      "text": "Brian Egan (Very Good Ventures, 23 July 2026) benchmarked models against A2UI and a catalogue of JSON schemas: one Gemini model sent its component list as a bare array instead of valid A2UI on 6 of 15 turns. The GenUI library logs such errors, asks the model to fix them and renders anyway, so users do not see the failure and the team only sees it if it measures.",
+      "severity": "warning",
+      "source_id": "s139"
+    },
+    {
+      "text": "Format churn: InfoQ lists the A2UI 1.0 changes against 0.9, among them an @ prefix for dynamic bindings, client and server renamed to renderer and agent, a required value field in updateDataModel and a new MIME type; catalogues without protocolVersion 1.0 fall back to 0.9. Renderers and catalogues must be migrated together.",
+      "severity": "warning",
+      "source_id": "s140"
+    },
+    {
+      "text": "Thesys switched the C1 response format to OpenUI Lang from API version v-20260331, backwards-incompatibly, with older threads staying on JSON. The claims of up to 3x faster generation and up to 66 % fewer tokens are the vendor's and not independently verified.",
+      "severity": "note",
+      "source_id": "s142"
+    },
+    {
+      "text": "InfoQ reports a Hacker News comment warning that host-rendered agent UI invites UI impersonation: a native-looking component can carry content the host never vouched for. Native rendering raises trust in what is shown, so provenance must stay visible.",
+      "severity": "note",
+      "source_id": "s140"
+    },
+    {
+      "text": "Declarative trees are longer than the text they decorate, and every turn resends the catalogue. Output tokens and latency per turn decide whether the variant is affordable on a busy surface.",
+      "severity": "note"
+    }
+  ]
+}

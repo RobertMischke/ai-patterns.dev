@@ -1,0 +1,10 @@
+{
+  "id": "s134",
+  "title": "Introducing Tambo 1.0",
+  "author": "Michael Milstead (Tambo)",
+  "kind": "post",
+  "url": "https://tambo.co/blog/posts/introducing-tambo-generative-ui",
+  "patterns": [
+    "catalog-bound-component-selection"
+  ]
+}

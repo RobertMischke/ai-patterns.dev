@@ -1,0 +1,55 @@
+{
+  "summary": "Protocol documentation, an open-source repository, a benchmark, trade press and vendor announcements; every source was opened on 19 December 2026. Claims about Thesys C1 rest on a secondary field-notes page.",
+  "items": [
+    {
+      "text": "Vishal Motwani and the Google A2UI Team — A2UI 1.0 (11 November 2026).",
+      "ref_type": "source",
+      "ref_id": "s124"
+    },
+    {
+      "text": "A2UI project — Concepts: Catalogs (basic and custom catalogues, validation, flat list with child IDs).",
+      "ref_type": "source",
+      "ref_id": "s137"
+    },
+    {
+      "text": "Daniel Curtis, InfoQ — Google Releases A2UI 1.0 with Bidirectional Function Calls (7 December 2026).",
+      "ref_type": "source",
+      "ref_id": "s140"
+    },
+    {
+      "text": "Vercel Labs — json-render repository.",
+      "ref_type": "source",
+      "ref_id": "s138"
+    },
+    {
+      "text": "Brian Egan, Very Good Ventures — Benchmarking LLMs for GenUI: Speed vs. Conformance (23 July 2026).",
+      "ref_type": "source",
+      "ref_id": "s139"
+    },
+    {
+      "text": "CopilotKit — The Generative UI Spectrum: the declarative band.",
+      "ref_type": "source",
+      "ref_id": "s118"
+    },
+    {
+      "text": "Slack — Slack is where your team works. Now it's where your agents work too (15 April 2026).",
+      "ref_type": "source",
+      "ref_id": "s141"
+    },
+    {
+      "text": "Microsoft Learn — Adaptive Card response templates for API plugins for Microsoft 365 Copilot.",
+      "ref_type": "source",
+      "ref_id": "s132"
+    },
+    {
+      "text": "Andrew Chen and Ethan Kay, OpenAI — How we built Intelligent UI (18 December 2026): host primitives compiled server-side.",
+      "ref_type": "source",
+      "ref_id": "s117"
+    },
+    {
+      "text": "GenUI Field Notes — OpenUI and Thesys C1 (secondary).",
+      "ref_type": "source",
+      "ref_id": "s142"
+    }
+  ]
+}

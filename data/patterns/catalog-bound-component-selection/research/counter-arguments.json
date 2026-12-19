@@ -1,0 +1,29 @@
+{
+  "stance": "challenges",
+  "summary": "The objections are coverage, dependence on young frameworks and the cost of the catalogue as a new frontend bottleneck; a valid prop object can still be the wrong component.",
+  "points": [
+    {
+      "text": "OpenAI built prebuilt answer cards first and found that they \"could become much less useful with even a small change in the user's ask\"; ChatGPT's Intelligent UI moved to model-written code against host primitives. A fixed catalogue does not cover the long tail of requests.",
+      "severity": "warning",
+      "source_id": "s117"
+    },
+    {
+      "text": "Framework vendors are unstable: the Tambo 1.0 announcement of 10 February 2026 now carries a banner that Tambo Cloud is shutting down on 31 October 2026. Keep the catalogue, schemas and renderer in your own code and treat the framework as replaceable transport.",
+      "severity": "warning",
+      "source_id": "s134"
+    },
+    {
+      "text": "CopilotKit puts the long tail of internal tools, reports and contextual views in the declarative band precisely because a controlled catalogue cannot keep up with it; a product that only has a catalogue pays with text fallbacks or a frontend release per new request type.",
+      "severity": "note",
+      "source_id": "s118"
+    },
+    {
+      "text": "Schema validation proves that props are well-formed, not that the component fits the request: a bar chart with valid props can still be the wrong view of the data, and a confirmation card can still name the wrong item. Semantic checks and an undo path are needed where the choice carries meaning.",
+      "severity": "warning"
+    },
+    {
+      "text": "Every component description and prop schema is sent to the model on each turn. A large catalogue costs input tokens and blurs the selection; a small one sends more requests to the fallback.",
+      "severity": "note"
+    }
+  ]
+}

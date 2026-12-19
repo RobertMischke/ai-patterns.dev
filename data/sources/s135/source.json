@@ -1,0 +1,10 @@
+{
+  "id": "s135",
+  "title": "Generative UI in React (LangSmith deployment)",
+  "author": "LangChain",
+  "kind": "doc",
+  "url": "https://docs.langchain.com/langsmith/generative-ui-react",
+  "patterns": [
+    "catalog-bound-component-selection"
+  ]
+}

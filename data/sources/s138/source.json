@@ -1,0 +1,10 @@
+{
+  "id": "s138",
+  "title": "json-render",
+  "author": "Vercel Labs",
+  "kind": "doc",
+  "url": "https://github.com/vercel-labs/json-render",
+  "patterns": [
+    "host-rendered-declarative-ui-spec"
+  ]
+}

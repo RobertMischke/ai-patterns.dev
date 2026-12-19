@@ -1,0 +1,10 @@
+{
+  "id": "s137",
+  "title": "A2UI concepts: Catalogs",
+  "author": "A2UI project (Google)",
+  "kind": "doc",
+  "url": "https://a2ui.org/concepts/catalogs/",
+  "patterns": [
+    "host-rendered-declarative-ui-spec"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "summary": "Status as of December 2026. Formats differ in who owns the vocabulary (developer catalogue, host or vendor), in compactness and in renderer coverage.",
+  "items": [
+    {
+      "text": "A2UI 1.0 (11 November 2026): catalogues of components and functions, flat ID-linked component list, server-side data binding, renderers for React, Angular, Lit, Flutter and SwiftUI, Compose still 0.9.1.",
+      "ref_type": "external",
+      "url": "https://a2ui.org/concepts/catalogs/"
+    },
+    {
+      "text": "json-render (Vercel Labs, 0.x): Zod catalogue, root plus element map, SpecStream progressive rendering, renderers for React and other targets.",
+      "ref_type": "external",
+      "url": "https://github.com/vercel-labs/json-render"
+    },
+    {
+      "text": "Adaptive Cards in Microsoft 365 Copilot and Teams: host-owned card schema and template language.",
+      "ref_type": "external",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/api-plugin-adaptive-cards"
+    },
+    {
+      "text": "Slack Block Kit with agent components (cards, alerts, carousels, work objects, code, data tables), general-availability rollout from 15 April 2026.",
+      "ref_type": "external",
+      "url": "https://slack.com/blog/news/slack-is-where-agents-work"
+    },
+    {
+      "text": "OpenUI Lang and Thesys C1: a compact streaming DSL instead of JSON; C1 switched to it from API version v-20260331.",
+      "ref_type": "external",
+      "url": "https://genui-field-notes.2bab.com/03-openui-thesys-c1"
+    }
+  ]
+}

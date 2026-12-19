@@ -1,5 +1,5 @@
 {
-  "summary": "The hub sets the axes and the baseline rules; neighbouring entries supply the isolation, the trust boundary, the tool contract and the surfaces that consume generated views. Variants by mechanism are not yet catalogued; the existing generated-view pattern is the first member.",
+  "summary": "The hub sets the axes and the baseline rules; neighbouring entries supply the isolation, the trust boundary, the tool contract and the surfaces that consume generated views. Variants by mechanism are catalogued as they are written: the catalogue and host-specification variants exist, and the existing generated-view pattern is the cached member.",
   "items": [
     {
       "text": "On-the-Fly Generated UIs is the existing member of this family: cached views generated from declared inputs and regenerated when those inputs change. It covers the cached lifetime on the developer-catalogue and free-markup ends of the vocabulary axis.",
@@ -45,6 +45,16 @@
       "text": "Open extension point, Model Decides, Code Lays Out: the model returns which catalogue components to show and their values, and deterministic application code builds and arranges the widgets. One practitioner source describes this split; it stays an extension point until a second independent source supports it.",
       "ref_type": "source",
       "ref_id": "s130"
+    },
+    {
+      "text": "Catalog-Bound Component Selection is the developer-catalogue variant: the model selects a registered component by tool call and fills typed props, data flows from the tool, and persistent parts are addressable by ID.",
+      "ref_type": "pattern",
+      "ref_id": "catalog-bound-component-selection"
+    },
+    {
+      "text": "Host-Rendered Declarative UI Spec is the host-specification variant: the model emits a flat, ID-linked tree from a typed catalogue, and the host validates, heals and renders it natively with server-side data binding.",
+      "ref_type": "pattern",
+      "ref_id": "host-rendered-declarative-ui-spec"
     }
   ]
 }

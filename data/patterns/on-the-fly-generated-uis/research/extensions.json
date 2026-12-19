@@ -36,6 +36,11 @@
       "text": "Generated Interfaces is the hub for this pattern: it sets the axes (scope, vocabulary owner, lifetime, generation time) and the baseline safety rules; this pattern is its cached-lifetime member.",
       "ref_type": "pattern",
       "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Catalog-Bound Component Selection covers schema-driven forms rendered from JSON Schema with JSON Forms or react-jsonschema-form; this pattern caches such views against declared inputs.",
+      "ref_type": "pattern",
+      "ref_id": "catalog-bound-component-selection"
     }
   ]
 }

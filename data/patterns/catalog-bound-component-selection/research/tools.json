@@ -1,0 +1,40 @@
+{
+  "summary": "Status as of December 2026. Each tool binds the model to developer-owned components through typed props; they differ in transport, persistence and framework.",
+  "items": [
+    {
+      "text": "AI SDK UI (Vercel): typed tool parts per tool, rendered per state (input available, output available, error); the React Server Components path remains experimental.",
+      "ref_type": "external",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/generative-user-interfaces"
+    },
+    {
+      "text": "LangGraph generative UI with push_ui_message: registered components in a bundled ui file, ID-addressed UI messages with merge and delete, streamed before the node finishes.",
+      "ref_type": "external",
+      "url": "https://docs.langchain.com/langsmith/generative-ui-react"
+    },
+    {
+      "text": "Microsoft 365 Copilot response templates: static or dynamic Adaptive Card templates filled from the API response, with declared valid domains.",
+      "ref_type": "external",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/api-plugin-adaptive-cards"
+    },
+    {
+      "text": "Tambo 1.0 (10 February 2026): register React components; the agent picks one, streams its props and renders it. Tambo Cloud ends on 31 October 2026 according to the site banner.",
+      "ref_type": "external",
+      "url": "https://tambo.co/blog/posts/introducing-tambo-generative-ui"
+    },
+    {
+      "text": "Hashbrown (Angular and React): the model renders only registered components whose props are validated by Skillet schemas; v0.10.0 announced 17 December 2026.",
+      "ref_type": "external",
+      "url": "https://hashbrown.dev/"
+    },
+    {
+      "text": "JSON Forms: forms rendered at run time from a data schema and a UI schema, with custom renderers for single fields.",
+      "ref_type": "external",
+      "url": "https://jsonforms.io/docs/"
+    },
+    {
+      "text": "react-jsonschema-form: a React form built from a JSON Schema, customised by uiSchema and themes, validated by a pluggable validator such as Ajv.",
+      "ref_type": "external",
+      "url": "https://rjsf-team.github.io/react-jsonschema-form/docs/"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "s139",
+  "title": "Benchmarking LLMs for GenUI: Speed vs. Conformance",
+  "author": "Brian Egan (Very Good Ventures)",
+  "kind": "post",
+  "url": "https://verygood.ventures/blog/benchmarking-llms-for-gen-ui",
+  "patterns": [
+    "host-rendered-declarative-ui-spec"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "s133",
+  "title": "The Most Exciting Development in GenUI: Buttons and Checkboxes",
+  "author": "Kate Moran (Nielsen Norman Group)",
+  "kind": "post",
+  "url": "https://nngroup.com/articles/genui-buttons-and-checkboxes",
+  "patterns": [
+    "catalog-bound-component-selection"
+  ]
+}

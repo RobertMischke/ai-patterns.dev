@@ -1,0 +1,35 @@
+{
+  "summary": "A variant of the Generated Interfaces hub on the developer-catalogue end of the vocabulary axis. It specialises the tool contract and narrow interfaces for UI, hands its long tail to the host-rendered declarative variant and supplies the schema-driven forms that On-the-Fly Generated UIs caches.",
+  "items": [
+    {
+      "text": "Parent hub: Generated Interfaces sets the axes and the baseline rules. This variant is the developer-owned vocabulary: the model selects and fills, the app renders.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Component names, descriptions and prop schemas are a tool contract: typed inputs, explicit effects, structured errors on invalid props and versioned changes.",
+      "ref_type": "pattern",
+      "ref_id": "agent-computer-interface"
+    },
+    {
+      "text": "Keep the catalogue narrow: few components, small prop schemas and no hidden coupling between them, so the model and the reader can see what is safe to use in one screen.",
+      "ref_type": "pattern",
+      "ref_id": "narrow-interfaces"
+    },
+    {
+      "text": "Every component description and prop schema is sent with each turn; budget the catalogue size like any other standing context.",
+      "ref_type": "pattern",
+      "ref_id": "token-budget"
+    },
+    {
+      "text": "Schema-driven forms rendered with JSON Forms or react-jsonschema-form are this variant applied to input; On-the-Fly Generated UIs caches such views against their declared inputs.",
+      "ref_type": "pattern",
+      "ref_id": "on-the-fly-generated-uis"
+    },
+    {
+      "text": "When the coverage log shows a long tail of requests no registered component fits, add a host-rendered declarative specification built from the same catalogue rather than free markup.",
+      "ref_type": "pattern",
+      "ref_id": "host-rendered-declarative-ui-spec"
+    }
+  ]
+}

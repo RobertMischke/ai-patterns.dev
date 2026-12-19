@@ -5,6 +5,8 @@
   "kind": "doc",
   "url": "https://www.copilotkit.ai/generative-ui-spectrum",
   "patterns": [
-    "generated-interfaces"
+    "generated-interfaces",
+    "catalog-bound-component-selection",
+    "host-rendered-declarative-ui-spec"
   ]
 }

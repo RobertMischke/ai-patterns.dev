@@ -1,0 +1,46 @@
+{
+  "stance": "supports",
+  "summary": "The mechanism is the most widely shipped form of generated interface: host platforms, chat frameworks and a BI agent all bind the model to developer-owned components and typed props. The evidence is first-party documentation and practitioner analysis; no study measures user outcome against free generation.",
+  "points": [
+    {
+      "text": "CopilotKit calls the controlled band, a fixed set of predefined components registered with the agent, \"the workhorse of Generative UI\" and the right tool for the most-used, brand-critical surfaces of a product, while trading breadth for predictability.",
+      "severity": "info",
+      "source_id": "s118"
+    },
+    {
+      "text": "In Microsoft 365 Copilot API plugins the developer defines a static or dynamic Adaptive Card template and the API response fills it; the model chooses the function, not the card. Image and link domains must be declared, or the image is not rendered and links are flagged as untrusted.",
+      "severity": "info",
+      "source_id": "s132"
+    },
+    {
+      "text": "AI SDK UI connects tool calls to React components through typed tool parts named after the tool; the client renders a loading, result or error state per part and spreads the tool output into the component props. Data reaches the component from the tool, not from model text.",
+      "severity": "info",
+      "source_id": "s75"
+    },
+    {
+      "text": "LangGraph's generative UI lets the graph push a UI message naming a registered component with its props, stream updates under the same ID with merged props, and delete it by ID. This is the addressable, persistent part the variant asks for.",
+      "severity": "info",
+      "source_id": "s135"
+    },
+    {
+      "text": "Databricks made Genie Code for dashboard authoring generally available on 23 July 2026. The release notes describe single-step undo of each response, including restoring an emptied dashboard, and an automatic semantic validation check of business definitions, grain, units, time window and category values after each widget it creates. They do not document how widgets are composed internally.",
+      "severity": "info",
+      "source_id": "s131"
+    },
+    {
+      "text": "Hashbrown states that the model can only render the components you register and that their prop schemas validate the model output into typed JSON; frameworks for both React and Angular follow the same contract.",
+      "severity": "info",
+      "source_id": "s136"
+    },
+    {
+      "text": "Kate Moran (NN/g, 6 March 2026) argues that small generated controls such as buttons, checkboxes and form fields inside chat are the most valuable genUI development for a broad audience, and praises \"tightly controlled guard rails around an AI-generated design\". It is expert analysis, not a measured comparison.",
+      "severity": "note",
+      "source_id": "s133"
+    },
+    {
+      "text": "Schema-driven form renderers predate model-generated UI: JSON Forms maps a data schema and a UI schema to components at run time with validation built in, and react-jsonschema-form builds a React form from a JSON Schema with a pluggable validator. A model that picks the schema inherits that validation instead of inventing controls.",
+      "severity": "info",
+      "source_id": "s76"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "summary": "A variant of the Generated Interfaces hub on the host-specification end of the vocabulary axis. It builds on the catalogue variant, adds composition, and must budget the tokens its format costs.",
+  "items": [
+    {
+      "text": "Parent hub: Generated Interfaces. This variant is the host-specification vocabulary: the model describes the screen, the host validates and renders it natively.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Catalog-Bound Component Selection supplies the components and prop schemas; this variant lets the model compose them into a tree per request for the long tail the catalogue alone cannot cover.",
+      "ref_type": "pattern",
+      "ref_id": "catalog-bound-component-selection"
+    },
+    {
+      "text": "A declarative tree plus the catalogue in every prompt costs output and input tokens per turn; measure output tokens per answer and cap them per surface.",
+      "ref_type": "pattern",
+      "ref_id": "token-budget"
+    },
+    {
+      "text": "Catalogue functions with an allowed caller and structured errors for rejected calls are a tool contract between agent and renderer.",
+      "ref_type": "pattern",
+      "ref_id": "agent-computer-interface"
+    },
+    {
+      "text": "Planned extension: A2UI can also travel inside a sandboxed embedded app part (MCP Apps); that variant is the next card in this series and will be linked when it exists."
+    }
+  ]
+}

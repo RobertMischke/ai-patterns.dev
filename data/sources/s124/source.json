@@ -5,6 +5,7 @@
   "kind": "post",
   "url": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
   "patterns": [
-    "generated-interfaces"
+    "generated-interfaces",
+    "host-rendered-declarative-ui-spec"
   ]
 }

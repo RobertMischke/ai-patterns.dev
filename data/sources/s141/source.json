@@ -1,0 +1,10 @@
+{
+  "id": "s141",
+  "title": "Slack is where your team works. Now it's where your agents work too.",
+  "author": "Slack",
+  "kind": "post",
+  "url": "https://slack.com/blog/news/slack-is-where-agents-work",
+  "patterns": [
+    "host-rendered-declarative-ui-spec"
+  ]
+}

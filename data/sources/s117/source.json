@@ -5,6 +5,8 @@
   "kind": "post",
   "url": "https://openai.com/index/how-we-built-intelligent-ui/",
   "patterns": [
-    "generated-interfaces"
+    "generated-interfaces",
+    "catalog-bound-component-selection",
+    "host-rendered-declarative-ui-spec"
   ]
 }

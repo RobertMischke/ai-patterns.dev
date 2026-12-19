@@ -45,6 +45,16 @@
       "text": "Generated Interfaces treats component catalogues, prop schemas and the model-versus-app tool visibility of embedded UIs as a tool contract.",
       "ref_type": "pattern",
       "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Catalog-Bound Component Selection treats component names, descriptions and prop schemas as a tool contract for UI.",
+      "ref_type": "pattern",
+      "ref_id": "catalog-bound-component-selection"
+    },
+    {
+      "text": "Host-Rendered Declarative UI Spec declares catalogue functions with an allowed caller and rejects unauthorised calls with a structured error.",
+      "ref_type": "pattern",
+      "ref_id": "host-rendered-declarative-ui-spec"
     }
   ]
 }
