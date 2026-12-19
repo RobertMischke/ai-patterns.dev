@@ -1,0 +1,31 @@
+{
+  "stance": "mixed",
+  "summary": "A stable open standard with production hosts and clear isolation rules supports the variant; the honesty of UI-initiated actions and the channel back into the model are left to each host, so the ring is trial.",
+  "points": [
+    {
+      "text": "The MCP Apps specification is marked Stable (2026-01-26). Web hosts MUST wrap the view in a sandbox proxy on a different origin, MUST block undeclared domains, and MUST reject calls from the part to tools whose visibility does not include app; the host must not list app-only tools to the model. All view-to-host traffic is auditable JSON-RPC.",
+      "severity": "info",
+      "source_id": "s123"
+    },
+    {
+      "text": "The MCP maintainers launched MCP Apps on 26 January 2026 as the first official MCP extension, with Claude (web and desktop), Goose, VS Code Insiders and ChatGPT (rolling out) as hosts, sandboxed iframes and loggable JSON-RPC.",
+      "severity": "info",
+      "source_id": "s122"
+    },
+    {
+      "text": "Microsoft 365 Copilot renders MCP Apps and Apps SDK widgets in declarative agents on a per-server origin derived from a SHA-256 hash of the server domain, and recommends checking every bridge API before use because unsupported ones are undefined.",
+      "severity": "info",
+      "source_id": "s147"
+    },
+    {
+      "text": "OpenAI documents window.openai as the legacy API that predates the standard and recommends the MCP Apps bridge where it has an equivalent; it also states that tool hints only frame the call and servers must enforce their own authorisation.",
+      "severity": "info",
+      "source_id": "s146"
+    },
+    {
+      "text": "OWASP LLM10:2026 recommends strict content security policies for generated content and blocking automatic outbound requests to undeclared origins; declared connect and resource domains implement that for embedded parts.",
+      "severity": "info",
+      "source_id": "s148"
+    }
+  ]
+}

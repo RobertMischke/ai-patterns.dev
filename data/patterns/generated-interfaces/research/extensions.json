@@ -1,8 +1,8 @@
 {
-  "summary": "The hub sets the axes and the baseline rules; neighbouring entries supply the isolation, the trust boundary, the tool contract and the surfaces that consume generated views. Variants by mechanism are catalogued as they are written: the catalogue and host-specification variants exist, and the existing generated-view pattern is the cached member.",
+  "summary": "The hub sets the axes and the baseline rules; neighbouring entries supply the isolation, the trust boundary, the tool contract and the surfaces that consume generated views. Variants by mechanism are catalogued as they are written: the catalogue, host-specification, cached and embedded-app variants exist.",
   "items": [
     {
-      "text": "On-the-Fly Generated UIs is the existing member of this family: cached views generated from declared inputs and regenerated when those inputs change. It covers the cached lifetime on the developer-catalogue and free-markup ends of the vocabulary axis.",
+      "text": "Cached Generated Views over Declared Inputs is the cached-lifetime variant: a view generated once from declared inputs, keyed by input hash and generator version, served with live-bound data and regenerated only when a relevant input changes.",
       "ref_type": "pattern",
       "ref_id": "on-the-fly-generated-uis"
     },
@@ -55,6 +55,11 @@
       "text": "Host-Rendered Declarative UI Spec is the host-specification variant: the model emits a flat, ID-linked tree from a typed catalogue, and the host validates, heals and renders it natively with server-side data binding.",
       "ref_type": "pattern",
       "ref_id": "host-rendered-declarative-ui-spec"
+    },
+    {
+      "text": "Sandboxed Embedded App Part is the embedded third-party variant: a predeclared HTML view in an iframe on a separate origin, logged JSON-RPC, declared domains and a host-rendered confirmation for UI-initiated calls.",
+      "ref_type": "pattern",
+      "ref_id": "sandboxed-embedded-app-part"
     }
   ]
 }

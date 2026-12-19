@@ -25,6 +25,11 @@
       "text": "Generated Interfaces requires a sandbox on a separate origin for any surface whose vocabulary is owned by nobody, that is free HTML or code.",
       "ref_type": "pattern",
       "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Sandboxed Embedded App Part runs third-party views in an iframe on a separate origin with declared domains only; the sandbox contains the code, and the untrusted-content boundary handles what the view sends to the model.",
+      "ref_type": "pattern",
+      "ref_id": "sandboxed-embedded-app-part"
     }
   ]
 }

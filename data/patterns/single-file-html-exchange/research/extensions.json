@@ -50,6 +50,11 @@
       "text": "Generated Interfaces is the neighbouring hub for model-generated surfaces. The single file shares the forces of free code but answers by copy and paste, so it has no live channel back into the model.",
       "ref_type": "pattern",
       "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Sandboxed Embedded App Part uses the same technique inside a host conversation with a live channel into the model; this pattern answers by copy and paste and lacks that channel and its injection risk.",
+      "ref_type": "pattern",
+      "ref_id": "sandboxed-embedded-app-part"
     }
   ]
 }

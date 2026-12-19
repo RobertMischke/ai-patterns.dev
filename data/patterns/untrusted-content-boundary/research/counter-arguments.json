@@ -13,6 +13,20 @@
     {
       "text": "Trust labels become stale when derived content is copied into a new store or summary. Taint propagation and source-version checks add real implementation cost.",
       "severity": "note"
+    },
+    {
+      "text": "Provenance tagging of UI writes is the researchers' proposal; the sources show no host that implements it, so the UI-to-model section describes a design, not observed practice.",
+      "severity": "warning",
+      "source_id": "s127"
+    },
+    {
+      "text": "No CVE or public incident of prompt injection through a widget as such was found; the evidence is one academic demonstration. The ring stays adopt on the strength of the boundary in general, not of this section.",
+      "severity": "note"
+    },
+    {
+      "text": "Escaping and allowlisting generated markup remains necessary but does not stop injection through text that is perfectly well-formed; output encoding and instruction–data separation address different failures.",
+      "severity": "note",
+      "source_id": "s23"
     }
   ]
 }

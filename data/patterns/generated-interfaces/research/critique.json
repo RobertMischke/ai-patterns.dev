@@ -30,6 +30,11 @@
     {
       "text": "No independent study compares catalogue selection, host-rendered specifications, sandboxed embedded apps and free code on the same tasks for safety, latency, accessibility and user outcome. The axes in this hub are an analytic cut from vendor documentation and a handful of studies; treat ring trial as a statement about the framing, not about any single mechanism.",
       "severity": "warning"
+    },
+    {
+      "text": "Free markup is untrusted output: safe DOM construction, contextual output encoding and sanitisation belong to the baseline for every mechanism that renders model-written HTML, not to optional hardening.",
+      "severity": "info",
+      "source_id": "s23"
     }
   ]
 }

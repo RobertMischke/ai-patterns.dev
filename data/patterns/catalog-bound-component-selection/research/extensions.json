@@ -1,5 +1,5 @@
 {
-  "summary": "A variant of the Generated Interfaces hub on the developer-catalogue end of the vocabulary axis. It specialises the tool contract and narrow interfaces for UI, hands its long tail to the host-rendered declarative variant and supplies the schema-driven forms that On-the-Fly Generated UIs caches.",
+  "summary": "A variant of the Generated Interfaces hub on the developer-catalogue end of the vocabulary axis. It specialises the tool contract and narrow interfaces for UI, hands its long tail to the host-rendered declarative variant and supplies the schema-driven forms that Cached Generated Views over Declared Inputs caches.",
   "items": [
     {
       "text": "Parent hub: Generated Interfaces sets the axes and the baseline rules. This variant is the developer-owned vocabulary: the model selects and fills, the app renders.",
@@ -22,7 +22,7 @@
       "ref_id": "token-budget"
     },
     {
-      "text": "Schema-driven forms rendered with JSON Forms or react-jsonschema-form are this variant applied to input; On-the-Fly Generated UIs caches such views against their declared inputs.",
+      "text": "Schema-driven forms rendered with JSON Forms or react-jsonschema-form are this variant applied to input; Cached Generated Views over Declared Inputs caches such views against their declared inputs.",
       "ref_type": "pattern",
       "ref_id": "on-the-fly-generated-uis"
     },

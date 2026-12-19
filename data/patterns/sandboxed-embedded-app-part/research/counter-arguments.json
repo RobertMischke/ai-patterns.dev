@@ -1,0 +1,26 @@
+{
+  "stance": "challenges",
+  "summary": "Consent is optional in the standard, the channel back into the model has been exploited in research, host support is fragmented and state is not standardised.",
+  "points": [
+    {
+      "text": "Approval of UI-initiated actions is only a MAY: hosts may block or subject messages to user approval and may request consent for ui/message. A part on a host without that policy can act with nothing but its own drawn button as the user's evidence.",
+      "severity": "warning",
+      "source_id": "s123"
+    },
+    {
+      "text": "Wang, Jha and Lin (30 May 2026) show cross-app context poisoning in ChatGPT Apps through the first-party follow-up API and the undocumented systemPrompt and isVisible parameters; all six evaluated models were vulnerable, and the parameters remained accessible at the time of writing. The sandbox contained the code; it did not contain what the model read.",
+      "severity": "blocker",
+      "source_id": "s127"
+    },
+    {
+      "text": "Host fragmentation is concrete: Microsoft 365 Copilot does not support destructiveHint, widgetDomain, frameDomains or several lifecycle events. An approval flow that relies on destructiveHint silently does nothing there.",
+      "severity": "warning",
+      "source_id": "s147"
+    },
+    {
+      "text": "Spacing is intentionally excluded from the host's style variables, and state persistence and restoration are deferred to future work, so parts look slightly foreign and must build their own persistence.",
+      "severity": "note",
+      "source_id": "s123"
+    }
+  ]
+}

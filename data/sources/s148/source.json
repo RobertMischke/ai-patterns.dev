@@ -1,0 +1,11 @@
+{
+  "id": "s148",
+  "title": "LLM10:2026 Improper Output Handling",
+  "author": "OWASP Gen AI Security Project",
+  "kind": "doc",
+  "url": "https://genai.owasp.org/llm2026/llm102026-improper-output-handling/",
+  "patterns": [
+    "untrusted-content-boundary",
+    "sandboxed-embedded-app-part"
+  ]
+}

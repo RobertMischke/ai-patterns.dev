@@ -1,0 +1,10 @@
+{
+  "id": "s149",
+  "title": "15 lessons learned building ChatGPT Apps",
+  "author": "Alpic",
+  "kind": "post",
+  "url": "https://developers.openai.com/blog/15-lessons-building-chatgpt-apps",
+  "patterns": [
+    "untrusted-content-boundary"
+  ]
+}

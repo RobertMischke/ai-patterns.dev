@@ -5,6 +5,8 @@
   "kind": "paper",
   "url": "https://arxiv.org/abs/2606.00485",
   "patterns": [
-    "generated-interfaces"
+    "generated-interfaces",
+    "sandboxed-embedded-app-part",
+    "untrusted-content-boundary"
   ]
 }

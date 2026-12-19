@@ -1,31 +1,50 @@
 {
-  "summary": "The derived-artifact framing opens a path from conversational fragments to governed process surfaces.",
+  "summary": "A variant of the Generated Interfaces hub on the cached end of the lifetime axis. It caches what the catalogue and declarative variants produce, stores its manifest as a sidecar and runs its regeneration as a pipeline stage.",
   "items": [
     {
-      "text": "Store a generation manifest beside each cached view: input hashes, generator version, model, prompt, component vocabulary, theme version, timestamp and validation result."
+      "text": "Parent hub: Generated Interfaces sets the axes and the baseline safety rules (sanitise, allowlist, no secrets in the generation context, validate submissions). This variant is the cached member of the lifetime axis; the generic spectrum it used to carry now lives in the hub and its variants.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
     },
     {
-      "text": "Use semantic change detection so comments or formatting in a source artifact do not automatically invalidate a view unless they affect its meaning."
+      "text": "Store the generation manifest (input hash, generator version, model, prompt, catalogue, token and format versions, validation result) as a sidecar beside each cached view.",
+      "ref_type": "pattern",
+      "ref_id": "sidecar-metadata"
     },
     {
-      "text": "Route generation through agent-pipelines with stages for source extraction, generation, sanitization, schema conformance, visual review and publication.",
+      "text": "Run generation and invalidation as explicit triggered stages: source extraction, generation, validation, review and publication.",
       "ref_type": "pattern",
       "ref_id": "agent-pipelines"
     },
     {
-      "text": "Publish generated surfaces into the wiki-as-cognitive-interface with provenance and version history so humans and agents share the same navigable representation.",
+      "text": "Publish cached views that explain something lasting into the wiki with provenance and version history.",
       "ref_type": "pattern",
       "ref_id": "wiki-as-cognitive-interface"
     },
     {
-      "text": "See Companion App for the related use case or counterpoint: Give every fast-changing system a separate, navigable product surface through which people can catch up with, understand and care for what has been built.",
+      "text": "A Companion App is a main consumer of cached generated views: surfaces people return to in order to understand a system.",
       "ref_type": "pattern",
       "ref_id": "companion-app"
     },
     {
-      "text": "See Sidecar Metadata for the related use case or counterpoint: Put rich artifact metadata in predictably named companion files beside the artifact so people and agents can see, diff and discover it without opening the content.",
+      "text": "Regeneration on input change keeps the view aligned in one direction; Continuous Two-Way Alignment covers edits that must flow back from the surface into the source artifacts.",
       "ref_type": "pattern",
-      "ref_id": "sidecar-metadata"
+      "ref_id": "continuous-two-way-alignment"
+    },
+    {
+      "text": "Catalog-Bound Component Selection supplies inline components and schema-driven forms (JSON Forms, react-jsonschema-form); this variant caches such views against their declared inputs.",
+      "ref_type": "pattern",
+      "ref_id": "catalog-bound-component-selection"
+    },
+    {
+      "text": "Host-Rendered Declarative UI Spec supplies the structure and data split this variant caches: an ID-linked tree that stays pinned while updateDataModel changes the bound values.",
+      "ref_type": "pattern",
+      "ref_id": "host-rendered-declarative-ui-spec"
+    },
+    {
+      "text": "Sandboxed Embedded App Part uses the same split at protocol level: a predeclared, hashable template the host may cache, with tool data arriving per call.",
+      "ref_type": "pattern",
+      "ref_id": "sandboxed-embedded-app-part"
     },
     {
       "text": "A self-contained HTML file with an embedded JSON data block is a generated interface that travels: regenerate it from its inputs and let tools read the block instead of the rendered page.",
@@ -33,14 +52,7 @@
       "ref_id": "single-file-html-exchange"
     },
     {
-      "text": "Generated Interfaces is the hub for this pattern: it sets the axes (scope, vocabulary owner, lifetime, generation time) and the baseline safety rules; this pattern is its cached-lifetime member.",
-      "ref_type": "pattern",
-      "ref_id": "generated-interfaces"
-    },
-    {
-      "text": "Catalog-Bound Component Selection covers schema-driven forms rendered from JSON Schema with JSON Forms or react-jsonschema-form; this pattern caches such views against declared inputs.",
-      "ref_type": "pattern",
-      "ref_id": "catalog-bound-component-selection"
+      "text": "Inline per-answer fragments are not cached views; they belong to the catalogue variant and to a planned ephemeral free-form variant of the hub."
     }
   ]
 }

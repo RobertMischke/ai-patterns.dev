@@ -5,6 +5,9 @@
   "kind": "doc",
   "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/specification/2026-01-26/apps.mdx",
   "patterns": [
-    "generated-interfaces"
+    "generated-interfaces",
+    "on-the-fly-generated-uis",
+    "sandboxed-embedded-app-part",
+    "untrusted-content-boundary"
   ]
 }

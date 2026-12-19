@@ -99,6 +99,7 @@
     "tool-use-inspection": "trial",
     "generated-interfaces": "trial",
     "catalog-bound-component-selection": "adopt",
-    "host-rendered-declarative-ui-spec": "trial"
+    "host-rendered-declarative-ui-spec": "trial",
+    "sandboxed-embedded-app-part": "trial"
   }
 }

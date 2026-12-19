@@ -1,0 +1,10 @@
+{
+  "id": "s144",
+  "title": "Defeating Nondeterminism in LLM Inference",
+  "author": "Horace He (Thinking Machines Lab)",
+  "kind": "post",
+  "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+  "patterns": [
+    "on-the-fly-generated-uis"
+  ]
+}

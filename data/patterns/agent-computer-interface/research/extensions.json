@@ -55,6 +55,11 @@
       "text": "Host-Rendered Declarative UI Spec declares catalogue functions with an allowed caller and rejects unauthorised calls with a structured error.",
       "ref_type": "pattern",
       "ref_id": "host-rendered-declarative-ui-spec"
+    },
+    {
+      "text": "Sandboxed Embedded App Part splits tool visibility between model and app: which tools the model may call and which only the embedded view may call is part of the tool contract.",
+      "ref_type": "pattern",
+      "ref_id": "sandboxed-embedded-app-part"
     }
   ]
 }

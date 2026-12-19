@@ -1,0 +1,35 @@
+{
+  "summary": "A protocol specification and its announcement, two vendor references, a security paper and the OWASP Top 10 entry; every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "Model Context Protocol — MCP Apps extension specification 2026-01-26 (Stable).",
+      "ref_type": "source",
+      "ref_id": "s123"
+    },
+    {
+      "text": "MCP Core Maintainers — MCP Apps (26 January 2026): launch hosts and security model.",
+      "ref_type": "source",
+      "ref_id": "s122"
+    },
+    {
+      "text": "OpenAI — Apps SDK reference: legacy window.openai, standard bridge, server-side authorisation.",
+      "ref_type": "source",
+      "ref_id": "s146"
+    },
+    {
+      "text": "Microsoft Learn — MCP apps in Microsoft 365 Copilot: per-server origin and capability support table.",
+      "ref_type": "source",
+      "ref_id": "s147"
+    },
+    {
+      "text": "Wang, Jha and Lin — Confused ChatGPT: Cross-App Context Poisoning via First-Party APIs (arXiv 2606.00485, 30 May 2026).",
+      "ref_type": "source",
+      "ref_id": "s127"
+    },
+    {
+      "text": "OWASP Gen AI Security Project — LLM10:2026 Improper Output Handling.",
+      "ref_type": "source",
+      "ref_id": "s148"
+    }
+  ]
+}

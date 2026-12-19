@@ -22,7 +22,14 @@
       "ref_id": "agent-computer-interface"
     },
     {
-      "text": "Planned extension: A2UI can also travel inside a sandboxed embedded app part (MCP Apps); that variant is the next card in this series and will be linked when it exists."
+      "text": "Sandboxed Embedded App Part is the sibling where a third party ships its own HTML and the host only frames it; choose this variant when the host should render natively instead.",
+      "ref_type": "pattern",
+      "ref_id": "sandboxed-embedded-app-part"
+    },
+    {
+      "text": "Cached Generated Views over Declared Inputs pins a generated tree against its declared inputs and lets updateDataModel change only the bound values.",
+      "ref_type": "pattern",
+      "ref_id": "on-the-fly-generated-uis"
     }
   ]
 }

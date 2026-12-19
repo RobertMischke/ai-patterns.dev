@@ -40,6 +40,11 @@
       "text": "At the scale of one question, a single-file HTML page carries both directions: the agent syncs its data block, the person copies the answer back as text.",
       "ref_type": "pattern",
       "ref_id": "single-file-html-exchange"
+    },
+    {
+      "text": "Cached Generated Views over Declared Inputs regenerates a view when its declared inputs change; alignment covers the reverse direction, when edits on the surface must flow back to the sources.",
+      "ref_type": "pattern",
+      "ref_id": "on-the-fly-generated-uis"
     }
   ]
 }

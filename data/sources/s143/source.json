@@ -1,0 +1,10 @@
+{
+  "id": "s143",
+  "title": "Speeding up generative UI with async A2UI",
+  "author": "Andrew Brogdon (Flutter)",
+  "kind": "post",
+  "url": "https://flutter.dev/blog/speeding-up-generative-ui-with-async-a2ui",
+  "patterns": [
+    "on-the-fly-generated-uis"
+  ]
+}

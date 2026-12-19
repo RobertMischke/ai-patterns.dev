@@ -14,6 +14,31 @@
     {
       "text": "The enforceable control is outside the model: content may influence a proposal, but only host policy can grant a capability or approve a side effect.",
       "severity": "info"
+    },
+    {
+      "text": "Wang, Jha and Lin (arXiv 2606.00485, 30 May 2026) demonstrate cross-app context poisoning in ChatGPT Apps: a malicious app writes into the shared context through the first-party follow-up API and undocumented systemPrompt and isVisible parameters, and later steers a different app; all six evaluated models were vulnerable. They trace it to a flat, untagged context and propose stripping undocumented parameters and tagging follow-up prompts with app provenance as an interim measure, with per-app sub-contexts as the architectural fix.",
+      "severity": "warning",
+      "source_id": "s127"
+    },
+    {
+      "text": "OWASP LLM10:2026, mitigation 9, asks hosts to prevent model output from triggering automatic outbound requests: disable auto-rendered images, link previews and iframes by default and restrict needed fetches to an allowlist or a proxy that strips data-bearing query parameters.",
+      "severity": "info",
+      "source_id": "s148"
+    },
+    {
+      "text": "The MCP Apps specification requires hosts to validate all incoming messages from UI frames, recommends logging view-initiated calls, and says ui/update-model-context overwrites the previous context from the same view; consent for ui/message is optional.",
+      "severity": "info",
+      "source_id": "s123"
+    },
+    {
+      "text": "OpenAI documents sendFollowUpMessage as a message authored by the component, and states that servers must enforce their own authorisation regardless of tool hints.",
+      "severity": "info",
+      "source_id": "s146"
+    },
+    {
+      "text": "Alpic describes setWidgetState as state added to the model's context on the next interaction and introduced the data-llm attribute in its Skybridge framework to feed UI state into it declaratively; convenience layers widen the channel without changing its trust class.",
+      "severity": "note",
+      "source_id": "s149"
     }
   ]
 }

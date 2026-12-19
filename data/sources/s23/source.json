@@ -5,6 +5,7 @@
   "kind": "doc",
   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
   "patterns": [
-    "on-the-fly-generated-uis"
+    "generated-interfaces",
+    "untrusted-content-boundary"
   ]
 }

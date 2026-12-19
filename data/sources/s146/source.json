@@ -1,0 +1,11 @@
+{
+  "id": "s146",
+  "title": "Apps SDK reference",
+  "author": "OpenAI",
+  "kind": "doc",
+  "url": "https://developers.openai.com/apps-sdk/reference",
+  "patterns": [
+    "sandboxed-embedded-app-part",
+    "untrusted-content-boundary"
+  ]
+}

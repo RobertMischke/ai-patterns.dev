@@ -1,0 +1,40 @@
+{
+  "summary": "A variant of the Generated Interfaces hub where a third party owns the vocabulary and the host only frames it. It depends on a sandbox for the code and on the untrusted-content boundary for its channel back into the model.",
+  "items": [
+    {
+      "text": "Parent hub: Generated Interfaces. This variant is the embedded third-party part (Dynamic App Parts) with vocabulary owned by the app vendor and isolation owned by the host.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Sandbox is the isolation prerequisite: separate origin, declared domains only. It contains the part's code, not what the model reads.",
+      "ref_type": "pattern",
+      "ref_id": "sandbox"
+    },
+    {
+      "text": "Everything the part sends towards the model (ui/message, ui/update-model-context, follow-up messages, widget state) crosses the untrusted-content boundary; that entry's section on UI-to-model channels defines provenance tagging, per-app separation and the exfiltration allowlist.",
+      "ref_type": "pattern",
+      "ref_id": "untrusted-content-boundary"
+    },
+    {
+      "text": "Tool visibility model and app is a tool contract: design which tools the model sees and which only the part may call with the same care as any agent–computer interface.",
+      "ref_type": "pattern",
+      "ref_id": "agent-computer-interface"
+    },
+    {
+      "text": "Single-File HTML as Exchange Format uses the same technique, HTML with inline script, but returns its answer by copy and paste and has no live channel into the model.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
+    },
+    {
+      "text": "The predeclared template with per-call data is the cached-structure, live-data split that Cached Generated Views over Declared Inputs builds on.",
+      "ref_type": "pattern",
+      "ref_id": "on-the-fly-generated-uis"
+    },
+    {
+      "text": "When the host should render natively instead of framing foreign HTML, a host-rendered declarative specification is the alternative.",
+      "ref_type": "pattern",
+      "ref_id": "host-rendered-declarative-ui-spec"
+    }
+  ]
+}

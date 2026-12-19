@@ -22,7 +22,7 @@
       "ref_id": "continuous-two-way-alignment"
     },
     {
-      "text": "See On-the-Fly Generated UIs (Usually Cached) for the related use case or counterpoint: Generate an interface from the artifact it fronts, cache and version the result against those inputs, and regenerate it when they change.",
+      "text": "See Cached Generated Views over Declared Inputs for the related use case or counterpoint: generate a view once from declared inputs, key it by input hash and generator version, serve it with live-bound data and regenerate it only when a relevant input changes.",
       "ref_type": "pattern",
       "ref_id": "on-the-fly-generated-uis"
     },

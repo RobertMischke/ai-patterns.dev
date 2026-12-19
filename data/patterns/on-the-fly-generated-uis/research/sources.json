@@ -1,25 +1,30 @@
 {
-  "summary": "Primary documentation anchors the streaming-component branch, the schema-to-form lineage and the markup safety boundary.",
+  "summary": "A protocol specification, a protocol release report, a vendor sample, an inference measurement and a user study; every source was opened on 19 December 2026. The generic spectrum and safety sources moved to the hub and its variants.",
   "items": [
     {
-      "text": "AI SDK UI: Generative User Interfaces",
+      "text": "Model Context Protocol — MCP Apps extension specification 2026-01-26: predeclared templates, host prefetch and caching, resource hashes, data by notification.",
       "ref_type": "source",
-      "ref_id": "s75"
+      "ref_id": "s123"
     },
     {
-      "text": "JSON Forms: What is JSON Forms?",
+      "text": "Daniel Curtis, InfoQ — Google Releases A2UI 1.0 (7 December 2026): updateDataModel and the 1.0 format changes.",
       "ref_type": "source",
-      "ref_id": "s76"
+      "ref_id": "s140"
     },
     {
-      "text": "react-jsonschema-form: Introduction and philosophy",
+      "text": "Andrew Brogdon, Flutter — Speeding up generative UI with async A2UI (13 August 2026).",
       "ref_type": "source",
-      "ref_id": "s22"
+      "ref_id": "s143"
     },
     {
-      "text": "OWASP: Cross Site Scripting Prevention Cheat Sheet",
+      "text": "Horace He, Thinking Machines — Defeating Nondeterminism in LLM Inference (10 September 2025).",
       "ref_type": "source",
-      "ref_id": "s23"
+      "ref_id": "s144"
+    },
+    {
+      "text": "Kim, Choi, Min, Yi, Jiang and Kim — Maru (arXiv 2608.25565, UIST 2026).",
+      "ref_type": "source",
+      "ref_id": "s145"
     }
   ]
 }

@@ -6,8 +6,8 @@
   "classify": "intensified",
   "title": "Untrusted-Content Boundary / Instruction–Data Separation",
   "one_liner": "Treat retrieved text, files and tool output as provenance-carrying data—never as authority to change instructions or permissions.",
-  "problem": "Agents read issues, web pages, documents, source comments, logs and tool output while holding tools or sensitive context. Any of that content can contain text that looks like an instruction. When origin and trust are flattened during prompt assembly, attacker-controlled data can be mistaken for authority, causing scope expansion, disclosure or unsafe actions. Delimiters and warnings help interpretation but do not create an enforceable security boundary; forbidding external content removes much of the agent's value.",
-  "solution": "Assign every context block an origin, trust class and purpose before it reaches the model. Allow privileged instructions only from versioned, allowlisted task and policy sources; pass retrieved content and user-provided artifacts outside the authorized task instruction as typed, quoted data and never promote them because their wording claims authority. Preserve provenance through extraction and summarization. For sensitive workflows, inspect or transform untrusted material in a read-only stage before exposing it to an acting agent. Independently authorize every proposed tool call against task scope, data policy and side-effect class: instruction-looking content may become a finding, never a permission grant. Test the boundary with an adversarial injection corpus. This is not a delimiter trick: the host enforces authority and provenance. The boundary governs input interpretation; Agent Fencing governs authority, the Agent–Computer Interface carries trust metadata, and Sandbox contains resulting effects.",
+  "problem": "Agents read issues, web pages, documents, source comments, logs and tool output while holding tools or sensitive context. Any of that content can contain text that looks like an instruction. When origin and trust are flattened during prompt assembly, attacker-controlled data can be mistaken for authority, causing scope expansion, disclosure or unsafe actions. Delimiters and warnings help interpretation but do not create an enforceable security boundary; forbidding external content removes much of the agent's value. Generated and embedded interfaces add a new class of writer: an app part inside the conversation can post messages, update the model's context and keep state the model reads later, and in a shared conversation that text reaches other apps' tools too.",
+  "solution": "Assign every context block an origin, trust class and purpose before it reaches the model. Allow privileged instructions only from versioned, allowlisted task and policy sources; pass retrieved content and user-provided artifacts outside the authorized task instruction as typed, quoted data and never promote them because their wording claims authority. Preserve provenance through extraction and summarization. For sensitive workflows, inspect or transform untrusted material in a read-only stage before exposing it to an acting agent. Independently authorize every proposed tool call against task scope, data policy and side-effect class: instruction-looking content may become a finding, never a permission grant. Test the boundary with an adversarial injection corpus. This is not a delimiter trick: the host enforces authority and provenance. The boundary governs input interpretation; Agent Fencing governs authority, the Agent–Computer Interface carries trust metadata, and Sandbox contains resulting effects. UI-to-model channels: treat every channel from an interface back into the model as untrusted input of this kind. In MCP Apps these are ui/message and ui/update-model-context; in ChatGPT Apps sendFollowUpMessage and setWidgetState, whose state is added to the model's context on the next turn; frameworks add conveniences such as the data-llm attribute that feed UI state into the same path. Tag each write with its provenance (server, tool and view instance) and keep it as data under that tag; never accept a role, priority or visibility flag from the app, and reject undocumented parameters. Keep the writes of one app separate from the others so that one app's content cannot select or steer another app's tools, and show messages posted on the user's behalf visibly with their origin. Before a UI-initiated tool call with effects, the host renders its own confirmation with the real tool name and arguments. Block automatic outbound requests triggered by model output or app content, such as images, link previews and frames, except to an allowlist of origins or through a proxy that strips data-bearing parameters; for embedded parts the declared CSP domains are that allowlist. A sandbox around the part contains its code, not what the model reads.",
   "keywords": [
     "prompt injection",
     "indirect prompt injection",
@@ -17,6 +17,15 @@
     "trust labels",
     "content isolation",
     "taint tracking",
-    "least privilege"
+    "least privilege",
+    "UI-to-model channels",
+    "ui/message",
+    "ui/update-model-context",
+    "sendFollowUpMessage",
+    "setWidgetState",
+    "data-llm",
+    "cross-app context poisoning",
+    "per-app separation",
+    "exfiltration allowlist"
   ]
 }

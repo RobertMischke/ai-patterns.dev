@@ -5,6 +5,7 @@
   "kind": "post",
   "url": "https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/",
   "patterns": [
-    "generated-interfaces"
+    "generated-interfaces",
+    "sandboxed-embedded-app-part"
   ]
 }

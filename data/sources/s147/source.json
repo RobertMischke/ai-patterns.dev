@@ -1,0 +1,10 @@
+{
+  "id": "s147",
+  "title": "MCP apps in Microsoft 365 Copilot: build interactive UI widgets",
+  "author": "Microsoft",
+  "kind": "doc",
+  "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/plugin-mcp-apps",
+  "patterns": [
+    "sandboxed-embedded-app-part"
+  ]
+}

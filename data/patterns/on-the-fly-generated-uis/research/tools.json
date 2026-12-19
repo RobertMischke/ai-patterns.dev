@@ -1,20 +1,20 @@
 {
-  "summary": "Use constrained component and schema-rendering systems as implementation substrates; add model generation only where it improves the mapping from source artifact to task surface.",
+  "summary": "Status as of December 2026. Protocols supply the template and data split; nothing off the shelf supplies the cache key, the manifest or the invalidation policy.",
   "items": [
     {
-      "text": "AI SDK UI for model-selected, streamed application components.",
+      "text": "MCP Apps: predeclared ui:// templates that hosts may prefetch and cache, with tool input and results delivered as separate notifications.",
       "ref_type": "external",
-      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/generative-user-interfaces"
+      "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/specification/2026-01-26/apps.mdx"
     },
     {
-      "text": "JSON Forms for JSON Schema plus a separate UI schema and renderer set.",
+      "text": "A2UI 1.0: catalogue-bound component trees with a separate data model updated by updateDataModel.",
       "ref_type": "external",
-      "url": "https://jsonforms.io/docs/"
+      "url": "https://a2ui.org/concepts/catalogs/"
     },
     {
-      "text": "react-jsonschema-form for automatically generated React forms with schema validation.",
+      "text": "Flutter GenUI with pre-generated A2UI messages stored per document and loaded at start-up.",
       "ref_type": "external",
-      "url": "https://rjsf-team.github.io/react-jsonschema-form/docs/"
+      "url": "https://flutter.dev/blog/speeding-up-generative-ui-with-async-a2ui"
     }
   ]
 }

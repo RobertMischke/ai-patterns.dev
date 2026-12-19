@@ -1,18 +1,31 @@
 {
-  "stance": "supports",
-  "summary": "Existing generative-UI and schema-form systems validate both ends of the spectrum; the pattern's contribution is to make caching, provenance and input-triggered regeneration explicit for durable artifact-facing surfaces.",
+  "stance": "mixed",
+  "summary": "The building blocks are documented: protocols separate templates from data and allow hosts to cache templates, one vendor sample pre-generates views on input change, and non-determinism at temperature 0 is measured. No source reports how well the caching works in practice, so the ring stays assess.",
   "points": [
     {
-      "text": "AI SDK UI maps model-selected tool results to application components, demonstrating rich per-response UI without requiring arbitrary generated markup.",
-      "source_id": "s75"
+      "text": "The MCP Apps specification (Stable, 26 January 2026) links each tool to a predeclared ui:// template that hosts receive at connection time and MAY prefetch and cache; tool input and results arrive later as separate notifications and are not added to model context. It also suggests hashing resources and allowlisting them by hash. That is the cached-structure, live-data split at protocol level.",
+      "severity": "info",
+      "source_id": "s123"
     },
     {
-      "text": "JSON Forms and react-jsonschema-form demonstrate that schemas can drive forms while retaining schema-owned validation and allowing a separate presentation layer.",
-      "source_id": "s76"
+      "text": "A2UI 1.0 separates structure and data: updateDataModel messages change bound values without resending the component tree, and version 1.0 made its value field mandatory.",
+      "severity": "info",
+      "source_id": "s140"
     },
     {
-      "text": "Generated HTML remains untrusted output; safe DOM construction, contextual encoding and sanitization are part of the pattern rather than optional hardening.",
-      "source_id": "s23"
+      "text": "Andrew Brogdon (Flutter, 13 August 2026) pre-generates A2UI messages in a cloud function whenever a job document changes, stores them per job and loads them at app start so cards appear without waiting for the model; a 'no UI' result deletes the entry. The post gives no latency figures and leaves invalidation after an event ends and multi-user concerns out of scope.",
+      "severity": "info",
+      "source_id": "s143"
+    },
+    {
+      "text": "Horace He (Thinking Machines, September 2025) sampled 1000 completions at temperature 0 from one model and prompt and got 80 distinct completions, diverging at token 103; the cause is kernels that are not batch-invariant under changing server load. Without batch-invariant inference the generator is not repeatable, so the cache key must name model and generator, and a cache hit is the only way to show the same view twice.",
+      "severity": "warning",
+      "source_id": "s144"
+    },
+    {
+      "text": "Maru (Kim et al., UIST 2026, 12 participants, 36 sessions) persisted information-architecture rules across generations: approval held at about 61 % in the second half of sessions while the baseline fell from 71 % to 33 %. Stored structure keeps people oriented; this supports caching structure rather than regenerating it.",
+      "severity": "info",
+      "source_id": "s145"
     }
   ]
 }

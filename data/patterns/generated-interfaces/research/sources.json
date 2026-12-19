@@ -70,6 +70,11 @@
       "text": "Kenzie Shimrock, Very Good Ventures — Composing an Interface Around a Moving Target (December 2026): the model emits a layout specification naming catalogue components and the app builds the Flutter widgets.",
       "ref_type": "source",
       "ref_id": "s130"
+    },
+    {
+      "text": "OWASP — Cross Site Scripting Prevention Cheat Sheet: safe DOM construction, contextual encoding and sanitisation for free markup.",
+      "ref_type": "source",
+      "ref_id": "s23"
     }
   ]
 }

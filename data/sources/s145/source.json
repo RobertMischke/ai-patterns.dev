@@ -1,0 +1,10 @@
+{
+  "id": "s145",
+  "title": "Maru: Information Architecture as a Shared Language for Generating Aligned and Persistent User Interfaces",
+  "author": "Eunhye Kim, DaEun Choi, Bryan Min, Hyunjung Yi, Yue Jiang and Juho Kim",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2608.25565",
+  "patterns": [
+    "on-the-fly-generated-uis"
+  ]
+}

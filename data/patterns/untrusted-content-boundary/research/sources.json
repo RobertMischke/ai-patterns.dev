@@ -1,10 +1,40 @@
 {
-  "summary": "The strongest current guidance treats instruction/data separation as one layer in a broader prompt-injection defense, not as a complete boundary by itself.",
+  "summary": "The strongest current guidance treats instruction/data separation as one layer in a broader prompt-injection defense, not as a complete boundary by itself. The UI-to-model section rests on one security paper, the MCP Apps specification, vendor references and OWASP output-handling guidance, all opened on 19 December 2026.",
   "items": [
     {
       "text": "OWASP Prompt Injection Prevention Cheat Sheet: structured separation, remote-content controls, least privilege and tool-call validation.",
       "ref_type": "source",
       "ref_id": "s70"
+    },
+    {
+      "text": "Wang, Jha and Lin — Confused ChatGPT: Cross-App Context Poisoning via First-Party APIs (arXiv 2606.00485, 30 May 2026).",
+      "ref_type": "source",
+      "ref_id": "s127"
+    },
+    {
+      "text": "OWASP Gen AI Security Project — LLM10:2026 Improper Output Handling, mitigation 9.",
+      "ref_type": "source",
+      "ref_id": "s148"
+    },
+    {
+      "text": "Model Context Protocol — MCP Apps extension specification 2026-01-26: ui/message, ui/update-model-context, message validation.",
+      "ref_type": "source",
+      "ref_id": "s123"
+    },
+    {
+      "text": "OpenAI — Apps SDK reference: sendFollowUpMessage, setWidgetState.",
+      "ref_type": "source",
+      "ref_id": "s146"
+    },
+    {
+      "text": "Alpic — 15 lessons learned building ChatGPT Apps: setWidgetState and data-llm.",
+      "ref_type": "source",
+      "ref_id": "s149"
+    },
+    {
+      "text": "OWASP — Cross Site Scripting Prevention Cheat Sheet: sanitising and encoding generated markup.",
+      "ref_type": "source",
+      "ref_id": "s23"
     }
   ]
 }

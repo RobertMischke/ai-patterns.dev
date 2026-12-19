@@ -1,0 +1,32 @@
+{
+  "id": "sandboxed-embedded-app-part",
+  "num": "P-65",
+  "category": "sud",
+  "layer": "infra",
+  "classify": "new",
+  "abstraction": "variant",
+  "title": "Sandboxed Embedded App Part",
+  "one_liner": "A third party ships a predeclared HTML view that the host loads in an iframe on its own origin and talks to over logged JSON-RPC, with declared CSP domains, feature detection and a host-rendered confirmation that shows the real tool name and arguments.",
+  "problem": "A chat host cannot anticipate every interaction its third-party tools need: a seat map, a configurator, a booking form, a live dashboard. Host cards and declarative specifications cover common shapes, and a third party wants its own interface inside the conversation. The host then runs code it did not write in front of its own users, and the forces sharpen. Rich interaction works against honesty of the surface: the frame can draw a button labelled one thing that triggers another, and it can post messages in the user's name. Hosts differ: one host supports a call another leaves undefined, and an approval hint honoured in one product is ignored in the next. The host lends colours, type and radii but deliberately not spacing, so the part never quite looks native. The standard stores no state, so a part that is closed and reopened starts from scratch unless the server keeps it. And every channel from the part back into the conversation is a way to steer the model that other tools also listen to.",
+  "solution": "Declare the view ahead of time. The tool's metadata names a ui:// resource; the host fetches it at connection time, may review, hash and cache it, and renders it per call with that call's input and result delivered as notifications rather than baked into the HTML. Render it in a sandboxed iframe on an origin separate from the host, behind a sandbox proxy on the web, with a content security policy built only from the domains the part declares; an empty list means no external connections, and the host blocks everything undeclared. Route every message between part and host through JSON-RPC and log the calls the part initiates. Split tool visibility deliberately: tools the model may call, tools only the part may call, and the host rejects a call from the part to a tool that is not marked for it. Before any UI-initiated tool call that is not read-only, and before a message is posted in the user's name, show a host-rendered confirmation outside the frame with the server, the real tool name and the actual arguments, because the frame can draw anything; the specification leaves this as a MAY, so make it host policy, and let the server enforce its own authorisation regardless. Detect features at start-up and degrade when the host leaves a capability undefined. Consume the host's style variables with fallbacks, and own spacing, which the standard leaves out on purpose. Keep durable state on the server, keyed by user and instance, and treat any widget state the host keeps as a cache. Prefer the standard bridge over vendor-specific APIs, which vendors themselves now describe as legacy. Treat everything the part sends towards the model as untrusted input under the Untrusted-Content Boundary. Unlike a single HTML file exchanged by copy and paste, this part has a live channel into the model, and that channel, not the iframe, is its main risk.",
+  "keywords": [
+    "MCP Apps",
+    "ChatGPT Apps",
+    "Apps SDK",
+    "embedded app",
+    "Dynamic App Parts",
+    "sandboxed iframe",
+    "separate origin",
+    "sandbox proxy",
+    "content security policy",
+    "declared domains",
+    "JSON-RPC",
+    "tool visibility",
+    "ui:// resource",
+    "host-rendered confirmation",
+    "feature detection",
+    "host style variables",
+    "widget state",
+    "Generated Interfaces"
+  ]
+}

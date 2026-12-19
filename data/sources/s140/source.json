@@ -5,6 +5,7 @@
   "kind": "post",
   "url": "https://infoq.com/news/2026/12/google-a2ui-1/",
   "patterns": [
-    "host-rendered-declarative-ui-spec"
+    "host-rendered-declarative-ui-spec",
+    "on-the-fly-generated-uis"
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "summary": "Status as of December 2026: one open standard, one vendor SDK on top of it, and hosts with partial support.",
+  "items": [
+    {
+      "text": "MCP Apps extension (Stable, 2026-01-26): ui:// resources, sandbox proxy, declared CSP domains, tool visibility, JSON-RPC bridge.",
+      "ref_type": "external",
+      "url": "https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/main/specification/2026-01-26/apps.mdx"
+    },
+    {
+      "text": "OpenAI Apps SDK: MCP Apps plus ChatGPT-specific extensions; window.openai is documented as legacy.",
+      "ref_type": "external",
+      "url": "https://developers.openai.com/apps-sdk/reference"
+    },
+    {
+      "text": "Microsoft 365 Copilot declarative agents: MCP Apps and Apps SDK widgets with a published capability support table.",
+      "ref_type": "external",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/plugin-mcp-apps"
+    }
+  ]
+}
