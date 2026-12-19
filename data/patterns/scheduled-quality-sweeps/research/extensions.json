@@ -25,6 +25,11 @@
       "text": "Tool Use Inspection can run as a scheduled sweep over the agents' own recorded tool use, sampling the runs since the last sweep for failed, repeated and polling calls.",
       "ref_type": "pattern",
       "ref_id": "tool-use-inspection"
+    },
+    {
+      "text": "Publish-Time Security Gate schedules its deep security scan so drift and new advisories are caught between publishes.",
+      "ref_type": "pattern",
+      "ref_id": "publish-time-security-gate"
     }
   ]
 }

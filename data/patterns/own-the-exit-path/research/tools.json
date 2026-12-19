@@ -1,0 +1,25 @@
+{
+  "summary": "Status as of December 2026: some builders work in the repository by default; others offer an export only once they shut down.",
+  "items": [
+    {
+      "text": "v0 (Vercel): imports GitHub repositories, branch per chat, pull requests and deploy on merge.",
+      "ref_type": "external",
+      "url": "https://vercel.com/blog/introducing-the-new-v0"
+    },
+    {
+      "text": "GitHub Spark: \"Create repository\" from the workbench as the export path before retirement.",
+      "ref_type": "external",
+      "url": "https://blog.github.com/changelog/2026-08-04-upcoming-deprecation-of-github-spark-on-github-com/"
+    },
+    {
+      "text": "Firebase Studio: \"Zip and Download\" or migration to Antigravity or AI Studio before the sunset.",
+      "ref_type": "external",
+      "url": "https://firebase.google.com/docs/studio/migrating-project"
+    },
+    {
+      "text": "Replit Agent: named by Anything as the migration target for its users.",
+      "ref_type": "tool",
+      "ref_id": "replit-agent"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "stance": "supports",
+  "summary": "One major implementation shows that viewer-pays removes the builder's cost risk, and one retirement shows what builder-pays inference costs when the platform withdraws it. Ring assess: there is only one main implementation so far.",
+  "points": [
+    {
+      "text": "Anthropic states for AI-powered artifacts: \"Whether your artifact helps 10 people or 10,000, sharing is free, and usage counts against each person's own plan limits rather than yours.\" Users \"sign in with their Claude account and interact with their own instance\".",
+      "severity": "info",
+      "source_id": "s173"
+    },
+    {
+      "text": "The same page lets organisation owners turn off AI-powered artifacts in settings, and for Team and Enterprise says people in the organisation can use what is shared \"without adding cost for you\".",
+      "severity": "info",
+      "source_id": "s173"
+    },
+    {
+      "text": "GitHub retired GitHub Models, the inference service behind Spark's llm() function, on 30 July 2026; llm() calls stopped working, and owners had to supply their own API key and handle billing because GitHub no longer provides the model or tokens.",
+      "severity": "warning",
+      "source_id": "s174"
+    }
+  ]
+}

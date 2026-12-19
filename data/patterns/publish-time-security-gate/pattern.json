@@ -1,0 +1,28 @@
+{
+  "id": "publish-time-security-gate",
+  "num": "P-71",
+  "category": "trust",
+  "layer": "infra",
+  "classify": "new",
+  "abstraction": "recipe",
+  "title": "Publish-Time Security Gate",
+  "one_liner": "Before every publish, a fast scan checks access rules, schema, secrets in client code and dependencies; critical findings block the release, and a deeper scan runs alongside or on a schedule.",
+  "problem": "An agent-built app goes live with one button, and the people pressing it often cannot read the access rules the agent wrote. The typical backend of an app builder is a hosted database that the browser talks to directly, so whether strangers can read or write every table depends on row-level security policies and on which keys ship in client code. When those are missing or wrong, the app works perfectly for its owner and leaks for everyone else. This is not hypothetical: CVE-2025-48757 records that insufficient row-level security in Lovable-generated sites let unauthenticated attackers read or write arbitrary tables; a scan of 1,645 showcase projects found 303 vulnerable endpoints in 170 of them; a vibe-coded social network shipped a database key in its JavaScript without row-level security; and in September 2026 UpGuard counted about 16,000 Supabase-hosted databases exposing personal data. Two forces collide. Publishing speed is the product: a gate that takes minutes or produces noise will be switched off. Yet a fast check can be shallow: the scanner Lovable had at the time of the CVE only checked whether a policy existed, not whether it was correct.",
+  "solution": "Put a fast, deterministic scan in front of every publish and make its critical findings blocking. Keep the fast pass to seconds so nobody is tempted to bypass it, and let it cover four things: access rules (every table reachable from the client has row-level security enabled, every endpoint requires authentication unless deliberately public, new apps are private by default); the schema (tables, storage buckets and functions that are exposed without rules, or rules that grant broader access than the app's roles need); secrets in client code (service keys, provider API keys, database credentials in shipped bundles or public environment variables); and dependencies with known vulnerabilities. Report each finding with the table, file or package and a concrete fix the building agent can apply, and block the release on critical findings until they are fixed or explicitly accepted by a named person with a reason. Because the fast pass can only see whether a rule exists, add a deeper pass that reads the code and tests the rules against the app's roles, for example by attempting reads and writes as an anonymous and as a second user. Run it before the first public launch, when the app starts storing sensitive data, after architectural changes, and on a schedule, so drift and new vulnerability advisories are caught between publishes. Remember what the gate cannot see: flaws in the platform's own authentication or hosting sit outside the app and need the platform's own security process.",
+  "keywords": [
+    "publish gate",
+    "security scan",
+    "row-level security",
+    "RLS",
+    "Supabase",
+    "secrets in client code",
+    "dependency scanning",
+    "CVE-2025-48757",
+    "Lovable",
+    "Base44",
+    "deep scan",
+    "publish blocking",
+    "agentic app building",
+    "vibe coding"
+  ]
+}

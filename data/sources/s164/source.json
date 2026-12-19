@@ -5,6 +5,7 @@
   "kind": "post",
   "url": "https://www.wiz.io/blog/critical-vulnerability-base44",
   "patterns": [
-    "agent-built-persistent-app"
+    "agent-built-persistent-app",
+    "publish-time-security-gate"
   ]
 }

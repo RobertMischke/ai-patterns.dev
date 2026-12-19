@@ -1,0 +1,24 @@
+{
+  "stance": "challenges",
+  "summary": "An app scan sees the app, not the platform, and a fast scan sees existence, not correctness.",
+  "points": [
+    {
+      "text": "The Base44 flaw lay in the platform's own registration endpoints: anyone with a private app's public identifier could register for it, bypassing SSO. Wiz notes that \"a single flaw in the platform's core ... instantly jeopardizes every single application built upon it\"; no scan of the app would have found it.",
+      "severity": "warning",
+      "source_id": "s164"
+    },
+    {
+      "text": "Lovable states that deep scans \"would never block publishing\", and its basic scan targets missing policies; the check that would have caught wrong policies is the optional, non-blocking one.",
+      "severity": "warning",
+      "source_id": "s171"
+    },
+    {
+      "text": "The CVE is marked as disputed: the vendor holds that each customer is responsible for their app's data. A gate shifts that responsibility back towards the platform only where the platform runs and enforces it.",
+      "severity": "note",
+      "source_id": "s169"
+    },
+    {
+      "text": "A blocking gate that raises false positives teaches owners to accept findings by reflex; the exception path needs a named person and a reason, and acceptance rates should be watched."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "summary": "A recipe that resolves the platform-lifetime force of Agent-Built Persistent App and extends provider choice to the models an app embeds.",
+  "items": [
+    {
+      "text": "Parent pattern: Agent-Built Persistent App asks for an exit for code, data, assets and secrets, tested before the platform forces it; this recipe specifies it.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
+    },
+    {
+      "text": "Provider Trust Map: the provider of embedded model calls is a channel decision that must stay replaceable when a platform's inference ends.",
+      "ref_type": "pattern",
+      "ref_id": "provider-trust-map"
+    },
+    {
+      "text": "Viewer-Pays Inference moves the cost of model calls to users; a host-provided call is still a dependency the exit path has to cover.",
+      "ref_type": "pattern",
+      "ref_id": "viewer-pays-inference"
+    },
+    {
+      "text": "Separate Development and Production Data supplies the independent data backups an export needs.",
+      "ref_type": "pattern",
+      "ref_id": "separate-dev-prod-data"
+    }
+  ]
+}

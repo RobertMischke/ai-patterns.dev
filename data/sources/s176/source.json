@@ -1,0 +1,10 @@
+{
+  "id": "s176",
+  "title": "Migrate your Firebase Studio project",
+  "author": "Google (Firebase Docs)",
+  "kind": "doc",
+  "url": "https://firebase.google.com/docs/studio/migrating-project",
+  "patterns": [
+    "own-the-exit-path"
+  ]
+}

@@ -40,6 +40,11 @@
       "text": "Accessibility Gate for Generated UI uses a judge with a rubric for the semantic accessibility faults that rule engines cannot see.",
       "ref_type": "pattern",
       "ref_id": "accessibility-gate-generated-ui"
+    },
+    {
+      "text": "Publish-Time Security Gate runs a deep security review as a gate agent beside a fast deterministic scan before each publish of an agent-built app.",
+      "ref_type": "pattern",
+      "ref_id": "publish-time-security-gate"
     }
   ]
 }

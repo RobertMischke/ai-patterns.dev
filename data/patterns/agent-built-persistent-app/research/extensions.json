@@ -1,5 +1,5 @@
 {
-  "summary": "A pattern for build-time generation, outside the Generated Interfaces hub; its forces are resolved by recipes on data separation (this card) and by publish gate, cost and exit recipes to follow, and it rests on the existing guard patterns.",
+  "summary": "A pattern for build-time generation, outside the Generated Interfaces hub; its forces are resolved by recipes on data separation, the publish gate, who pays for inference and the exit path, and it rests on the existing guard patterns.",
   "items": [
     {
       "text": "Separate Development and Production Data resolves the force that code rollback is not data rollback: the agent works on development data and schema changes reach production through a reviewed migration.",
@@ -45,6 +45,21 @@
       "text": "Single-File HTML as Exchange Format is the lighter neighbour without hosting or storage: when an app needs neither, a file is enough.",
       "ref_type": "pattern",
       "ref_id": "single-file-html-exchange"
+    },
+    {
+      "text": "Publish-Time Security Gate specifies the gate in front of every release: access rules, schema, secrets in client code and dependencies.",
+      "ref_type": "pattern",
+      "ref_id": "publish-time-security-gate"
+    },
+    {
+      "text": "Viewer-Pays Inference answers who pays for run-time model calls once the app is shared.",
+      "ref_type": "pattern",
+      "ref_id": "viewer-pays-inference"
+    },
+    {
+      "text": "Own the Exit Path keeps code, data and model provider movable before the platform ends.",
+      "ref_type": "pattern",
+      "ref_id": "own-the-exit-path"
     }
   ]
 }

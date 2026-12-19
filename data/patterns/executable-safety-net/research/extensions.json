@@ -45,6 +45,11 @@
       "text": "Agent-Built Persistent App runs these checks in the publish gate before each release.",
       "ref_type": "pattern",
       "ref_id": "agent-built-persistent-app"
+    },
+    {
+      "text": "Publish-Time Security Gate adds access-rule, secret and dependency checks as blocking checks before an agent-built app is published.",
+      "ref_type": "pattern",
+      "ref_id": "publish-time-security-gate"
     }
   ]
 }

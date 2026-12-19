@@ -25,6 +25,16 @@
       "text": "Sandbox isolates the development workspace; this recipe extends the isolation to the data it reaches.",
       "ref_type": "pattern",
       "ref_id": "sandbox"
+    },
+    {
+      "text": "Publish-Time Security Gate runs at the same publish step as the migration review.",
+      "ref_type": "pattern",
+      "ref_id": "publish-time-security-gate"
+    },
+    {
+      "text": "Own the Exit Path relies on independent data backups for a complete export.",
+      "ref_type": "pattern",
+      "ref_id": "own-the-exit-path"
     }
   ]
 }

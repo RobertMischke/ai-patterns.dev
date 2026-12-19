@@ -1,0 +1,10 @@
+{
+  "id": "s172",
+  "title": "Security overview",
+  "author": "Lovable Docs",
+  "kind": "doc",
+  "url": "https://docs.lovable.dev/features/security",
+  "patterns": [
+    "publish-time-security-gate"
+  ]
+}

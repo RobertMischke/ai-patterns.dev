@@ -1,0 +1,15 @@
+{
+  "summary": "Status as of December 2026: per-viewer billing exists for assistant-hosted artifacts; elsewhere the fallback is a server-side proxy with caps.",
+  "items": [
+    {
+      "text": "Claude AI-powered artifacts: model calls inside a shared artifact count against each user's own plan.",
+      "ref_type": "external",
+      "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them"
+    },
+    {
+      "text": "GitHub Spark: built-in llm() billed through GitHub Models until July 2026, then bring-your-own key.",
+      "ref_type": "external",
+      "url": "https://blog.github.com/changelog/2026-08-04-upcoming-deprecation-of-github-spark-on-github-com/"
+    }
+  ]
+}

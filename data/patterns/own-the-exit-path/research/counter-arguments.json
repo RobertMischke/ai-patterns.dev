@@ -1,0 +1,25 @@
+{
+  "stance": "challenges",
+  "summary": "An export saves code, but not managed data or the platform functions the app depends on.",
+  "points": [
+    {
+      "text": "Firebase Studio's export leaves out agent chat history and is limited to the workspace owner; the sunset concerns the development environment, while the app still depends on Firebase services such as Firestore, Authentication and App Hosting.",
+      "severity": "warning",
+      "source_id": "s176"
+    },
+    {
+      "text": "Microsoft's retirement notice links a guide to download source code, but says nothing about the app's data; code that leaves without its data is a template, not the app.",
+      "severity": "warning",
+      "source_id": "s175"
+    },
+    {
+      "text": "Spark's repository export preserved the code, but apps using llm() still broke when the platform's inference ended; an exit path for code does not cover a platform-only model call.",
+      "severity": "note",
+      "source_id": "s174"
+    },
+    {
+      "text": "For a disposable app the exit work is overhead: the recipe applies once the app is meant to last beyond the platform's commitment.",
+      "severity": "note"
+    }
+  ]
+}

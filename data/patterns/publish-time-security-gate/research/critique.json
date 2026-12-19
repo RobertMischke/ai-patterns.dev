@@ -1,0 +1,36 @@
+{
+  "stance": "supports",
+  "summary": "A recorded CVE, a large-scale scan, a second incident with a client-side key and a vendor that has shipped exactly this gate support the recipe. Ring trial: the gate is in production at one major builder, but its depth is still open.",
+  "points": [
+    {
+      "text": "The NVD records CVE-2025-48757 as \"an insufficient database Row-Level Security policy in Lovable through 2025-04-15\" that \"allows remote unauthenticated attackers to read or write to arbitrary database tables of generated sites\", with a CVSS 3.1 base score of 9.3; Lovable disputes it, saying each customer is responsible for their application's data.",
+      "severity": "blocker",
+      "source_id": "s169"
+    },
+    {
+      "text": "Matt Palmer's scan found 303 vulnerable endpoints across 170 of 1,645 projects (about 10.3 %), and states that the scanner at the time \"merely checks for the existence of any RLS policy, not its correctness or alignment with application logic\".",
+      "severity": "blocker",
+      "source_id": "s166"
+    },
+    {
+      "text": "TechCrunch reports that UpGuard found about 16,000 Supabase-hosted databases exposing personal data such as names, addresses, phone numbers and passwords; Supabase answers that its projects are \"secure by default\" and that customers control their configuration.",
+      "severity": "warning",
+      "source_id": "s170"
+    },
+    {
+      "text": "Wiz found a Supabase key \"exposed in client-side JavaScript\" of a vibe-coded app without row-level security, exposing 1.5 million API tokens and 35,000 email addresses, and suggests that deployment platforms scan for exposed credentials and unsafe configurations.",
+      "severity": "warning",
+      "source_id": "s165"
+    },
+    {
+      "text": "Lovable now \"runs a background security scan in about 10 to 15 seconds\" on publish, checking database misconfigurations, missing RLS policies and authorization gaps; admins can set critical findings \"to block publishing until they're resolved\", and deeper AI-based scans take two to four minutes and can be scheduled weekly or monthly.",
+      "severity": "info",
+      "source_id": "s171"
+    },
+    {
+      "text": "Lovable's security documentation adds checks for \"keys left in the code\" and for \"packages your app uses that have known security problems\", and lets admins require the advanced checks before publishing.",
+      "severity": "info",
+      "source_id": "s172"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "summary": "Status as of December 2026: one major app builder ships a blocking publish scan; elsewhere the gate is assembled from database advisors, secret scanners and dependency audits.",
+  "items": [
+    {
+      "text": "Lovable: background security scan on publish in about 10 to 15 seconds, optional publish blocking on critical findings, scheduled deep scans.",
+      "ref_type": "external",
+      "url": "https://lovable.dev/blog/how-lovable-protects-your-apps-automatically"
+    },
+    {
+      "text": "Lovable security checks: database rules, keys left in code, vulnerable dependencies, optional SAST through Wiz.",
+      "ref_type": "external",
+      "url": "https://docs.lovable.dev/features/security"
+    }
+  ]
+}

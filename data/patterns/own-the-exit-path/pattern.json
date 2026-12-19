@@ -1,0 +1,29 @@
+{
+  "id": "own-the-exit-path",
+  "num": "P-73",
+  "category": "sud",
+  "layer": "operating",
+  "classify": "new",
+  "abstraction": "recipe",
+  "title": "Own the Exit Path",
+  "one_liner": "A generated app lives in a repository from the start or can be exported at any time, and its embedded model calls go through a replaceable provider.",
+  "problem": "Hosted app builders make the first version effortless, and the convenience is the lock-in: code, database, authentication, storage, secrets and model calls all live on the platform. Platforms end. In 2026 alone GitHub stopped Spark for new apps on 4 August and closed access on 31 August; Microsoft retired the App Builder agent and vibe.powerapps.com on 31 December, after which those apps are no longer accessible; Google set Firebase Studio to shut down on 22 March 2027 with all remaining data permanently deleted; and the app builder Anything turned off editing on 11 December and hosting on 4 January, deleting unexported projects, databases, assets and secrets on 4 March. Owners get weeks, not years, and the app must outlive the platform it was born on. The force is convenience of the platform against lifetime of the app.",
+  "solution": "Treat the exit as a property of the app from its first day, not a project for its last. Prefer builders that work in a repository you control, so every change is a commit and the code exists outside the platform anyway; otherwise export or sync to your own repository regularly and after every significant change. Know, before you need it, what an export contains and what it leaves behind: code usually travels, while managed data, authentication users, stored files, secrets, scheduled jobs, domains and agent history often do not. Export the data on its own schedule in a portable format, keep a list of the secrets and where they come from, and point custom domains at hosting you can move. Put embedded model calls behind a replaceable provider: a configuration value or an adapter, not a platform-only function, so the app keeps working when the platform's inference ends. Test the exit once: restore the export somewhere else and run it. When a platform announces its end, the work is then a migration with a tested path rather than a rescue against a deletion date.",
+  "keywords": [
+    "exit path",
+    "export",
+    "lock-in",
+    "platform shutdown",
+    "repository",
+    "GitHub Spark",
+    "App Builder agent",
+    "vibe.powerapps.com",
+    "Firebase Studio",
+    "Anything",
+    "v0",
+    "portability",
+    "data export",
+    "model provider",
+    "agentic app building"
+  ]
+}

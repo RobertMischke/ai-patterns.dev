@@ -1,0 +1,15 @@
+{
+  "summary": "One vendor help article and one vendor changelog; both were opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "Anthropic (Claude Help Center) — What are artifacts and how do I use them?: usage counts against each user's plan.",
+      "ref_type": "source",
+      "ref_id": "s173"
+    },
+    {
+      "text": "GitHub Changelog — Upcoming deprecation of GitHub Spark on github.com (4 August 2026): llm() ends with GitHub Models.",
+      "ref_type": "source",
+      "ref_id": "s174"
+    }
+  ]
+}

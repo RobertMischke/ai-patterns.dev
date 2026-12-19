@@ -15,6 +15,11 @@
       "text": "See Agent Fencing for the related use case or counterpoint: The platform owns the durable history; agents receive bounded authority and oversight proportional to trust and risk.",
       "ref_type": "pattern",
       "ref_id": "agent-fencing"
+    },
+    {
+      "text": "Own the Exit Path keeps the provider of an app's embedded model calls replaceable when a platform's inference ends.",
+      "ref_type": "pattern",
+      "ref_id": "own-the-exit-path"
     }
   ]
 }

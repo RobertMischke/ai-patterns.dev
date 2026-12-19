@@ -1,0 +1,40 @@
+{
+  "summary": "One vulnerability record, one researcher statement, one press report, two security research posts and two vendor documents; every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "NIST NVD — CVE-2025-48757: insufficient row-level security in Lovable-generated sites (published 30 May 2025).",
+      "ref_type": "source",
+      "ref_id": "s169"
+    },
+    {
+      "text": "Matt Palmer — Statement on CVE-2025-48757 (29 May 2025): 170 of 1,645 projects affected, scanner checked existence only.",
+      "ref_type": "source",
+      "ref_id": "s166"
+    },
+    {
+      "text": "Zack Whittaker (TechCrunch) — Some Supabase customers are publicly exposing reams of people's data to the web (25 September 2026).",
+      "ref_type": "source",
+      "ref_id": "s170"
+    },
+    {
+      "text": "Gal Nagli (Wiz Research) — Hacking Moltbook (2 February 2026): database key in client-side JavaScript.",
+      "ref_type": "source",
+      "ref_id": "s165"
+    },
+    {
+      "text": "Gal Nagli (Wiz Research) — Critical vulnerability in Base44 (29 July 2025): a platform flaw outside the app.",
+      "ref_type": "source",
+      "ref_id": "s164"
+    },
+    {
+      "text": "Lovable — How Lovable protects your apps automatically (1 June 2026).",
+      "ref_type": "source",
+      "ref_id": "s171"
+    },
+    {
+      "text": "Lovable Docs — Security overview: database rules, keys in code, vulnerable dependencies.",
+      "ref_type": "source",
+      "ref_id": "s172"
+    }
+  ]
+}

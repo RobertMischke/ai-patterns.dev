@@ -5,6 +5,7 @@
   "kind": "post",
   "url": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
   "patterns": [
-    "agent-built-persistent-app"
+    "agent-built-persistent-app",
+    "own-the-exit-path"
   ]
 }

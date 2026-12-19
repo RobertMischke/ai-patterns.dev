@@ -1,0 +1,20 @@
+{
+  "summary": "A recipe that resolves the run-time cost force of Agent-Built Persistent App and falls back to a token budget where it cannot apply.",
+  "items": [
+    {
+      "text": "Parent pattern: Agent-Built Persistent App asks who pays for model calls the app makes for its users; this recipe answers it for shared apps.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
+    },
+    {
+      "text": "Token Budget as Architecture Constraint is the fallback when the builder pays: a proxy with per-user and per-day ceilings.",
+      "ref_type": "pattern",
+      "ref_id": "token-budget"
+    },
+    {
+      "text": "Own the Exit Path keeps the provider of embedded model calls replaceable; a host-provided call is easier to swap than a hard-coded key.",
+      "ref_type": "pattern",
+      "ref_id": "own-the-exit-path"
+    }
+  ]
+}

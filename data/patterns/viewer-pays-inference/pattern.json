@@ -1,0 +1,27 @@
+{
+  "id": "viewer-pays-inference",
+  "num": "P-72",
+  "category": "guard",
+  "layer": "operating",
+  "classify": "new",
+  "abstraction": "recipe",
+  "title": "Viewer-Pays Inference",
+  "one_liner": "A generated app's model calls are billed to the quota of the person using it, not to the key of the person who built it.",
+  "problem": "Many agent-built apps call a model at run time: a summariser, a tutor, a chat over the app's own data. Someone pays for each of those calls. The default in most app builders is the builder's key or the platform's tokens, billed to whoever made the app. That works for an app with four users and becomes an open-ended liability the moment the app is shared widely, goes viral or is scripted against: the builder's bill grows with other people's usage, and an exposed key in client code turns into free inference for anyone. It also ties the app to the platform's inference offering: when GitHub retired GitHub Models on 30 July 2026, every Spark that relied on the built-in llm() call stopped working until its owner supplied a key and took over billing. The opposite arrangement has costs of its own: if each user pays, each user needs an account with the same provider, and an anonymous public audience cannot be served at all.",
+  "solution": "Decide at build time who pays for model calls, and for apps shared beyond the builder prefer the viewer. Host the app where users sign in with their own model account and the platform routes each call through that user's session, plan and limits; the builder's key never reaches the app and the builder's cost does not grow with the audience. Keep the model access behind a host-provided call rather than a key in the app, so the provider can be changed by the host and the app's code holds no credential. Make the arrangement visible: tell users that use of the app counts against their own plan, and let organisation admins switch the capability off. Where viewer-pays is impossible, because the audience is anonymous or uses another provider, fall back deliberately: put the builder's key behind a server-side proxy with per-user and per-day caps and alerts, as a token budget for the app, and never in client code. Revisit the choice when the audience changes, as Agent-Built Persistent App asks.",
+  "keywords": [
+    "inference cost",
+    "viewer pays",
+    "user pays",
+    "bring your own key",
+    "AI-powered artifacts",
+    "Claude artifacts",
+    "GitHub Spark",
+    "llm()",
+    "GitHub Models",
+    "token budget",
+    "cost cap",
+    "API key",
+    "agentic app building"
+  ]
+}

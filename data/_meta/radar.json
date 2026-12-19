@@ -107,6 +107,9 @@
     "generated-ui-by-default": "hold",
     "agent-built-persistent-app": "trial",
     "separate-dev-prod-data": "adopt",
-    "app-agent-production-data-access": "hold"
+    "app-agent-production-data-access": "hold",
+    "publish-time-security-gate": "trial",
+    "viewer-pays-inference": "assess",
+    "own-the-exit-path": "trial"
   }
 }

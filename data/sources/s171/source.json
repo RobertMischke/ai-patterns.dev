@@ -1,0 +1,10 @@
+{
+  "id": "s171",
+  "title": "How Lovable protects your apps automatically",
+  "author": "Lovable",
+  "kind": "post",
+  "url": "https://lovable.dev/blog/how-lovable-protects-your-apps-automatically",
+  "patterns": [
+    "publish-time-security-gate"
+  ]
+}

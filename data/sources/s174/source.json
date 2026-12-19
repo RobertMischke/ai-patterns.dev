@@ -1,0 +1,11 @@
+{
+  "id": "s174",
+  "title": "Upcoming deprecation of GitHub Spark on github.com",
+  "author": "GitHub Changelog",
+  "kind": "post",
+  "url": "https://blog.github.com/changelog/2026-08-04-upcoming-deprecation-of-github-spark-on-github-com/",
+  "patterns": [
+    "viewer-pays-inference",
+    "own-the-exit-path"
+  ]
+}

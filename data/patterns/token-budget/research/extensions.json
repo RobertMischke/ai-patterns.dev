@@ -35,6 +35,11 @@
       "text": "Host-Rendered Declarative UI Spec measures output tokens per turn; the verbosity of the UI format is a direct cost.",
       "ref_type": "pattern",
       "ref_id": "host-rendered-declarative-ui-spec"
+    },
+    {
+      "text": "Viewer-Pays Inference moves run-time model cost to each user's own plan; a token budget is its fallback when the builder pays.",
+      "ref_type": "pattern",
+      "ref_id": "viewer-pays-inference"
     }
   ]
 }

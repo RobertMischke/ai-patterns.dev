@@ -11,6 +11,7 @@
     "yolo-rails",
     "agent-built-persistent-app",
     "separate-dev-prod-data",
-    "app-agent-production-data-access"
+    "app-agent-production-data-access",
+    "own-the-exit-path"
   ]
 }

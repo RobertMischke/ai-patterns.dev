@@ -1,0 +1,31 @@
+{
+  "stance": "supports",
+  "summary": "Four app-building offerings announced their end in 2026 with fixed deadlines, and one major builder already works directly in the repository. Ring trial.",
+  "points": [
+    {
+      "text": "GitHub Spark stopped accepting new users and apps on 4 August 2026 and closed access for existing users on 31 August; owners could keep their app by using \"Create repository\". Deployed apps keep running, but those relying on llm() stopped working when GitHub Models was retired.",
+      "severity": "blocker",
+      "source_id": "s174"
+    },
+    {
+      "text": "Microsoft retired the App Builder agent in Microsoft 365 Copilot and vibe.powerapps.com on 31 December 2026; editing ended on 30 November, and after the retirement \"App Builder and Vibe apps are no longer accessible\". The notice covers source code download but not app data.",
+      "severity": "blocker",
+      "source_id": "s175"
+    },
+    {
+      "text": "Google states that \"Firebase Studio is sunsetting on March 22, 2027\", after which \"all remaining data is permanently deleted and cannot be recovered\"; migration paths lead to Antigravity, AI Studio or a downloaded zip, and agent chat history is not part of the export.",
+      "severity": "warning",
+      "source_id": "s176"
+    },
+    {
+      "text": "Anything ended editing on 11 December 2026 and hosting on 4 January; projects, databases, assets and secrets that are not exported or migrated are permanently deleted on 4 March. An export ZIP with code, databases, assets and secrets is offered.",
+      "severity": "warning",
+      "source_id": "s168"
+    },
+    {
+      "text": "Vercel's new v0 states that every prompt generates code that \"lives in your repo\", with a branch per chat, pull requests against main and deploy on merge: the exit path is the normal way of working.",
+      "severity": "info",
+      "source_id": "s177"
+    }
+  ]
+}

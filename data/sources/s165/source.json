@@ -6,6 +6,7 @@
   "url": "https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys",
   "patterns": [
     "agent-built-persistent-app",
-    "app-agent-production-data-access"
+    "app-agent-production-data-access",
+    "publish-time-security-gate"
   ]
 }

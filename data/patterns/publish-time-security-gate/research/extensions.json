@@ -1,0 +1,30 @@
+{
+  "summary": "A recipe that resolves the publish-safety force of Agent-Built Persistent App, built from the existing gate, sweep and safety-net patterns.",
+  "items": [
+    {
+      "text": "Parent pattern: Agent-Built Persistent App asks for a publish gate in front of every release once the app holds other people's data; this recipe specifies it.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
+    },
+    {
+      "text": "Quality Gate Agents: the deep pass is a gate agent with a named verdict; the fast pass stays deterministic.",
+      "ref_type": "pattern",
+      "ref_id": "quality-gate-agents"
+    },
+    {
+      "text": "Scheduled Quality Sweeps: the deeper scan runs on a schedule to catch drift and new advisories between publishes.",
+      "ref_type": "pattern",
+      "ref_id": "scheduled-quality-sweeps"
+    },
+    {
+      "text": "Executable Safety Net: the fast pass is a deterministic, non-negotiable check of the same kind as build and tests.",
+      "ref_type": "pattern",
+      "ref_id": "executable-safety-net"
+    },
+    {
+      "text": "Separate Development and Production Data: the gate and the migration review run at the same publish step.",
+      "ref_type": "pattern",
+      "ref_id": "separate-dev-prod-data"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "stance": "challenges",
+  "summary": "Viewer-pays binds every user to one provider and excludes anonymous audiences; so far it rests on a single main implementation.",
+  "points": [
+    {
+      "text": "Every user needs an account with the same provider as the host: the artifact page requires people to sign in with a Claude account. A public, anonymous audience cannot be served this way.",
+      "severity": "warning",
+      "source_id": "s173"
+    },
+    {
+      "text": "The evidence base is one main implementation; the recipe stays at assess until a second host offers per-viewer billing for generated apps.",
+      "severity": "note"
+    },
+    {
+      "text": "Viewer-pays moves cost but not abuse: a user can still exhaust their own quota through a badly built app, and the builder gets no signal of it.",
+      "severity": "note"
+    }
+  ]
+}

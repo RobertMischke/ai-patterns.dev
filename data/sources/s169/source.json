@@ -1,0 +1,10 @@
+{
+  "id": "s169",
+  "title": "CVE-2025-48757 Detail",
+  "author": "NIST National Vulnerability Database",
+  "kind": "doc",
+  "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-48757",
+  "patterns": [
+    "publish-time-security-gate"
+  ]
+}

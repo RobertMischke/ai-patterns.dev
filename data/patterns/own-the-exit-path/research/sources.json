@@ -1,0 +1,30 @@
+{
+  "summary": "Three vendor notices of retirement, one press report of a fourth and one vendor announcement of repository-first building; every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "GitHub Changelog — Upcoming deprecation of GitHub Spark on github.com (4 August 2026).",
+      "ref_type": "source",
+      "ref_id": "s174"
+    },
+    {
+      "text": "Microsoft 365 Message Center — MC1505609: retirement of App Builder agent and vibe.powerapps.com.",
+      "ref_type": "source",
+      "ref_id": "s175"
+    },
+    {
+      "text": "Google (Firebase Docs) — Migrate your Firebase Studio project: sunset on 22 March 2027.",
+      "ref_type": "source",
+      "ref_id": "s176"
+    },
+    {
+      "text": "Marcus Mendes (9to5Mac) — Vibe coding platform Anything is shutting down (7 December 2026).",
+      "ref_type": "source",
+      "ref_id": "s168"
+    },
+    {
+      "text": "Zeb Hermann (Vercel) — Introducing the new v0 (3 February 2026): code lives in your repository.",
+      "ref_type": "source",
+      "ref_id": "s177"
+    }
+  ]
+}
