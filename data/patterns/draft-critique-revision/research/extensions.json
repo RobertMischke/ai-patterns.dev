@@ -1,0 +1,25 @@
+{
+  "summary": "Use model diversity to broaden feedback, executable evidence to arbitrate findings and a single rewrite to bound the request.",
+  "items": [
+    {
+      "text": "Choose Escalation Cascade when one judge can cheaply accept the draft or hand off completion to a stronger model. Here the original drafter revises from combined feedback.",
+      "ref_type": "pattern",
+      "ref_id": "escalation-cascade"
+    },
+    {
+      "text": "Companion Model assigns capability to planning, execution or verification roles. Draft, Critique, Revise specifies a shared draft, independent reviewers and one revision by the original author.",
+      "ref_type": "pattern",
+      "ref_id": "companion-model"
+    },
+    {
+      "text": "Council records an accountable fix, reasoned acceptance or escalation for each named finding after delivery. Draft, Critique, Revise makes one bounded revision inside the request before the user sees the result.",
+      "ref_type": "pattern",
+      "ref_id": "council"
+    },
+    {
+      "text": "Quality Gate Agents make structured pass, fail or advisory decisions at fixed pipeline stages. Use their executable evidence to check a revision when available.",
+      "ref_type": "pattern",
+      "ref_id": "quality-gate-agents"
+    }
+  ]
+}

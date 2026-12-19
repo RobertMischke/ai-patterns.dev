@@ -1,0 +1,15 @@
+{
+  "summary": "Fusion provides a product example. An implementation needs isolated review calls, an aggregation step and a one-revision budget.",
+  "items": [
+    {
+      "text": "Copilot Fusion presents one final response and shows progress and model names during execution. Its docs describe parallel critics and aggregate feedback. The HydraFusion preview blog specifies a tool-less critic from another model family and one revision.",
+      "ref_type": "tool",
+      "ref_id": "copilot"
+    },
+    {
+      "text": "LangGraph’s orchestrator-worker workflow shows how to parallelize independent calls and collect their outputs for a synthesis step. Assign all critics the same draft, restrict their tool access and route the synthesized findings to the original drafter once.",
+      "ref_type": "external",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents"
+    }
+  ]
+}

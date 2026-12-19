@@ -1,10 +1,36 @@
 {
   "stance": "challenges",
-  "summary": "The added attempt can increase latency and cost for tasks that usually need the larger model.",
+  "summary": "Escalation can spend more time and money than sending a hard task directly to a strong model. The reported savings depend on benchmark revision, workflow configuration, model pool and pricing.",
   "points": [
     {
-      "text": "Do not cascade latency-sensitive or high-complexity tasks without evidence that the small model succeeds often enough.",
-      "severity": "warning"
+      "text": "The effort setting is the user’s control over workflow selection. Progress and the model list reveal which models ran, while the routing rationale and acceptance criteria remain opaque.",
+      "severity": "warning",
+      "source_id": "s91"
+    },
+    {
+      "text": "Billing adds every invoked model leg at its standard rate. High and Max can consume more credits than Standard, and a rejected draft still costs money.",
+      "severity": "warning",
+      "source_id": "s91"
+    },
+    {
+      "text": "GitHub describes pattern selection as lightweight. Drafting, judging and escalation still add serial model calls. Compare tail latency and total cost against a direct strong-model baseline.",
+      "severity": "warning",
+      "source_id": "s91"
+    },
+    {
+      "text": "GitHub recommended first-turn, single-prompt coding for the research preview and named stronger performance in longer multi-turn sessions as future work.",
+      "severity": "note",
+      "source_id": "s92"
+    },
+    {
+      "text": "The production model pool is unpublished as a fixed roster and changes over time. That makes reproducing outcomes with the same model and workflow configuration difficult.",
+      "severity": "warning",
+      "source_id": "s91"
+    },
+    {
+      "text": "Final-only display leaves workspace state visible to later steps. A discarded draft’s edits persist unless the caller deliberately isolates or restores them, or hands them over for repair.",
+      "severity": "warning",
+      "source_id": "s91"
     }
   ]
 }

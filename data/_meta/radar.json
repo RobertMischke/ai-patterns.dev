@@ -93,6 +93,7 @@
     "memory-management": "assess",
     "sidecar-metadata": "trial",
     "file-size-as-diagnostic": "assess",
-    "capability-conditioned-agent-strategy": "assess"
+    "capability-conditioned-agent-strategy": "assess",
+    "draft-critique-revision": "assess"
   }
 }

@@ -25,6 +25,11 @@
       "text": "See Agent as a Process Actor for the related use case or counterpoint: Let agents own bounded process steps, never ambiguous process state.",
       "ref_type": "pattern",
       "ref_id": "process-actor"
+    },
+    {
+      "text": "Draft, Critique, Revise makes one bounded revision before delivery. Council gives every named finding an accountable disposition after delivery.",
+      "ref_type": "pattern",
+      "ref_id": "draft-critique-revision"
     }
   ]
 }

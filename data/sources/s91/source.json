@@ -1,0 +1,13 @@
+{
+  "id": "s91",
+  "title": "Copilot Fusion",
+  "author": "GitHub Docs",
+  "kind": "doc",
+  "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
+  "patterns": [
+    "escalation-cascade",
+    "draft-critique-revision",
+    "companion-model",
+    "model-task-capability"
+  ]
+}

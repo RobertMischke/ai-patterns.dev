@@ -8,6 +8,8 @@
   "oss_url": null,
   "patterns": [
     "spec-driven",
-    "structure-context"
+    "structure-context",
+    "escalation-cascade",
+    "draft-critique-revision"
   ]
 }

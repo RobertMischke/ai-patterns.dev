@@ -1,0 +1,26 @@
+{
+  "stance": "challenges",
+  "summary": "A revision can remove working behavior, and parallel reviewers can repeat the same mistake. Measure the revised artifact against the original draft.",
+  "points": [
+    {
+      "text": "Huang et al. found that reasoning can degrade under intrinsic self-correction. A critic from another model family supplies external feedback to the drafter, while executable tests supply an independent check on the artifact.",
+      "severity": "warning",
+      "source_id": "s98"
+    },
+    {
+      "text": "LLM judges can favor verbosity, output position or their own model family. Provide explicit criteria and require evidence for consequential findings. Several critics can still share biases.",
+      "severity": "warning",
+      "source_id": "s97"
+    },
+    {
+      "text": "Parallel review still adds model calls and a revision to the request. Bound the total cost and deadline, and define what can be returned if a critic times out or validation fails.",
+      "severity": "warning",
+      "source_id": "s91"
+    },
+    {
+      "text": "Read-only critics leave the review artifact intact, while the drafting leg can still leave workspace edits. GitHub’s preview describes withholding patches on cancellation or failed validation. The Fusion docs warn that discarding a draft does not undo edits already made.",
+      "severity": "warning",
+      "source_id": "s91"
+    }
+  ]
+}

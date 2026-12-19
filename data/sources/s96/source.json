@@ -1,0 +1,10 @@
+{
+  "id": "s96",
+  "title": "Mixture-of-Agents Enhances Large Language Model Capabilities",
+  "author": "Junlin Wang et al.",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2406.04692",
+  "patterns": [
+    "draft-critique-revision"
+  ]
+}

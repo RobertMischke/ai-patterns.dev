@@ -5,6 +5,11 @@
       "text": "Planning-Driven Programming studies a workflow that separates planning from implementation.",
       "ref_type": "source",
       "ref_id": "s16"
+    },
+    {
+      "text": "Copilot Fusion Cascade illustrates the inverse split in production: an efficient model drafts, a separate judge verifies whether the draft can be accepted, and a stronger model takes over on escalation. GitHub leaves the judge’s relative capability and the stronger model’s repair versus restart behavior unspecified.",
+      "ref_type": "source",
+      "ref_id": "s91"
     }
   ]
 }

@@ -21,6 +21,11 @@
       "text": "ContextBench evaluated four frontier models and five coding agents on gold-context issue tasks; agent setup and context selection matter alongside the base model.",
       "severity": "note",
       "source_id": "s85"
+    },
+    {
+      "text": "HydraFusion’s quality–cost tradeoff changes by benchmark. Compare candidate workflows against the same model baseline in the local harness and task mix. The vendor tuned across the reported sets, and the aggregate comparison cannot identify a universal model-tier policy.",
+      "severity": "note",
+      "source_id": "s92"
     }
   ]
 }

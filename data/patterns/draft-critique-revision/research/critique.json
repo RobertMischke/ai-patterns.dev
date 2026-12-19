@@ -1,0 +1,24 @@
+{
+  "stance": "mixed",
+  "summary": "Fusion shows how to fit review inside one request. The related literature tests parts of the mechanism, and GitHub’s offline selector comparison combines multiple execution patterns.",
+  "points": [
+    {
+      "text": "Treat the preview’s one isolated cross-family critic and the docs’ several parallel critics as separately reported designs. The docs leave critic families, tool permissions and the exact revision limit unspecified.",
+      "severity": "note",
+      "source_id": "s91"
+    },
+    {
+      "text": "Use one immutable draft and collect findings independently before combining them. Give the drafter actionable findings with evidence and preserve disagreements that affect the revision.",
+      "severity": "note",
+      "source_id": "s92"
+    },
+    {
+      "text": "Self-Refine motivates revising after feedback. Multiagent Debate and Mixture-of-Agents motivate independent perspectives and aggregation, with different interaction patterns from this workflow.",
+      "severity": "note"
+    },
+    {
+      "text": "Compare the draft and revision against the same executable checks or a blinded rubric. Track verified defects caught, regressions introduced, latency and total cost against a single-draft baseline.",
+      "severity": "note"
+    }
+  ]
+}
