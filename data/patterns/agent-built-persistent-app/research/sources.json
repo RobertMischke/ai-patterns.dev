@@ -1,0 +1,50 @@
+{
+  "summary": "One usage study, one essay, two vendor documents, four security reports and one shutdown report; every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "Hitzig, Massenkoff, Lyubich, Zhang, Heller and McCrory (Anthropic) — Agentic coding and persistent returns to expertise (16 June 2026): success across occupations and the growing share of operating software.",
+      "ref_type": "source",
+      "ref_id": "s157"
+    },
+    {
+      "text": "Robin Sloan — An app can be a home-cooked meal: the app for four users as the lower end.",
+      "ref_type": "source",
+      "ref_id": "s158"
+    },
+    {
+      "text": "Replit Docs — Development and production databases: agent restricted to development, migration approved at publish.",
+      "ref_type": "source",
+      "ref_id": "s160"
+    },
+    {
+      "text": "OpenAI Help Center — Creating and using ChatGPT Sites: private by default, code-only version restore.",
+      "ref_type": "source",
+      "ref_id": "s161"
+    },
+    {
+      "text": "Matt Palmer — Statement on CVE-2025-48757 (29 May 2025): missing row-level security in Lovable apps.",
+      "ref_type": "source",
+      "ref_id": "s166"
+    },
+    {
+      "text": "Gal Nagli (Wiz Research) — Critical vulnerability in Base44 (29 July 2025): private apps joinable with an app identifier.",
+      "ref_type": "source",
+      "ref_id": "s164"
+    },
+    {
+      "text": "Gal Nagli (Wiz Research) — Hacking Moltbook (2 February 2026): database key in client code without row-level security.",
+      "ref_type": "source",
+      "ref_id": "s165"
+    },
+    {
+      "text": "Jeffrey Burt (Security Boulevard) — Thousands of vibe-coded apps exposing corporate and personal data (7 May 2026).",
+      "ref_type": "source",
+      "ref_id": "s167"
+    },
+    {
+      "text": "Marcus Mendes (9to5Mac) — Vibe coding platform Anything is shutting down (7 December 2026).",
+      "ref_type": "source",
+      "ref_id": "s168"
+    }
+  ]
+}

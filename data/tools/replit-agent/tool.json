@@ -8,6 +8,9 @@
   "oss_url": null,
   "patterns": [
     "sandbox",
-    "yolo-rails"
+    "yolo-rails",
+    "agent-built-persistent-app",
+    "separate-dev-prod-data",
+    "app-agent-production-data-access"
   ]
 }

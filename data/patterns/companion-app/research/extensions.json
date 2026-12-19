@@ -48,6 +48,11 @@
       "text": "Generated Interfaces describes the mechanisms a companion can use to generate its views and the per-surface choice of vocabulary owner and lifetime.",
       "ref_type": "pattern",
       "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "Agent-Built Persistent App describes how an agent builds and maintains a lasting app such as a companion, with guardrails set by audience and data.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
     }
   ]
 }

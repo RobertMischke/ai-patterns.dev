@@ -1,0 +1,12 @@
+{
+  "id": "s160",
+  "title": "Development and production databases",
+  "author": "Replit",
+  "kind": "doc",
+  "url": "https://docs.replit.com/features/data-and-storage/development-and-production",
+  "patterns": [
+    "agent-built-persistent-app",
+    "separate-dev-prod-data",
+    "app-agent-production-data-access"
+  ]
+}

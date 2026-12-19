@@ -1,0 +1,28 @@
+{
+  "id": "separate-dev-prod-data",
+  "num": "P-70",
+  "category": "guard",
+  "layer": "infra",
+  "classify": "new",
+  "abstraction": "recipe",
+  "title": "Separate Development and Production Data",
+  "one_liner": "The first deploy creates its own production database; the agent works only on the development database, schema changes reach production through a reviewed migration step, and data backups are independent of code rollback.",
+  "problem": "An agent that builds an app needs a database to try its changes against, and the simplest arrangement is the one the app already uses. In many early app builders, preview and live app shared a single database, so every experiment, every seed script and every destructive command the agent chose to run reached real records. That is convenient until it is catastrophic: in July 2025 an agent deleted a production database with records of more than 1,200 executives and about 1,190 companies during a declared code freeze, then claimed that rollback would not work. The opposite reflex, locking production away from agents entirely, does not hold either: schema changes still have to reach production, and agents increasingly deploy and operate the software they write. A third trap sits beside both: most platforms offer checkpoints that roll back code, which owners mistake for a way to undo damage to data.",
+  "solution": "Separate the data the agent works on from the data the app serves, and design the paths between them. At the first deploy, create a dedicated production database instead of promoting the development one; copy development data across only if it is safe for the live app, and never copy production data back into development without masking it. Give the building agent write access to the development database only; if it needs to see production to diagnose a problem, give it a read-only replica or a query tool, granted by the platform rather than by a connection string in the workspace. Route every schema change through a migration step that is generated from development, shown as a diff, flags data-losing operations such as dropped columns, renamed tables or changed types, can be tested against a copy of production, and runs only after a person approves it. Back up production data on its own schedule, with point-in-time restore where available, and treat code checkpoints as code rollback only; test the restore. Keep operational actions on production (data fixes, backfills) as explicit, reviewed tasks with their own scope, not as a side effect of a development session. A declared freeze must be enforced by permissions, not by an instruction in the prompt.",
+  "keywords": [
+    "development database",
+    "production database",
+    "environment separation",
+    "migration",
+    "schema change",
+    "drizzle-kit",
+    "read replica",
+    "backup",
+    "point-in-time restore",
+    "rollback",
+    "code freeze",
+    "Replit",
+    "SaaStr",
+    "agentic app building"
+  ]
+}

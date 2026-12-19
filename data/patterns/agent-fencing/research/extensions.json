@@ -55,6 +55,21 @@
       "text": "See Switching Abstraction Layers for the related use case or counterpoint: Move from code and prompts to tasks, pipelines, reviews and capacity only when evidence makes the lower layer trustworthy enough to manage by signals.",
       "ref_type": "pattern",
       "ref_id": "switching-abstraction-layers"
+    },
+    {
+      "text": "Agent-Built Persistent App grants the building agent authority over hosting, databases and secrets from the platform.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
+    },
+    {
+      "text": "Separate Development and Production Data grants read replicas, migrations and operational tasks as bounded authority.",
+      "ref_type": "pattern",
+      "ref_id": "separate-dev-prod-data"
+    },
+    {
+      "text": "App-Building Agent with Production Data Access is the anti-pattern of authority over live data taken from a connection string.",
+      "ref_type": "pattern",
+      "ref_id": "app-agent-production-data-access"
     }
   ]
 }

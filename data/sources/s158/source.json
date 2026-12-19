@@ -1,0 +1,10 @@
+{
+  "id": "s158",
+  "title": "An app can be a home-cooked meal",
+  "author": "Robin Sloan",
+  "kind": "post",
+  "url": "https://robinsloan.com/notes/home-cooked-app/",
+  "patterns": [
+    "agent-built-persistent-app"
+  ]
+}

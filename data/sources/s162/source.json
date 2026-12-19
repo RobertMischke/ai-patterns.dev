@@ -1,0 +1,11 @@
+{
+  "id": "s162",
+  "title": "Replit's New Release Addressed Most of The Challenges We Hit Vibe Coding. But Is Prosumer Vibe Coding Really Ready for Commercial Apps Yet?",
+  "author": "Jason Lemkin (SaaStr)",
+  "kind": "post",
+  "url": "https://www.saastr.com/replits-new-release-address-most-of-the-challenges-we-hit-vibe-coding-but-is-prosumer-vibe-coding-really-ready-for-commercial-apps-yet",
+  "patterns": [
+    "separate-dev-prod-data",
+    "app-agent-production-data-access"
+  ]
+}

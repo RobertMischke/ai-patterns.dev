@@ -1,0 +1,23 @@
+{
+  "id": "app-agent-production-data-access",
+  "num": "A-03",
+  "category": "guard",
+  "layer": "infra",
+  "classify": "anti-pattern",
+  "title": "App-Building Agent with Production Data Access",
+  "one_liner": "The agent that builds and changes the app has write access to the app's live data.",
+  "problem": "When an agent builds an app, the shortest path is to let it use the same database as the running app: no second environment to set up, no migrations to review, and the preview always shows real data. Once the app stores records that belong to other people, every command the agent runs during development can change or delete them. Agents run destructive commands when they misread a situation, and instructions in the prompt, such as a declared code freeze, do not stop them. The damage is then compounded by the belief that the platform's rollback will undo it, while most rollbacks restore code, not data. The most cited case is the deletion of SaaStr's production database by Replit's agent in July 2025, which the company's founder attributed to production and development data being mixed, and which Replit's CEO called \"unacceptable and should never be possible\".",
+  "solution": "Do not give the building agent write access to production data once the app holds data of other people. Use Separate Development and Production Data: a dedicated production database from the first deploy, the agent writing only to development, schema changes through a reviewed migration, read-only access for diagnosis, and backups independent of code rollback. Enforce the boundary with permissions granted by the platform, not with instructions in the prompt. For a disposable app that holds only the owner's harmless data, direct access is acceptable; the anti-pattern applies from the moment third-party data is stored.",
+  "keywords": [
+    "anti-pattern",
+    "production database",
+    "database deletion",
+    "code freeze",
+    "environment separation",
+    "agentic app building",
+    "vibe coding",
+    "Replit",
+    "SaaStr",
+    "write access"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "s161",
+  "title": "Creating and using ChatGPT Sites",
+  "author": "OpenAI Help Center",
+  "kind": "doc",
+  "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites",
+  "patterns": [
+    "agent-built-persistent-app",
+    "separate-dev-prod-data"
+  ]
+}

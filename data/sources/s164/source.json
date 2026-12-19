@@ -1,0 +1,10 @@
+{
+  "id": "s164",
+  "title": "Wiz Research Uncovers Critical Vulnerability in AI Vibe Coding platform Base44 Allowing Unauthorized Access to Private Applications",
+  "author": "Gal Nagli (Wiz Research)",
+  "kind": "post",
+  "url": "https://www.wiz.io/blog/critical-vulnerability-base44",
+  "patterns": [
+    "agent-built-persistent-app"
+  ]
+}

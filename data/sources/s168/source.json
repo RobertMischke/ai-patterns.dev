@@ -1,0 +1,10 @@
+{
+  "id": "s168",
+  "title": "Vibe coding platform Anything is shutting down, hosted apps to go offline soon",
+  "author": "Marcus Mendes (9to5Mac)",
+  "kind": "post",
+  "url": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
+  "patterns": [
+    "agent-built-persistent-app"
+  ]
+}

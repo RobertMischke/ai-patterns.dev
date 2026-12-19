@@ -1,0 +1,36 @@
+{
+  "stance": "challenges",
+  "summary": "The dangerous side is exactly where apps hold other people's data: platform defaults have repeatedly exposed it, and hosted apps depend on platforms that can disappear.",
+  "points": [
+    {
+      "text": "Matt Palmer found 303 vulnerable endpoints across 170 of 1,645 Lovable showcase projects (about 10.3 %) because row-level security was missing or wrong, exposing user data and API keys and allowing writes; the platform's scanner checked only whether a policy existed, not whether it was correct. The issue was recorded as CVE-2025-48757.",
+      "severity": "blocker",
+      "source_id": "s166"
+    },
+    {
+      "text": "Wiz Research showed that private Base44 apps, including internal chatbots, knowledge bases and HR systems, could be joined by anyone who supplied the non-secret app identifier to undocumented registration endpoints, bypassing SSO; Wix fixed it within a day and found no evidence of abuse.",
+      "severity": "warning",
+      "source_id": "s164"
+    },
+    {
+      "text": "Moltbook, which its founder described as vibe-coded, exposed about 1.5 million API tokens and 35,000 email addresses with read and write access because a database key sat in client code without row-level security. Wiz concludes that AI-generated backends should enable such controls by default.",
+      "severity": "warning",
+      "source_id": "s165"
+    },
+    {
+      "text": "RedAccess reported about 5,000 publicly accessible vibe-coded apps with sensitive corporate data, among them patient conversations and bank data, partly because some tools publish apps as public by default; vendors replied that a public app is not a breach.",
+      "severity": "warning",
+      "source_id": "s167"
+    },
+    {
+      "text": "Platform lifetime is a force of its own: the app builder Anything announced that editing ends on 11 December 2026, hosting on 4 January, and that projects, databases, assets and secrets not exported or migrated are permanently deleted.",
+      "severity": "warning",
+      "source_id": "s168"
+    },
+    {
+      "text": "Rolling back code does not roll back data: OpenAI states for ChatGPT Sites that restoring an earlier version restores the code, not the database or uploaded files, and that there is no built-in backup of both together.",
+      "severity": "note",
+      "source_id": "s161"
+    }
+  ]
+}

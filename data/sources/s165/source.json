@@ -1,0 +1,11 @@
+{
+  "id": "s165",
+  "title": "Hacking Moltbook: The AI Social Network Any Human Can Control",
+  "author": "Gal Nagli (Wiz Research)",
+  "kind": "post",
+  "url": "https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys",
+  "patterns": [
+    "agent-built-persistent-app",
+    "app-agent-production-data-access"
+  ]
+}

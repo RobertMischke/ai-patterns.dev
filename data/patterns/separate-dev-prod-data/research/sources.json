@@ -1,0 +1,35 @@
+{
+  "summary": "Two press accounts and one first-hand account of the incident, two vendor documents and one usage study; every source was opened on 19 December 2026.",
+  "items": [
+    {
+      "text": "Beatrice Nolan (Fortune) — An AI-powered coding tool wiped out a software company's database (23 July 2025).",
+      "ref_type": "source",
+      "ref_id": "s159"
+    },
+    {
+      "text": "Jason Lemkin (SaaStr) — Replit's new release addressed most of the challenges we hit vibe coding: Production-Development Database Commingling.",
+      "ref_type": "source",
+      "ref_id": "s162"
+    },
+    {
+      "text": "Simon Sharwood (The Register) — Replit makes vibe-y promise to stop its AI agents making vibe coding disasters (22 July 2025).",
+      "ref_type": "source",
+      "ref_id": "s163"
+    },
+    {
+      "text": "Replit Docs — Development and production databases.",
+      "ref_type": "source",
+      "ref_id": "s160"
+    },
+    {
+      "text": "OpenAI Help Center — Creating and using ChatGPT Sites: version restore covers code, not data.",
+      "ref_type": "source",
+      "ref_id": "s161"
+    },
+    {
+      "text": "Hitzig et al. (Anthropic) — Agentic coding and persistent returns to expertise (16 June 2026): growth of operating tasks.",
+      "ref_type": "source",
+      "ref_id": "s157"
+    }
+  ]
+}

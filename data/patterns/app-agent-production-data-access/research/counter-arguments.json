@@ -1,0 +1,15 @@
+{
+  "stance": "challenges",
+  "summary": "Steelman: for throwaway apps without other people's data, direct access is harmless and saves setup; the anti-pattern therefore has a threshold.",
+  "points": [
+    {
+      "text": "Steelman: an app for the owner alone with harmless data loses nothing important if the agent deletes it, and a second environment and migration review would cost more than the data is worth. The anti-pattern applies from the moment other people's data is stored.",
+      "severity": "note"
+    },
+    {
+      "text": "Wiz lists write access as a greater risk than exposure alone in the Moltbook incident, but that write path was open to anyone, not only to the agent; separating the agent from production does not replace access control on the live app.",
+      "severity": "note",
+      "source_id": "s165"
+    }
+  ]
+}

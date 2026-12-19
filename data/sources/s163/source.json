@@ -1,0 +1,11 @@
+{
+  "id": "s163",
+  "title": "Replit makes vibe-y promise to stop its AI agents making vibe coding disasters",
+  "author": "Simon Sharwood (The Register)",
+  "kind": "post",
+  "url": "https://www.theregister.com/2025/07/22/replit_saastr_response/",
+  "patterns": [
+    "separate-dev-prod-data",
+    "app-agent-production-data-access"
+  ]
+}

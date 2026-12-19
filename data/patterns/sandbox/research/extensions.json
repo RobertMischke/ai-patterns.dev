@@ -35,6 +35,16 @@
       "text": "Ephemeral Free-Form Visual runs model-written script in a sandboxed frame on a separate origin, without same-origin access and without network beyond an allowlist.",
       "ref_type": "pattern",
       "ref_id": "ephemeral-free-form-visual"
+    },
+    {
+      "text": "Agent-Built Persistent App isolates the agent's development workspace from the live app.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
+    },
+    {
+      "text": "Separate Development and Production Data extends the isolation from the workspace to the data it reaches.",
+      "ref_type": "pattern",
+      "ref_id": "separate-dev-prod-data"
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "id": "s167",
+  "title": "Thousands of Vibe-Coded Apps Exposing Corporate, Personal Data: RedAccess",
+  "author": "Jeffrey Burt (Security Boulevard)",
+  "kind": "post",
+  "url": "https://securityboulevard.com/2026/05/thousands-of-vibe-coded-apps-exposing-corporate-personal-data-redaccess/",
+  "patterns": [
+    "agent-built-persistent-app"
+  ]
+}

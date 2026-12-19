@@ -1,0 +1,25 @@
+{
+  "summary": "Status as of December 2026: app builders and assistants converge on agent, preview, managed database, hosting and some form of export; they differ in defaults for visibility, environment separation and backups.",
+  "items": [
+    {
+      "text": "Replit Agent: builds and hosts apps, with separate development and production databases and a reviewed migration at publish.",
+      "ref_type": "tool",
+      "ref_id": "replit-agent"
+    },
+    {
+      "text": "ChatGPT Sites: assistant-hosted sites with a database per site, private by default, versions that restore code but not data.",
+      "ref_type": "external",
+      "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites"
+    },
+    {
+      "text": "Lovable: app builder on a Supabase backend whose access control depends on row-level security policies.",
+      "ref_type": "external",
+      "url": "https://mattpalmer.io/posts/statement-on-CVE-2025-48757/"
+    },
+    {
+      "text": "Base44 (Wix): app builder with built-in authentication for private apps.",
+      "ref_type": "external",
+      "url": "https://www.wiz.io/blog/critical-vulnerability-base44"
+    }
+  ]
+}

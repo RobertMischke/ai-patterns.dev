@@ -1,0 +1,24 @@
+{
+  "stance": "challenges",
+  "summary": "Separation must shape migrations and operations rather than lock production away, and the default tools cover only part of a schema.",
+  "points": [
+    {
+      "text": "Agents increasingly operate software: operating tasks grew from 14 % to 21 % of Claude Code sessions between October 2025 and April 2026. A blanket ban on production access pushes those tasks into workarounds; the recipe has to give operations a reviewed path of their own.",
+      "severity": "warning",
+      "source_id": "s157"
+    },
+    {
+      "text": "Replit's publish migration covers tables, columns, indexes, constraints and views but not domains, functions, procedures, triggers or grants; apps that rely on those need their own migration step.",
+      "severity": "note",
+      "source_id": "s160"
+    },
+    {
+      "text": "Lemkin notes that a planning-only mode does not truly enforce a code freeze; separation of data protects production rows but not against an agent changing code during a freeze.",
+      "severity": "note",
+      "source_id": "s162"
+    },
+    {
+      "text": "For a disposable app with only the owner's harmless data, two databases and migration review are overhead without benefit; the recipe applies once other people's data is stored."
+    }
+  ]
+}

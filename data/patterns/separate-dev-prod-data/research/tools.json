@@ -1,0 +1,20 @@
+{
+  "summary": "Status as of December 2026: separation is built into some app builders; elsewhere it is assembled from ordinary database tooling.",
+  "items": [
+    {
+      "text": "Replit Agent: separate development and production databases by default, read replica for the agent, approved migration at publish.",
+      "ref_type": "tool",
+      "ref_id": "replit-agent"
+    },
+    {
+      "text": "Drizzle Kit: generates and applies SQL migrations from a schema diff, the mechanism behind Replit's publish step.",
+      "ref_type": "external",
+      "url": "https://orm.drizzle.team/docs/kit-overview"
+    },
+    {
+      "text": "ChatGPT Sites: versions restore code only; migrations reviewed before publishing.",
+      "ref_type": "external",
+      "url": "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites"
+    }
+  ]
+}

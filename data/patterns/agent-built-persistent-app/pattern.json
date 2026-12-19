@@ -1,0 +1,31 @@
+{
+  "id": "agent-built-persistent-app",
+  "num": "P-69",
+  "category": "sud",
+  "layer": "operating",
+  "classify": "new",
+  "title": "Agent-Built Persistent App",
+  "one_liner": "An agent writes, deploys and maintains a lasting app, and the audience and the sensitivity of the data decide the guardrails: an assistant-hosted artifact is enough for one person or a few with harmless data; other people's data needs a repository, separate environments and a publish gate.",
+  "problem": "App builders and assistants now let anyone describe an app and receive a running one: an agent writes the code, provisions a database, previews the result and publishes it on a hosted address, and the owner keeps changing it by talking to the agent. Unlike a generated view inside a conversation, the result lasts: it is generated at build and change time, triggered by its owner, and it stores data between visits. The people building such apps are increasingly not developers, and most platforms make the first deploy feel as light as the first draft. The risks therefore sit in defaults, data and lifecycle rather than in rendering. An app for a family of four and an app that holds customers' records are built with the same buttons, yet the second needs access control, backups and a separation between the agent's workspace and live data that the first does not. Several forces pull against each other: the size of the audience; how sensitive the stored data is and whose it is; who pays for model calls the app makes at run time; how long the hosting platform will exist; and the fact that rolling back code does not roll back data. Public incidents show where it breaks: hosted apps with missing row-level security, private apps reachable by anyone who knew an identifier, apps public by default and indexed by search engines, an agent that deleted a production database during a code freeze, and platforms that shut down and take hosted apps offline.",
+  "solution": "Classify the app before it outgrows its first draft, along two axes: who will use it (only me, a few people I know, people I do not know) and what it stores (nothing, my own harmless data, other people's or sensitive data). Choose the guardrails from that position and revisit it whenever either axis moves. For one person or a small known circle with harmless data, an artifact hosted by the assistant or app builder is enough: private by default, shared with named people, no external accounts, and accepted as disposable. Once the app holds other people's data or is opened to people you do not know, move it onto the footing of real software. Keep the code in a repository you control, with the agent's changes as reviewable commits. Give the app separate development and production environments, with the agent working only on development data and schema changes reaching production through a reviewed migration. Back up the production data independently of code checkpoints. Put a publish gate in front of every release that checks access rules (row-level security, authentication on every endpoint, private by default), secrets in client code and the executable checks the agent already runs. Decide who pays for model calls the app makes for its users and cap them. And keep an exit: know how to export code, data, assets and secrets, and test it before the platform forces you to. Let the agent run unattended only inside those rails, with its authority over hosting, databases and secrets granted by the platform rather than assumed from the conversation.",
+  "keywords": [
+    "agentic app building",
+    "vibe coding",
+    "app builder",
+    "home-cooked app",
+    "persistent app",
+    "deployment",
+    "hosting",
+    "development and production",
+    "row-level security",
+    "publish gate",
+    "data sensitivity",
+    "audience",
+    "platform lifetime",
+    "export",
+    "Replit",
+    "Lovable",
+    "Base44",
+    "ChatGPT Sites"
+  ]
+}

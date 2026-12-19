@@ -60,6 +60,11 @@
       "text": "Ephemeral Free-Form Visual uses the same technique inside a conversation and lets it vanish; when such a visual must be kept or handed over, this format is its persistent form.",
       "ref_type": "pattern",
       "ref_id": "ephemeral-free-form-visual"
+    },
+    {
+      "text": "Agent-Built Persistent App is the next step when a file needs hosting, storage or several users.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
     }
   ]
 }

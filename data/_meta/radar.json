@@ -104,6 +104,9 @@
     "ephemeral-free-form-visual": "assess",
     "accessibility-gate-generated-ui": "trial",
     "route-before-you-render": "trial",
-    "generated-ui-by-default": "hold"
+    "generated-ui-by-default": "hold",
+    "agent-built-persistent-app": "trial",
+    "separate-dev-prod-data": "adopt",
+    "app-agent-production-data-access": "hold"
   }
 }

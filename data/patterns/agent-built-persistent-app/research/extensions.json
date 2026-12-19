@@ -1,0 +1,50 @@
+{
+  "summary": "A pattern for build-time generation, outside the Generated Interfaces hub; its forces are resolved by recipes on data separation (this card) and by publish gate, cost and exit recipes to follow, and it rests on the existing guard patterns.",
+  "items": [
+    {
+      "text": "Separate Development and Production Data resolves the force that code rollback is not data rollback: the agent works on development data and schema changes reach production through a reviewed migration.",
+      "ref_type": "pattern",
+      "ref_id": "separate-dev-prod-data"
+    },
+    {
+      "text": "App-Building Agent with Production Data Access is the anti-pattern this pattern must avoid once other people's data is in the app.",
+      "ref_type": "pattern",
+      "ref_id": "app-agent-production-data-access"
+    },
+    {
+      "text": "Generated Interfaces is the neighbouring hub for runtime generation; this pattern generates at build and change time, triggered by the owner, and its risks lie in defaults, data and lifecycle rather than rendering.",
+      "ref_type": "pattern",
+      "ref_id": "generated-interfaces"
+    },
+    {
+      "text": "YOLO with Rails is the condition for letting the building agent run unattended: bounded, observable, recoverable and reviewed.",
+      "ref_type": "pattern",
+      "ref_id": "yolo-rails"
+    },
+    {
+      "text": "Agent Fencing grants the building agent authority over hosting, databases and secrets from the platform rather than from the conversation.",
+      "ref_type": "pattern",
+      "ref_id": "agent-fencing"
+    },
+    {
+      "text": "Executable Safety Net supplies the checks a publish gate runs before each release.",
+      "ref_type": "pattern",
+      "ref_id": "executable-safety-net"
+    },
+    {
+      "text": "Sandbox isolates the agent's development workspace from the live environment.",
+      "ref_type": "pattern",
+      "ref_id": "sandbox"
+    },
+    {
+      "text": "Companion App is a target this pattern can build: a lasting product surface for understanding a system.",
+      "ref_type": "pattern",
+      "ref_id": "companion-app"
+    },
+    {
+      "text": "Single-File HTML as Exchange Format is the lighter neighbour without hosting or storage: when an app needs neither, a file is enough.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "stance": "supports",
+  "summary": "Usage data shows that non-developers already build and operate software with agents, a long-standing essay marks the harmless lower end, and every major platform has converged on agent, preview, managed database, hosting and export. The guardrails vary with audience and data, which is the thesis of this entry. Ring trial.",
+  "points": [
+    {
+      "text": "Anthropic's study of Claude Code sessions finds that every major occupation succeeds at coding tasks at nearly the same rate as software engineers on average: verified success is 34 % in software occupations and 29 % in others, and each of the ten largest occupations lands within seven points of software engineers. Building with an agent is no longer limited to developers.",
+      "severity": "info",
+      "source_id": "s157"
+    },
+    {
+      "text": "The same study reports that operating software (deploying, configuring, running pipelines, monitoring) grew from 14 % of sessions in October 2025 to 21 % in April 2026. Agents do not stop at writing code; they increasingly run what they build.",
+      "severity": "info",
+      "source_id": "s157"
+    },
+    {
+      "text": "Robin Sloan describes an app built for his family with \"four daily active users\" that \"no one else will ever use\" and that \"won't change unless we want it to change\": the home-cooked app is the legitimate lower end, where a light hosted artifact is the right footing.",
+      "severity": "info",
+      "source_id": "s158"
+    },
+    {
+      "text": "Replit gives every published app a separate production database, lets the agent change only the development database and applies schema changes at publish only after the owner approves the migration: a platform encoding the step from draft to real software.",
+      "severity": "info",
+      "source_id": "s160"
+    },
+    {
+      "text": "ChatGPT Sites are private by default, with explicit publishing to selected people, a workspace or the public, and stored data in a database per site: an assistant-hosted footing for small audiences that still forces the audience decision.",
+      "severity": "info",
+      "source_id": "s161"
+    }
+  ]
+}

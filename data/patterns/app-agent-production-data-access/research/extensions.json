@@ -1,0 +1,25 @@
+{
+  "summary": "The remedy is the recipe for separate data; the pattern explains when the threshold is crossed.",
+  "items": [
+    {
+      "text": "Separate Development and Production Data is the remedy: dedicated production data, reviewed migrations and backups independent of code rollback.",
+      "ref_type": "pattern",
+      "ref_id": "separate-dev-prod-data"
+    },
+    {
+      "text": "Agent-Built Persistent App sets the threshold: the anti-pattern applies once the app holds other people's data.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
+    },
+    {
+      "text": "Agent Fencing: authority over live data is granted by the platform, not assumed from a connection string in the workspace.",
+      "ref_type": "pattern",
+      "ref_id": "agent-fencing"
+    },
+    {
+      "text": "Classified under the Anti-pattern concept so this failure mode stays discoverable as advice to avoid.",
+      "ref_type": "concept",
+      "ref_id": "anti-pattern"
+    }
+  ]
+}

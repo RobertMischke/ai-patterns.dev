@@ -40,6 +40,11 @@
       "text": "Accessibility Gate for Generated UI applies the safety net to generated interfaces: axe scans, lint and role-based checks as postconditions before display or publication.",
       "ref_type": "pattern",
       "ref_id": "accessibility-gate-generated-ui"
+    },
+    {
+      "text": "Agent-Built Persistent App runs these checks in the publish gate before each release.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
     }
   ]
 }

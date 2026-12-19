@@ -1,0 +1,11 @@
+{
+  "id": "s157",
+  "title": "Agentic coding and persistent returns to expertise",
+  "author": "Zoe Hitzig, Maxim Massenkoff, Eva Lyubich, Shaoyi Zhang, Ryan Heller and Peter McCrory (Anthropic)",
+  "kind": "paper",
+  "url": "https://www.anthropic.com/research/claude-code-expertise",
+  "patterns": [
+    "agent-built-persistent-app",
+    "separate-dev-prod-data"
+  ]
+}

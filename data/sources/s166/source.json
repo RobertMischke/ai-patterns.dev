@@ -1,0 +1,10 @@
+{
+  "id": "s166",
+  "title": "Statement on CVE-2025-48757",
+  "author": "Matt Palmer",
+  "kind": "post",
+  "url": "https://mattpalmer.io/posts/statement-on-CVE-2025-48757/",
+  "patterns": [
+    "agent-built-persistent-app"
+  ]
+}

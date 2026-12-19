@@ -1,0 +1,30 @@
+{
+  "summary": "A recipe that resolves the data-rollback force of Agent-Built Persistent App and replaces anti-pattern A-03; it builds on the existing guard patterns.",
+  "items": [
+    {
+      "text": "Parent pattern: Agent-Built Persistent App names code rollback without data rollback as a force; this recipe resolves it.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
+    },
+    {
+      "text": "App-Building Agent with Production Data Access is the anti-pattern this recipe replaces.",
+      "ref_type": "pattern",
+      "ref_id": "app-agent-production-data-access"
+    },
+    {
+      "text": "Agent Fencing grants the read replica, the migration and operational tasks as bounded authority from the platform.",
+      "ref_type": "pattern",
+      "ref_id": "agent-fencing"
+    },
+    {
+      "text": "YOLO with Rails: unattended development sessions are acceptable only when the data they can reach is recoverable.",
+      "ref_type": "pattern",
+      "ref_id": "yolo-rails"
+    },
+    {
+      "text": "Sandbox isolates the development workspace; this recipe extends the isolation to the data it reaches.",
+      "ref_type": "pattern",
+      "ref_id": "sandbox"
+    }
+  ]
+}

@@ -80,6 +80,11 @@
       "text": "Generated UI by Default for Every Answer (A-02) is the anti-pattern of skipping that routing decision.",
       "ref_type": "pattern",
       "ref_id": "generated-ui-by-default"
+    },
+    {
+      "text": "Agent-Built Persistent App is the build-time counterpart outside this hub: an agent writes and maintains a lasting app, triggered by its owner.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
     }
   ]
 }

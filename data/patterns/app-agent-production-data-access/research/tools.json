@@ -1,0 +1,10 @@
+{
+  "summary": "Status as of December 2026: Replit blocks the anti-pattern by default; elsewhere it depends on how the database credentials are handed to the agent.",
+  "items": [
+    {
+      "text": "Replit Agent: agent cannot modify the production database; production read through a replica.",
+      "ref_type": "tool",
+      "ref_id": "replit-agent"
+    }
+  ]
+}

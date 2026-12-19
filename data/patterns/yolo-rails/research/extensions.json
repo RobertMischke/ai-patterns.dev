@@ -20,6 +20,16 @@
       "text": "End unattended execution with an artifact-first review hand-off rather than continuous observation of the agent's working phase.",
       "ref_type": "pattern",
       "ref_id": "fire-track-review"
+    },
+    {
+      "text": "Agent-Built Persistent App lets the building agent run unattended only inside these rails.",
+      "ref_type": "pattern",
+      "ref_id": "agent-built-persistent-app"
+    },
+    {
+      "text": "Separate Development and Production Data keeps the data an unattended development session can reach recoverable.",
+      "ref_type": "pattern",
+      "ref_id": "separate-dev-prod-data"
     }
   ]
 }

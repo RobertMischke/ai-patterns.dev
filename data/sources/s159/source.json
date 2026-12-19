@@ -1,0 +1,11 @@
+{
+  "id": "s159",
+  "title": "An AI-powered coding tool wiped out a software company's database, then apologized for a 'catastrophic failure on my part'",
+  "author": "Beatrice Nolan (Fortune)",
+  "kind": "post",
+  "url": "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/",
+  "patterns": [
+    "separate-dev-prod-data",
+    "app-agent-production-data-access"
+  ]
+}

@@ -4,6 +4,7 @@
   "short": "A recurring solution that looks reasonable but consistently produces worse outcomes.",
   "patterns": [
     "no-pro-framing",
-    "generated-ui-by-default"
+    "generated-ui-by-default",
+    "app-agent-production-data-access"
   ]
 }
