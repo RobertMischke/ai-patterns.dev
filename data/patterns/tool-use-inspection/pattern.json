@@ -1,0 +1,25 @@
+{
+  "id": "tool-use-inspection",
+  "num": "P-61",
+  "category": "guard",
+  "layer": "operating",
+  "classify": "new",
+  "title": "Tool Use Inspection",
+  "one_liner": "Read the agents' recorded session histories for tool calls that failed, repeated or wasted tokens and time while the run still succeeded, and turn each recurring finding into a fix in instructions, tools or settings.",
+  "problem": "Agent harnesses are good at absorbing their own mistakes. A command fails, the agent varies it and tries again; a build times out, the agent starts it again; a status check says 'still running', the agent asks again a minute later. The run ends green, the board shows a finished card, and the only trace of the detour is inside a transcript nobody reads. Successful runs therefore hide waste by construction: the final answer reports the outcome, not the path, and the token total of a run says how much was spent but not on what. The established controls look elsewhere. A token budget caps spending but cannot tell useful tokens from rework; a run trace and evidence envelope are assembled for the reviewer of one change, who asks whether the result is right, not whether the path was economical; scheduled sweeps check the product, not the agent's behaviour; an analysis report asks whether the project is on track. Meanwhile the same mistake repeats across hundreds of runs because its cause sits upstream of every run: an example in the instructions that agents copy, a tool whose flag behaves differently on one platform, a harness setting that makes parallel reviewers miss a shared cache. Each occurrence is cheap; the class is expensive. The forces pull against each other. Reading transcripts is the only way to see the path, but it costs tokens and attention itself and cannot cover everything. Transcripts are the richest record of what the agent did and for the same reason carry secrets and personal data. Counting tool calls is easy to automate and easy to turn into a target that agents and teams optimise against. Harnesses change with every release, so a finding about one version can be obsolete a month later. And many traces are not retained at all: session homes are pruned, hosted agents expose only a summary, and 'as far as you have access' is a real limit.",
+  "solution": "Make inspection of recorded tool use a recurring practice with a fixed output, not a curiosity. First secure the material: decide which traces are retained long enough to be read — session transcripts, CLI output logs, review settlements, per-card token ledgers, timelines — and keep them in a durable task folder rather than in session homes that the harness prunes. Then read for named waste classes rather than for general impressions: failed calls retried with a variation; the same read or search repeated; polling of status or logs in a loop; timeouts followed by full reruns; oversized outputs read into the context; the wrong tool, flag or path syntax for the platform; and rework rounds in which a whole coding or review run is repeated. Sample instead of reading everything: start from the runs with the highest token or wall-time share, the runs with the most failed or repeated calls, and a few random runs, and parse logs with scripts so the model reads only the excerpts that matter. Where the harness can count a class cheaply — status calls per run, delayed or repeated polls, timeouts per command, uncached input tokens per review — record that counter per run, so the next inspection starts from numbers instead of from transcripts. Every recurring finding becomes one of four outputs, each with an owner: a changed instruction or skill (remove the example that agents copy, add a waiting rule), a tool or interface fix (a guard, a better default, a bounded output, a platform-safe path handling), a harness or permission setting (timeouts, cache sharing, retention), or a product card when the fix belongs to someone else's tool. Measure the same class on the next runs to confirm the fix, and drop the finding when the harness release that caused it is gone. Keep the inspection itself bounded: redact secrets before excerpts leave the trace store, report classes and counts rather than ranking agents or people by call counts, and accept waste that is cheaper to ignore than to fix.",
+  "keywords": [
+    "tool use",
+    "session transcript",
+    "trajectory analysis",
+    "token economy",
+    "harness-compensated failure",
+    "retry",
+    "polling",
+    "timeout",
+    "rework",
+    "prompt cache",
+    "retrospective diagnosis",
+    "observability"
+  ]
+}

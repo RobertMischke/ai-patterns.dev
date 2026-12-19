@@ -1,0 +1,10 @@
+{
+  "id": "s115",
+  "title": "Semantic conventions for GenAI execute tool spans",
+  "author": "OpenTelemetry",
+  "kind": "doc",
+  "url": "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/execute-tool.md",
+  "patterns": [
+    "tool-use-inspection"
+  ]
+}

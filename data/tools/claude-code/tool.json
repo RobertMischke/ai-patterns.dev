@@ -12,6 +12,7 @@
     "verbose-intent",
     "context-compaction",
     "workflow-sized-tasks",
-    "single-file-html-exchange"
+    "single-file-html-exchange",
+    "tool-use-inspection"
   ]
 }

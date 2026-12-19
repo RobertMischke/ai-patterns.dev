@@ -1,0 +1,10 @@
+{
+  "id": "s116",
+  "title": "The Danger of Overthinking: Examining the Reasoning-Action Dilemma in Agentic Tasks",
+  "author": "Alejandro Cuadron et al.",
+  "kind": "paper",
+  "url": "https://arxiv.org/abs/2502.08235",
+  "patterns": [
+    "tool-use-inspection"
+  ]
+}

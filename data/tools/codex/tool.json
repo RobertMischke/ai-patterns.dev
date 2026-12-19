@@ -10,6 +10,7 @@
     "sandbox",
     "yolo-rails",
     "plan-mode",
-    "workflow-sized-tasks"
+    "workflow-sized-tasks",
+    "tool-use-inspection"
   ]
 }

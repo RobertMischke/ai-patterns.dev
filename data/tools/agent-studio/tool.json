@@ -13,6 +13,7 @@
     "sidecar-metadata",
     "fire-track-review",
     "skip-the-pull-request",
-    "memory-management"
+    "memory-management",
+    "tool-use-inspection"
   ]
 }

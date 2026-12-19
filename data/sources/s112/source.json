@@ -1,0 +1,10 @@
+{
+  "id": "s112",
+  "title": "Claude Code monitoring (OpenTelemetry)",
+  "author": "Anthropic",
+  "kind": "doc",
+  "url": "https://code.claude.com/docs/en/monitoring-usage",
+  "patterns": [
+    "tool-use-inspection"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "s108",
+  "title": "Writing effective tools for agents — with agents",
+  "author": "Anthropic Engineering",
+  "kind": "post",
+  "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+  "patterns": [
+    "tool-use-inspection"
+  ]
+}

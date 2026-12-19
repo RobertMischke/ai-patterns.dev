@@ -1,0 +1,30 @@
+{
+  "summary": "The material exists in most harnesses: local transcripts, tool-call telemetry and trace stores. None of the tools below decides which waste class matters, owns the fix or checks that the next runs improved; that loop is the pattern.",
+  "items": [
+    {
+      "text": "Claude Code writes every message, tool call and result to a JSONL transcript per project, emits OpenTelemetry tool_result and tool_decision events, and its /insights command reports friction points across recent sessions as an HTML page. Transcripts age out after 30 days by default.",
+      "ref_type": "tool",
+      "ref_id": "claude-code"
+    },
+    {
+      "text": "OpenAI Codex CLI keeps local session transcripts under CODEX_HOME with a JSONL history file and can export tool_decision and tool_result events with duration and success over OpenTelemetry.",
+      "ref_type": "tool",
+      "ref_id": "codex"
+    },
+    {
+      "text": "Agent Studio keeps a task folder per card with the CLI output log, review settlement files, timelines and per-card token ledgers, and records a per-run status-command summary (calls, delayed calls, repeated status calls) as a polling counter.",
+      "ref_type": "tool",
+      "ref_id": "agent-studio"
+    },
+    {
+      "text": "Langfuse records each trace with LLM calls, tool executions and other steps as nested observations, with token usage and latency, so failed and repeated tool calls can be filtered across runs.",
+      "ref_type": "external",
+      "url": "https://langfuse.com/docs/observability/overview"
+    },
+    {
+      "text": "Arize Phoenix traces model calls and tool calls over OpenTelemetry and accepts OTLP from any framework, which suits harnesses that already emit GenAI spans.",
+      "ref_type": "external",
+      "url": "https://arize.com/docs/phoenix/tracing/llm-traces"
+    }
+  ]
+}

@@ -35,6 +35,11 @@
       "text": "Test the tool contract with the target model and task; Capability-Conditioned Agent Strategy records when a structured workspace interface helps or hurts relative to an alternative.",
       "ref_type": "pattern",
       "ref_id": "capability-conditioned-agent-strategy"
+    },
+    {
+      "text": "Tool Use Inspection finds recurring failed calls, wrong flags and oversized outputs in recorded traces; this tool contract is where those findings are fixed.",
+      "ref_type": "pattern",
+      "ref_id": "tool-use-inspection"
     }
   ]
 }

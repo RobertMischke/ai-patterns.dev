@@ -15,6 +15,11 @@
       "text": "Apply Capability-Conditioned Agent Strategy when evaluating the same change with different model–harness pairs.",
       "ref_type": "pattern",
       "ref_id": "capability-conditioned-agent-strategy"
+    },
+    {
+      "text": "Tool Use Inspection treats tool-call counts the same way: a diagnostic that says where to read, not a limit to enforce.",
+      "ref_type": "pattern",
+      "ref_id": "tool-use-inspection"
     }
   ]
 }

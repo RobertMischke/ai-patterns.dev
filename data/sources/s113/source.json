@@ -1,0 +1,10 @@
+{
+  "id": "s113",
+  "title": "Manage costs effectively",
+  "author": "Anthropic",
+  "kind": "doc",
+  "url": "https://code.claude.com/docs/en/costs",
+  "patterns": [
+    "tool-use-inspection"
+  ]
+}

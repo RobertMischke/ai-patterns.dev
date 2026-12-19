@@ -1,0 +1,45 @@
+{
+  "summary": "Tool use inspection is the retrospective half of the catalogue's cost and evidence patterns: budgets cap spending, traces record runs and sweeps check the product, and inspection reads the recorded runs for waste that a successful outcome hides, then feeds fixes into instructions, tool contracts and settings.",
+  "items": [
+    {
+      "text": "Token Budget caps spending at the gateway; inspection explains which share of a run's tokens was rework, polling or cache writes, so a budget can be lowered by fixing causes instead of raised to fit them.",
+      "ref_type": "pattern",
+      "ref_id": "token-budget"
+    },
+    {
+      "text": "Run traces and evidence envelopes are the retained material inspection reads; the envelope serves the reviewer of one change, inspection reads many traces for recurring waste.",
+      "ref_type": "pattern",
+      "ref_id": "run-trace-evidence-envelope-replay"
+    },
+    {
+      "text": "Run the inspection on a cadence like other scheduled sweeps, sampling the runs since the last sweep and reporting findings in the same evidence shape.",
+      "ref_type": "pattern",
+      "ref_id": "scheduled-quality-sweeps"
+    },
+    {
+      "text": "An analysis report asks whether the project is on track; an inspection finding — rework share, timeouts, cache misses — is one of its inputs on how the agents are working.",
+      "ref_type": "pattern",
+      "ref_id": "analysis-report"
+    },
+    {
+      "text": "Recurring failed calls, wrong flags and oversized outputs are defects in the tool contract; inspection finds them in the traces, the agent–computer interface is where they are fixed.",
+      "ref_type": "pattern",
+      "ref_id": "agent-computer-interface"
+    },
+    {
+      "text": "When a finding is fixed in an instruction, keep the prompt text versioned so the next inspection can compare runs before and after the change.",
+      "ref_type": "pattern",
+      "ref_id": "versioned-prompt-text"
+    },
+    {
+      "text": "Like file size, a tool-call count is a diagnostic that tells you where to look, not a limit to enforce; reading the cause is the work.",
+      "ref_type": "pattern",
+      "ref_id": "file-size-as-diagnostic"
+    },
+    {
+      "text": "Deliver an inspection study as one self-contained HTML report with figures and numbered findings, so the owner can answer which fixes to make by copy and paste.",
+      "ref_type": "pattern",
+      "ref_id": "single-file-html-exchange"
+    }
+  ]
+}

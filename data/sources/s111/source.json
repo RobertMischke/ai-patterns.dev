@@ -1,0 +1,10 @@
+{
+  "id": "s111",
+  "title": "Explore the .claude directory: application data",
+  "author": "Anthropic",
+  "kind": "doc",
+  "url": "https://code.claude.com/docs/en/claude-directory",
+  "patterns": [
+    "tool-use-inspection"
+  ]
+}

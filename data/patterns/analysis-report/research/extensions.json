@@ -25,6 +25,11 @@
       "text": "Deliver a report as one self-contained HTML file when it needs figures and a structured answer; publish it by link while the file stays the source.",
       "ref_type": "pattern",
       "ref_id": "single-file-html-exchange"
+    },
+    {
+      "text": "Feed Tool Use Inspection findings — rework share, timeouts, cache misses — into the report as evidence on how the agents are working, not only on what they delivered.",
+      "ref_type": "pattern",
+      "ref_id": "tool-use-inspection"
     }
   ]
 }

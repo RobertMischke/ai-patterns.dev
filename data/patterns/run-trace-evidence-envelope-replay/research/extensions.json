@@ -40,6 +40,11 @@
       "text": "Trust Layer aggregates evidence envelopes across runs; this pattern defines the underlying lineage and replay contract.",
       "ref_type": "pattern",
       "ref_id": "trust-layer"
+    },
+    {
+      "text": "Tool Use Inspection reads retained run traces across many runs for recurring waste that a successful outcome hides, and turns each finding into an instruction, tool or setting fix.",
+      "ref_type": "pattern",
+      "ref_id": "tool-use-inspection"
     }
   ]
 }

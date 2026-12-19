@@ -1,0 +1,36 @@
+{
+  "stance": "challenges",
+  "summary": "The strongest objections are that the harness already absorbs the waste, that budgets and dashboards are enough, and that reading transcripts is too expensive, too sensitive and too short-lived to be worth it. Each holds in some settings; none removes the class of waste that is invisible in a successful run.",
+  "points": [
+    {
+      "text": "'The harness recovers, so the failure does not matter.' It matters when the recovery repeats at volume: a copied shell timeout killed 654 of 1,522 builds in one week of the author's runs, and the board showed only finished cards. Recovery hides the cost; it does not remove it.",
+      "severity": "warning"
+    },
+    {
+      "text": "'A token budget already controls cost.' A budget says how much was spent, not on what. Rework rounds, cache writes from parallel reviewers and repeated reads all fit inside a budget until it is raised; only the trace shows which share was waste.",
+      "severity": "note"
+    },
+    {
+      "text": "'Reading transcripts costs more than it saves.' True for reading everything. Sampling by token share and by counts of failed or repeated calls, and parsing logs with scripts, keeps the model's reading to excerpts. When even that is too expensive for a small deployment, the counters alone are a reasonable first step.",
+      "severity": "note",
+      "source_id": "s113"
+    },
+    {
+      "text": "'Transcripts are too sensitive to read.' They are sensitive, and some organisations will rightly not retain them. The pattern then shrinks to the telemetry that carries no content — tool name, success, duration, error type — which still shows failure and retry classes.",
+      "severity": "warning",
+      "source_id": "s112"
+    },
+    {
+      "text": "'Hosted agents expose no transcripts.' Then the inspection is limited to what the host reports and to the outputs it delivers, and the fix for a recurring tool failure becomes a request to the vendor. The pattern does not apply where there is nothing to read.",
+      "severity": "note"
+    },
+    {
+      "text": "'Findings will be obsolete after the next release.' Many will. The fixes that lasted in the author's practice were upstream of the harness — an example removed from the instructions, a product change to a CLI — rather than workarounds for one harness version.",
+      "severity": "note"
+    },
+    {
+      "text": "'Counting tool calls will make agents game the count.' It will if the count is a target. Counters choose where to look and confirm a fix for a named class; they are not a performance score.",
+      "severity": "warning"
+    }
+  ]
+}

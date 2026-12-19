@@ -95,6 +95,7 @@
     "file-size-as-diagnostic": "assess",
     "capability-conditioned-agent-strategy": "assess",
     "draft-critique-revision": "assess",
-    "single-file-html-exchange": "trial"
+    "single-file-html-exchange": "trial",
+    "tool-use-inspection": "trial"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "id": "s110",
+  "title": "How Claude Code works",
+  "author": "Anthropic",
+  "kind": "doc",
+  "url": "https://code.claude.com/docs/en/how-claude-code-works",
+  "patterns": [
+    "tool-use-inspection"
+  ]
+}

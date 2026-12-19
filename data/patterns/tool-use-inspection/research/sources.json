@@ -1,0 +1,62 @@
+{
+  "summary": "First-hand practice supplies three findings that no alert raised and the access limit that shapes the pattern; vendor and research sources show that transcripts and tool-call events are recorded and that reading them changes tools and interfaces. No source measures the return of a recurring inspection practice over time.",
+  "items": [
+    {
+      "text": "Author's own practice operating Agent Studio, study of 6 December 2026 over 393 coding cards (29 November to 6 December): parsing the CLI output logs showed coding runs spending 83–88 % of wall time in check commands (build 36–39 %, tests 19–24 %, lint and guards 17–21 %). 654 of 1,522 builds were killed by a shell `timeout 1500` that agents had copied from an example in their instructions, before the check tool's own load-scaled timeout (1,800 s, scaled up to four times under load) could act; 562 of the 654 were run again and 296 of those timed out again. The runs still finished. The fix was a waiting rule in the instructions, not a harness change."
+    },
+    {
+      "text": "Author's own practice, analysis of 18 November 2026 over a 20-hour window: about 40 % of one provider's consumption was rework — 48 automatic integration-recovery rounds on 21 cards after merge conflicts, each with a full coding run and a full review. Review aspects started at the same moment and did not share the prompt cache, so about 95 % of review cost was cache writes; one round alone read 7.2 M uncached input tokens. Found by reading per-card token ledgers and review settlement files."
+    },
+    {
+      "text": "Author's own practice, operator session of 19 December 2026: an operator CLI called with absolute API paths under Git Bash on Windows had the path rewritten into a Windows file path; the call failed twice before the agent set MSYS_NO_PATHCONV=1. The final answer does not show it; the transcript shows two failed calls and a retry. The same class had already been filed as a product change to the CLI."
+    },
+    {
+      "text": "Author's own practice: Agent Studio records a per-run summary of status commands — calls, delayed calls, repeated status calls and their share — as a built-in counter for one waste class, polling. Session homes on the execution hosts are pruned (one CLI's clean-context homes after 48 hours, run homes after the run), so the durable inspection sources were task folders with the CLI output log, review settlement files and timelines."
+    },
+    {
+      "text": "Anthropic Engineering — Writing effective tools for agents — with agents (September 2025): read the raw transcripts including tool calls and responses, and collect the total number of tool calls, runtime, token consumption and tool errors; redundant calls point to pagination or limits to resize, invalid-parameter errors to unclear tool descriptions.",
+      "ref_type": "source",
+      "ref_id": "s108"
+    },
+    {
+      "text": "Yang et al. — SWE-agent (NeurIPS 2024): the interface was improved by manually inspecting agent behaviour; the resulting edit command rejects edits that introduce linting errors and asks the agent to try again, and the paper analyses failure modes across trajectories.",
+      "ref_type": "source",
+      "ref_id": "s109"
+    },
+    {
+      "text": "Anthropic — How Claude Code works: each message, tool use and result is written to a plaintext JSONL file per project.",
+      "ref_type": "source",
+      "ref_id": "s110"
+    },
+    {
+      "text": "Anthropic — Claude Code application data: transcripts are deleted after cleanupPeriodDays (30 days by default), are not encrypted at rest, and hold whatever passed through a tool, including credentials a command printed.",
+      "ref_type": "source",
+      "ref_id": "s111"
+    },
+    {
+      "text": "Anthropic — Claude Code monitoring: OpenTelemetry events for tool results (success, duration, error type) and tool decisions (accept or reject and their source).",
+      "ref_type": "source",
+      "ref_id": "s112"
+    },
+    {
+      "text": "Anthropic — Manage costs effectively: /insights analyses recent local sessions for friction points and writes an HTML report; the analysis itself consumes tokens.",
+      "ref_type": "source",
+      "ref_id": "s113"
+    },
+    {
+      "text": "OpenAI — Codex advanced configuration: local session transcripts under CODEX_HOME with a JSONL history file, and OpenTelemetry events codex.tool_decision and codex.tool_result with duration, success and an output snippet.",
+      "ref_type": "source",
+      "ref_id": "s114"
+    },
+    {
+      "text": "OpenTelemetry — GenAI semantic conventions, execute tool span: a gen_ai.execute_tool span with tool name, call id, error type and opt-in arguments and result, the latter marked as possibly sensitive; status Development.",
+      "ref_type": "source",
+      "ref_id": "s115"
+    },
+    {
+      "text": "Cuadron et al. — The Danger of Overthinking (2025): in software-engineering trajectories, choosing the solution with lower overthinking improved performance by almost 30 % while reducing computational cost by 43 %; trajectory-level patterns of waste are measurable.",
+      "ref_type": "source",
+      "ref_id": "s116"
+    }
+  ]
+}

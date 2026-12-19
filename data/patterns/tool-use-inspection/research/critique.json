@@ -1,0 +1,37 @@
+{
+  "stance": "mixed",
+  "summary": "Reading recorded tool use finds waste that successful runs hide, and the fixes it produced were cheap and upstream. The practice has its own costs and failure modes: it spends tokens, it reads sensitive material, its findings age with every harness release, and a metric taken from it can become a target.",
+  "points": [
+    {
+      "text": "The inspection costs tokens and attention itself. Feeding whole transcripts to a model to look for waste can cost more than the waste. Sample — the heaviest runs, the runs with most failed or repeated calls, a few random ones — and parse logs with scripts so that the model reads excerpts, not sessions. Vendor tooling that analyses sessions states the same cost.",
+      "severity": "warning",
+      "source_id": "s113"
+    },
+    {
+      "text": "Transcripts carry secrets and personal data. Whatever passed through a tool — a .env file, a printed credential, a customer record, a path with a person's name — is in the transcript in plain text, and tool-call arguments and results are marked as possibly sensitive in the telemetry conventions. Redact before excerpts leave the trace store, restrict who may read raw transcripts, and report classes and counts instead of quoting.",
+      "severity": "blocker",
+      "source_id": "s111"
+    },
+    {
+      "text": "Goodhart risk. Once tool-call counts, retries or polls per run become a target, agents and teams optimise the number: fewer status checks but a blind wait past a failure, fewer reads but edits on stale content. Use counters to choose which runs to read and to confirm a fix for one class, never as a score for agents, models or people.",
+      "severity": "warning"
+    },
+    {
+      "text": "Findings decay with each harness release. A retry loop caused by one CLI version, a platform path rewrite or a cache behaviour may vanish or change with the next release, and an instruction written against it then becomes noise in every prompt. Date each finding, tie it to the harness version where possible, and re-measure before keeping the fix.",
+      "severity": "warning"
+    },
+    {
+      "text": "Access is a precondition, not a given. Session homes are pruned, local transcripts age out after a retention period, and hosted agents may expose only a summary or nothing at all. Without retained traces the pattern cannot start; with them, retention becomes a data-protection decision of its own.",
+      "severity": "warning",
+      "source_id": "s111"
+    },
+    {
+      "text": "Some waste is cheaper to ignore than to fix. A harness that recovers from a failed call in one retry costs a few hundred tokens; an instruction or tool change costs authoring, review and a permanent share of every prompt. Fix classes that recur at volume or cost wall time, and record the rest as accepted.",
+      "severity": "note"
+    },
+    {
+      "text": "Evidence is single-operator and observational. The three findings that ground this entry come from one workspace; the fixes were measured on following runs, not in a controlled comparison, and no long-run return of the practice is claimed.",
+      "severity": "note"
+    }
+  ]
+}

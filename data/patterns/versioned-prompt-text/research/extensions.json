@@ -40,6 +40,11 @@
       "text": "See Spec-Driven Development for the related use case or counterpoint: The spec is the source of truth, not the code.",
       "ref_type": "pattern",
       "ref_id": "spec-driven"
+    },
+    {
+      "text": "Tool Use Inspection compares runs before and after an instruction change made in response to a finding; versioned prompt text makes that comparison possible.",
+      "ref_type": "pattern",
+      "ref_id": "tool-use-inspection"
     }
   ]
 }
