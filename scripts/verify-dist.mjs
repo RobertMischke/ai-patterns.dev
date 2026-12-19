@@ -8,7 +8,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { dirname, join, relative, resolve, sep } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(SCRIPT_DIR, "..");
@@ -44,8 +44,8 @@ const STATIC_ROUTES = [
   "/submit",
 ];
 
-// Redirect-only compatibility routes. They deliberately have no canonical entity
-// or prerendered HTML page, but Angular records them in prerendered-routes.json.
+// Redirect-only compatibility routes. Angular 22 server builds record them
+// in the server manifest instead of prerendered-routes.json.
 const PATTERN_TOMBSTONES = new Map([
   ["/patterns/review-result", "fire-track-review"],
   [
@@ -235,7 +235,6 @@ function checkRoutes(patternIds, categoryIds, conceptIds) {
     ...patternIds.map((id) => `/patterns/${id}`),
     ...categoryIds.map((id) => `/categories/${id}`),
     ...conceptIds.map((id) => `/concepts/${id}`),
-    ...PATTERN_TOMBSTONES.keys(),
   ]);
   const actual = new Set(Object.keys(routeRecord));
 
@@ -249,13 +248,27 @@ function checkRoutes(patternIds, categoryIds, conceptIds) {
   }
 
   for (const route of expected) {
-    if (PATTERN_TOMBSTONES.has(route)) continue;
     const htmlPath = routeHtmlPath(route);
     if (!existsSync(htmlPath) || !statSync(htmlPath).isFile()) {
       fail(
         `${relative(ROOT, htmlPath).split(sep).join("/")}: prerendered HTML is missing for ${route}`,
       );
     }
+  }
+}
+
+async function checkBuiltRedirects() {
+  const manifestPath = join(DIST, "server", "angular-app-manifest.mjs");
+  try {
+    const { default: manifest } = await import(pathToFileURL(manifestPath).href);
+    for (const [route, targetId] of PATTERN_TOMBSTONES) {
+      const metadata = manifest.routes?.find((entry) => entry.route === route);
+      if (metadata?.redirectTo !== `/patterns/${targetId}`) {
+        fail(`${route}: server manifest must redirect to /patterns/${targetId}`);
+      }
+    }
+  } catch (error) {
+    fail(`dist/server/angular-app-manifest.mjs: unable to verify redirects (${error.message})`);
   }
 }
 
@@ -307,7 +320,10 @@ const counts = {
 if (existsSync(DIST_DATA)) checkDataProjection(patternIds);
 checkManifest(counts);
 checkTombstoneDefinitions();
-if (existsSync(DIST)) checkRoutes(patternIds, categoryIds, conceptIds);
+if (existsSync(DIST)) {
+  checkRoutes(patternIds, categoryIds, conceptIds);
+  await checkBuiltRedirects();
+}
 
 if (errors.length) {
   console.error(
